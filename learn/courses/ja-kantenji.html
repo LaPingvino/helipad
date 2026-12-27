@@ -75,6 +75,19 @@ with its own <a href="downloads/ja-kantenji-book.asc" download>.asc table</a> (l
 <a href="downloads/ja-kantenji-book-unicode.txt" download>Unicode braille book (13 KB)</a> ·
 <a href="downloads/ja-kantenji-book.txt" download>plain-text book (4 KB)</a>.
 Plain BRF cannot carry kantenji, so there is no .brf book.</p>
+<h2>Test your device</h2>
+<p>All formats in one place: <a href="device-test.html">Stress test your device</a>.</p>
+<p>Curious whether your reader accepts a table for <em>every</em> byte value, all 256 dot patterns? That would let HELIPAD prepare any 8-dot book as a plain .txt plus table. This little kit settles it: load the table, open the book, and report by row number which cells are missing, blank or different. Rows cover printable bytes, high bytes, control bytes, and finally the structural ones (NUL, TAB, line feed, form feed, carriage return, Ctrl-Z) that may break lines instead of showing a cell.</p>
+<p><a href="downloads/device-test.asc" download>device-test.asc</a> (the full 256-byte table) ·
+<a href="downloads/device-test.txt" download>device-test.txt</a> (the ANSI test book) ·
+<a href="downloads/device-test-checklist.txt" download>device-test-checklist.txt</a> (plain-English instructions and checklist).</p>
+<p>Also in the kit: 8-dot BRF-equivalent candidates to try. No standard 8-dot BRF exists (BANA: eight-dot braille ASCII has never had a standard), so these are candidates to test, not promises — each has labelled rows with dots 7/8 patterns; report which open and what cells show:
+<a href="downloads/device-test-eurobraille.brf" download>Eurobraille .brf</a> ·
+<a href="downloads/device-test-eurobraille.txt" download>Eurobraille .txt</a> ·
+<a href="downloads/device-test-nabcc.brf" download>NABCC .brf</a> ·
+<a href="downloads/device-test-nabcc.brl" download>NABCC .brl</a> ·
+<a href="downloads/device-test.pef" download>PEF</a> ·
+<a href="downloads/device-test-unicode.txt" download>Unicode braille .txt</a>.</p>
 <p>Honestly: this pair has not yet been tested on a real display. If cells
 go missing or look odd, tell us — then we know which characters your
 device eats along the way and we adjust the table. The Unicode braille on

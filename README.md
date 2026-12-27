@@ -248,6 +248,14 @@ the generator. Favorites are curated in `tools/generate.mjs`.
   `licenses/openjlpt-NOTICE.md`. The book files are CC BY-SA 4.0
   (ShareAlike); HELIPAD code remains MIT.
 
+- Reality Czech braille book (`cs-reality-book.*` downloads):
+  Reality Czech by Christian Hilchey / COERLL, UT Austin
+  (realityczech.org; site CC BY 4.0, COERLL listing CC BY-SA),
+  see `licenses/reality-czech-NOTICE.md`. The book files are
+  CC BY-SA 4.0 (ShareAlike); HELIPAD code remains MIT.
+- Device test kit (`device-test.*` downloads): HELIPAD's own
+  256-byte identity-table test pair + checklist, MIT like the code.
+
 Esperanto course audio: voice eo-gosia from
 [esperanto-voice](https://lapingvino.github.io/esperanto-voice/)
 (Piper voice based on pl_PL-gosia, CC0 1.0), pre-rendered to MP3.

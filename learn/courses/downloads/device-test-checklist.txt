@@ -1,0 +1,69 @@
+Test your device: the full 256-byte table
+
+What this settles: whether your braille reader accepts a table
+mapping every byte value to a dot pattern. If it does, any
+8-dot braille (kantenji, computer braille, mixed systems) can
+be prepared as a plain .txt book plus its .asc table.
+
+How to test:
+1. Load device-test.asc as the table on your device, the same
+   way you load other .asc tables.
+2. Open device-test.txt (the ANSI book).
+3. The labels are English braille. Each row label says which
+   byte values follow. Test cells are separated by full cells
+   (all eight dots), so you can count them.
+4. For each row below, note: all cells present and correct,
+   or which positions are missing, blank, or different.
+   Answering by row number is enough, for example:
+   "rows 1 to 12 fine, row 13 cells blank, row 20 breaks".
+
+Sections: 1 printable bytes, 2 high bytes, 3 control bytes,
+4 structural bytes (NUL, TAB, line feed, form feed, carriage
+return, Ctrl-Z) — those last ones may act as line breaks or
+end the file instead of showing a cell. That is expected and
+useful to know.
+
+Checklist (expected dot patterns per byte):
+Row 1: bytes 32-47 — expected dots: 32:6 33:16 34:26 35:126 36:36 37:136 38:236 39:1236 40:46 41:146 42:246 43:1246 44:346 45:1346 46:2346 47:12346
+Row 2: bytes 48-63 — expected dots: 48:56 49:156 50:256 51:1256 52:356 53:1356 54:2356 55:12356 56:456 57:1456 58:2456 59:12456 60:3456 61:13456 62:23456 63:123456
+Row 3: bytes 64-79 — expected dots: 64:7 65:17 66:27 67:127 68:37 69:137 70:237 71:1237 72:47 73:147 74:247 75:1247 76:347 77:1347 78:2347 79:12347
+Row 4: bytes 80-95 — expected dots: 80:57 81:157 82:257 83:1257 84:357 85:1357 86:2357 87:12357 88:457 89:1457 90:2457 91:12457 92:3457 93:13457 94:23457 95:123457
+Row 5: bytes 96-111 — expected dots: 96:67 97:167 98:267 99:1267 100:367 101:1367 102:2367 103:12367 104:467 105:1467 106:2467 107:12467 108:3467 109:13467 110:23467 111:123467
+Row 6: bytes 112-126 — expected dots: 112:567 113:1567 114:2567 115:12567 116:3567 117:13567 118:23567 119:123567 120:4567 121:14567 122:24567 123:124567 124:34567 125:134567 126:234567
+Row 7: bytes 127-142 — expected dots: 127:1234567 128:8 129:18 130:28 131:128 132:38 133:138 134:238 135:1238 136:48 137:148 138:248 139:1248 140:348 141:1348 142:2348
+Row 8: bytes 143-158 — expected dots: 143:12348 144:58 145:158 146:258 147:1258 148:358 149:1358 150:2358 151:12358 152:458 153:1458 154:2458 155:12458 156:3458 157:13458 158:23458
+Row 9: bytes 159-174 — expected dots: 159:123458 160:68 161:168 162:268 163:1268 164:368 165:1368 166:2368 167:12368 168:468 169:1468 170:2468 171:12468 172:3468 173:13468 174:23468
+Row 10: bytes 175-190 — expected dots: 175:123468 176:568 177:1568 178:2568 179:12568 180:3568 181:13568 182:23568 183:123568 184:4568 185:14568 186:24568 187:124568 188:34568 189:134568 190:234568
+Row 11: bytes 191-206 — expected dots: 191:1234568 192:78 193:178 194:278 195:1278 196:378 197:1378 198:2378 199:12378 200:478 201:1478 202:2478 203:12478 204:3478 205:13478 206:23478
+Row 12: bytes 207-222 — expected dots: 207:123478 208:578 209:1578 210:2578 211:12578 212:3578 213:13578 214:23578 215:123578 216:4578 217:14578 218:24578 219:124578 220:34578 221:134578 222:234578
+Row 13: bytes 223-238 — expected dots: 223:1234578 224:678 225:1678 226:2678 227:12678 228:3678 229:13678 230:23678 231:123678 232:4678 233:14678 234:24678 235:124678 236:34678 237:134678 238:234678
+Row 14: bytes 239-254 — expected dots: 239:1234678 240:5678 241:15678 242:25678 243:125678 244:35678 245:135678 246:235678 247:1235678 248:45678 249:145678 250:245678 251:1245678 252:345678 253:1345678 254:2345678
+Row 15: bytes 255-255 — expected dots: 255:12345678
+Row 16: bytes 1-20 — expected dots: 1:1 2:2 3:12 4:3 5:13 6:23 7:123 8:4 11:124 14:234 15:1234 16:5 17:15 18:25 19:125 20:35
+Row 17: bytes 21-31 — expected dots: 21:135 22:235 23:1235 24:45 25:145 27:1245 28:345 29:1345 30:2345 31:12345
+Row 18: byte 9 (tab) alone between full cells — expected dots 14 if it passes, or a line/page break or nothing if structural.
+Row 19: byte 10 (line feed) alone between full cells — expected dots 24 if it passes, or a line/page break or nothing if structural.
+Row 20: byte 12 (form feed) alone between full cells — expected dots 34 if it passes, or a line/page break or nothing if structural.
+Row 21: byte 13 (carriage return) alone between full cells — expected dots 134 if it passes, or a line/page break or nothing if structural.
+Row 22: byte 0 (nul) alone between full cells — expected dots blank if it passes, or a line/page break or nothing if structural.
+Row 23: byte 26 (Ctrl-Z) as the last byte — expected dots 245 if it passes; if the file simply ends after the full cell, Ctrl-Z is structural (end of file).
+
+Also try the candidate files (same folder). No standard 8-dot
+BRF exists — BANA notes eight-dot braille ASCII has never had
+a standard — so these are candidates to test, not promises:
+- device-test-eurobraille.brf / .txt: Eurobraille bytes
+  (German 8-dot computer braille, DIN 32982 tradition).
+- device-test-nabcc.brf / .brl: NABCC bytes (North American
+  Braille Computer Code).
+- device-test.pef: Portable Embosser Format (XML, Unicode
+  braille rows).
+- device-test-unicode.txt: plain Unicode braille text.
+Each has labelled rows: row a = blank, dot 7, dot 8, dots 7+8,
+a, a+7, a+8, a+7+8, full 6-dot, full 8-dot (separated by full
+cells); row b = alphabet a-z. (NABCC has no byte for dot 7/8
+alone, a+8 or the full cell: those positions are blank in
+that file, separated by full 6-dot cells.) For each file
+report: does it
+open at all, and do the rows show those cells?
+
+Thank you — the result decides how HELIPAD prepares 8-dot books.

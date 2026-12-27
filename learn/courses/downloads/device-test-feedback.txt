@@ -1,0 +1,8 @@
+Device test feedback:
+1 BRF: works / partly / no — notes:
+2 ANSI 256 probe: works / partly / no — rows fine / problem rows:
+3 Kantenji pair: works / partly / no — notes:
+4 Eurobraille: works / partly / no — notes:
+5 NABCC: works / partly / no — notes:
+6 PEF: works / partly / no — notes:
+7 Unicode braille: works / partly / no — notes:

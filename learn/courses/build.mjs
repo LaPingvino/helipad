@@ -121,7 +121,16 @@ Phrases only: <a href="downloads/${course.id}.brf" download>BRF (40 cells)</a> �
 <p><a href="downloads/ja-n2-book.brf" download>BRF book (${n2('ja-n2-book.brf')}, 40 cells, 809 pages)</a> ·
 <a href="downloads/ja-n2-book-unicode.txt" download>Unicode braille book (${n2('ja-n2-book-unicode.txt')}, with kantenji appendix)</a> ·
 <a href="downloads/ja-n2-book.txt" download>plain-text book (${n2('ja-n2-book.txt')})</a>.</p>
-<p>Data from <a href="https://github.com/evanclan/OpenJLPT">OpenJLPT</a> (CC BY-SA 4.0; upstream JMdict/KANJIDIC2, Jonathan Waller's JLPT lists, Tatoeba). This braille edition is likewise CC BY-SA 4.0.</p></section>`;
+<p>Data from <a href="https://github.com/evanclan/OpenJLPT">OpenJLPT</a> (CC BY-SA 4.0; upstream JMdict/KANJIDIC2, Jonathan Waller's JLPT lists, Tatoeba). This braille edition is likewise CC BY-SA 4.0. <a href="device-test.html">Stress test your device</a> to see which formats your reader likes.</p></section>`;
+  }
+  if (course.id === 'cs') {
+    const rc = (f) => { try { return kb(fs.readFileSync(path.join(here, 'downloads', f), 'utf8')); } catch { return ''; } };
+    body += `<section><h2>Reality Czech book</h2>
+<p>The whole Reality Czech textbook (Christian Hilchey, COERLL, University of Texas at Austin) as a braille book for the road: ten units, vocabulary lists and activity books, Czech in Czech braille grade 1 with every háček, English explanations in UEB grade 1, switch markers between systems, contents with page numbers. Homework, videos and quizzes stay online at <a href="https://realityczech.org/">realityczech.org</a>.</p>
+<p><a href="downloads/cs-reality-book.brf" download>BRF book (${rc('cs-reality-book.brf')}, 40 cells)</a> ·
+<a href="downloads/cs-reality-book-unicode.txt" download>Unicode braille book (${rc('cs-reality-book-unicode.txt')})</a> ·
+<a href="downloads/cs-reality-book.txt" download>plain-text book (${rc('cs-reality-book.txt')})</a>.</p>
+<p>Reality Czech is openly licensed (site: CC BY 4.0; COERLL listing: CC BY-SA). This braille edition is CC BY-SA 4.0. <a href="device-test.html">Stress test your device</a> to see which formats your reader likes.</p></section>`;
   }
   if (course.id === 'ja') body += `<section><h2>Dare to try? Kantenji</h2>
 <p>Entirely optional, at the far end of this course: <a href="ja-kantenji.html">an introduction to kantenji</a>, the 8-dot kanji braille. Tenji stays fully supported; this is an invitation, not homework.</p></section>`;
@@ -220,6 +229,19 @@ with its own <a href="downloads/ja-kantenji-book.asc" download>.asc table</a> (l
 <a href="downloads/ja-kantenji-book-unicode.txt" download>Unicode braille book (${kb(kPaginated.text)})</a> ·
 <a href="downloads/ja-kantenji-book.txt" download>plain-text book (${kb(kPlain)})</a>.
 Plain BRF cannot carry kantenji, so there is no .brf book.</p>
+<h2>Test your device</h2>
+<p>All formats in one place: <a href="device-test.html">Stress test your device</a>.</p>
+<p>Curious whether your reader accepts a table for <em>every</em> byte value, all 256 dot patterns? That would let HELIPAD prepare any 8-dot book as a plain .txt plus table. This little kit settles it: load the table, open the book, and report by row number which cells are missing, blank or different. Rows cover printable bytes, high bytes, control bytes, and finally the structural ones (NUL, TAB, line feed, form feed, carriage return, Ctrl-Z) that may break lines instead of showing a cell.</p>
+<p><a href="downloads/device-test.asc" download>device-test.asc</a> (the full 256-byte table) ·
+<a href="downloads/device-test.txt" download>device-test.txt</a> (the ANSI test book) ·
+<a href="downloads/device-test-checklist.txt" download>device-test-checklist.txt</a> (plain-English instructions and checklist).</p>
+<p>Also in the kit: 8-dot BRF-equivalent candidates to try. No standard 8-dot BRF exists (BANA: eight-dot braille ASCII has never had a standard), so these are candidates to test, not promises — each has labelled rows with dots 7/8 patterns; report which open and what cells show:
+<a href="downloads/device-test-eurobraille.brf" download>Eurobraille .brf</a> ·
+<a href="downloads/device-test-eurobraille.txt" download>Eurobraille .txt</a> ·
+<a href="downloads/device-test-nabcc.brf" download>NABCC .brf</a> ·
+<a href="downloads/device-test-nabcc.brl" download>NABCC .brl</a> ·
+<a href="downloads/device-test.pef" download>PEF</a> ·
+<a href="downloads/device-test-unicode.txt" download>Unicode braille .txt</a>.</p>
 <p>Honestly: this pair has not yet been tested on a real display. If cells
 go missing or look odd, tell us — then we know which characters your
 device eats along the way and we adjust the table. The Unicode braille on

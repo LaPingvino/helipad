@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stress test your device — HELIPAD</title>
+<link rel="stylesheet" href="../../assets/css/style.css">
+</head>
+<body>
+<header><p><a href="../../index.html">HELIPAD</a> · <a href="../index.html">Learn</a> · <a href="index.html">🚁 Language courses in braille</a></p></header>
+<main>
+<h1>Stress test your device 🚁</h1>
+<p>Small test files for every format HELIPAD can prepare, so we learn
+what your braille reader actually accepts. No standard 8-dot BRF
+exists — BANA notes eight-dot braille ASCII has never had a standard —
+so the 8-dot files below are candidates to test, not promises.
+Try one card at a time, and report by row: which files open, and
+whether the cells match the descriptions. "Rows 1 to 12 fine, row 13
+blank" is a perfect report.</p>
+<p>General setup, where your device offers it: choose the table that
+matches the file, turn off any dot-7/dot-8 filter, and open the file
+as a book/document, not through a translator that re-encodes it.
+Exact menu names differ per device; the steps on each card are the
+generic version.</p>
+
+<section>
+<h2>1. Native BRF, 6-dot</h2>
+<ol><li>Download device-test-native.brf.</li><li>Put it on your reader.</li><li>Open it as a book.</li><li>Read row a and row b.</li><li>Note the result below.</li></ol>
+<p><strong>What it tests:</strong> the baseline — a plain BRF book in
+Braille ASCII, 40 cells per line. If this fails, something basic is
+off (table choice, file transfer), not an 8-dot question.</p>
+<p><strong>Download:</strong>
+<a href="downloads/device-test-native.brf" download>device-test-native.brf</a></p>
+<p><strong>Setup:</strong> select your usual BRF/US table, open the
+file. No custom table needed.</p>
+<p><strong>Expected:</strong> label lines in English braille, row a
+with blank cell (U+2800 BRAILLE PATTERN BLANK), a (dots 1), full
+6-dot cell (dots 1-2-3-4-5-6), separated by full cells; row b the
+alphabet a–z.</p>
+</section>
+
+<section>
+<h2>2. ANSI book + .asc table, full 256 probe</h2>
+<ol><li>Download the .asc table and the .txt book.</li><li>Load device-test.asc as your table.</li><li>Open device-test.txt.</li><li>Read the rows in order; count cells between full cells.</li><li>Note any row that is blank, missing or different.</li></ol>
+<p><strong>What it tests:</strong> whether a table mapping every byte
+value to its identity dot pattern works — decimal codes in the .asc,
+high bytes, control bytes, and the structural bytes (NUL, TAB, line
+feed, form feed, carriage return, Ctrl-Z) isolated at the end. If
+this passes, any 8-dot content can be preprocessed for your device.</p>
+<p><strong>Downloads:</strong>
+<a href="downloads/device-test.asc" download>device-test.asc</a> (table) ·
+<a href="downloads/device-test.txt" download>device-test.txt</a> (ANSI book) ·
+<a href="downloads/device-test-checklist.txt" download>device-test-checklist.txt</a>
+(instructions and row-by-row checklist with expected dot patterns)</p>
+<p><strong>Setup:</strong> load device-test.asc as the table, the way
+you load other .asc tables, then open device-test.txt. Labels inside
+are English braille; test cells are separated by full cells
+(dots 1-2-3-4-5-6-7-8) so you can count them.</p>
+<p><strong>Expected:</strong> 23 labelled rows; each byte shows the
+pattern with the same number (byte 65 = dots 1-7, byte 255 = all
+eight dots). Structural rows may break lines or end the file instead
+— that is useful information, report it by row number.</p>
+</section>
+
+<section>
+<h2>3. Kantenji fake-BRF pair</h2>
+<ol><li>Download the .asc table and the .txt book.</li><li>Load helipad-kantenji8.asc as your table.</li><li>Open ja-kantenji-8dot.txt.</li><li>Compare with the kantenji page descriptions.</li><li>Note the result below.</li></ol>
+<p><strong>What it tests:</strong> the real-world version of card 2 —
+8-dot kantenji examples in an ANSI .txt with its own .asc table.</p>
+<p><strong>Downloads:</strong>
+<a href="downloads/helipad-kantenji8.asc" download>helipad-kantenji8.asc</a> ·
+<a href="downloads/ja-kantenji-8dot.txt" download>ja-kantenji-8dot.txt</a> ·
+whole book: <a href="downloads/ja-kantenji-book-codepage.txt" download>ANSI book</a>
+with <a href="downloads/ja-kantenji-book.asc" download>its .asc table</a></p>
+<p><strong>Setup:</strong> load the .asc table, then open the .txt
+book. Compare with the <a href="ja-kantenji.html">kantenji page</a>,
+where every example has cell descriptions in words.</p>
+<p><strong>Expected:</strong> 木 as one 8-dot cell, 林 and 森 built
+from parts, exactly as described on the kantenji page.</p>
+</section>
+
+<section>
+<h2>4. Eurobraille</h2>
+<ol><li>Download the .brf or .txt file.</li><li>Choose a Eurobraille/German computer table if offered.</li><li>Turn off dot-7/8 filtering if offered.</li><li>Open the file and read rows a and b.</li><li>Note the result below.</li></ol>
+<p><strong>What it tests:</strong> German-speaking 8-dot computer
+braille bytes (DIN 32982 tradition, as used by RTFC and German
+displays), in .brf and .txt clothing.</p>
+<p><strong>Downloads:</strong>
+<a href="downloads/device-test-eurobraille.brf" download>device-test-eurobraille.brf</a> ·
+<a href="downloads/device-test-eurobraille.txt" download>device-test-eurobraille.txt</a></p>
+<p><strong>Setup:</strong> if your device offers a Eurobraille or
+German computer-braille table, select it; turn off dot-7/8 filtering;
+open the file.</p>
+<p><strong>Expected:</strong> row a: blank, dot 7, dot 8, dots 7+8,
+a (dots 1), a+7, a+8, a+7+8, full 6-dot, full 8-dot, separated by
+full cells; row b: alphabet a–z.</p>
+</section>
+
+<section>
+<h2>5. NABCC</h2>
+<ol><li>Download the .brf or .brl file.</li><li>Choose a NABCC table if offered.</li><li>Open the file and read rows a and b.</li><li>Remember: some positions are blank by design.</li><li>Note the result below.</li></ol>
+<p><strong>What it tests:</strong> North American Braille Computer
+Code bytes in BRF/BRL clothing. NABCC covers 128 patterns: dot 7/8
+alone, a+8 and the full cell have no byte, so those positions are
+blank in this file by design.</p>
+<p><strong>Downloads:</strong>
+<a href="downloads/device-test-nabcc.brf" download>device-test-nabcc.brf</a> ·
+<a href="downloads/device-test-nabcc.brl" download>device-test-nabcc.brl</a></p>
+<p><strong>Setup:</strong> if your device offers a NABCC or North
+American computer-braille table, select it; otherwise open as-is and
+see what happens — that is also a result.</p>
+<p><strong>Expected:</strong> row a: blank, blank, blank, blank,
+a (dots 1), a+7, blank, a+7+8, full 6-dot, blank, separated by
+full 6-dot cells; row b: alphabet a–z.</p>
+</section>
+
+<section>
+<h2>6. PEF</h2>
+<ol><li>Download device-test.pef.</li><li>Open it as a book.</li><li>Read rows a and b.</li><li>If you see raw XML text, note that.</li><li>Note the result below.</li></ol>
+<p><strong>What it tests:</strong> Portable Embosser Format — XML
+with Unicode braille rows, the embosser-world standard. Some readers
+and embossers open it directly.</p>
+<p><strong>Download:</strong>
+<a href="downloads/device-test.pef" download>device-test.pef</a></p>
+<p><strong>Setup:</strong> open the file as a book; no table to load.
+If the device shows raw XML text, PEF is not supported there.</p>
+<p><strong>Expected:</strong> same rows as card 4, as Unicode braille
+cells including dots 7 and 8.</p>
+</section>
+
+<section>
+<h2>7. Unicode braille text</h2>
+<ol><li>Download device-test-unicode.txt.</li><li>Open it as a text/book file.</li><li>Use a Unicode/computer braille mode if offered.</li><li>Read rows a and b.</li><li>Note the result below.</li></ol>
+<p><strong>What it tests:</strong> plain UTF-8 text with Unicode
+braille patterns U+2800–U+28FF, all 256 patterns addressable.</p>
+<p><strong>Download:</strong>
+<a href="downloads/device-test-unicode.txt" download>device-test-unicode.txt</a></p>
+<p><strong>Setup:</strong> open as a text/book file; if there is a
+Unicode braille or computer-braille mode, use it. No table to load.</p>
+<p><strong>Expected:</strong> same rows as card 4. If cells show as
+question marks or blanks, the device is not reading Unicode braille
+directly — the ANSI pair (card 2) is then the road format.</p>
+</section>
+
+<section>
+<h2>Send feedback (easy copy-paste)</h2>
+<p>Pick one answer per test, add notes if you like, then copy the
+text and send it back however you normally write. No account, nothing
+is submitted — this page only builds the text for you.</p>
+<form id="feedback-form">
+<p><label>1 BRF: <select name="t1"><option value="">not tried</option><option>works</option><option>partly</option><option>no</option></select></label>
+<label>notes <input name="n1" type="text"></label></p>
+<p><label>2 ANSI 256 probe: <select name="t2"><option value="">not tried</option><option>works</option><option>partly</option><option>no</option></select></label>
+<label>rows fine / problem rows <input name="n2" type="text" placeholder="rows 1-15 fine, row 16 blank"></label></p>
+<p><label>3 Kantenji pair: <select name="t3"><option value="">not tried</option><option>works</option><option>partly</option><option>no</option></select></label>
+<label>notes <input name="n3" type="text"></label></p>
+<p><label>4 Eurobraille: <select name="t4"><option value="">not tried</option><option>works</option><option>partly</option><option>no</option></select></label>
+<label>notes <input name="n4" type="text"></label></p>
+<p><label>5 NABCC: <select name="t5"><option value="">not tried</option><option>works</option><option>partly</option><option>no</option></select></label>
+<label>notes <input name="n5" type="text"></label></p>
+<p><label>6 PEF: <select name="t6"><option value="">not tried</option><option>works</option><option>partly</option><option>no</option></select></label>
+<label>notes <input name="n6" type="text"></label></p>
+<p><label>7 Unicode braille: <select name="t7"><option value="">not tried</option><option>works</option><option>partly</option><option>no</option></select></label>
+<label>notes <input name="n7" type="text"></label></p>
+<p><label for="feedback-text">Your feedback text:</label><br>
+<textarea id="feedback-text" rows="10" cols="60" readonly></textarea></p>
+<p><button type="button" id="feedback-copy">Copy feedback</button>
+<a href="downloads/device-test-feedback.txt" download>Or download the blank template (.txt)</a></p>
+<p id="feedback-status" aria-live="polite"></p>
+</form>
+<script>
+const labels = ['1 BRF','2 ANSI 256 probe','3 Kantenji pair',
+  '4 Eurobraille','5 NABCC','6 PEF','7 Unicode braille'];
+const form = document.getElementById('feedback-form');
+const out = document.getElementById('feedback-text');
+function update() {
+  const lines = ['Device test feedback:'];
+  labels.forEach((label, i) => {
+    const t = form['t' + (i + 1)].value || 'not tried';
+    const n = form['n' + (i + 1)].value.trim();
+    lines.push(label + ': ' + t + (n ? ' — ' + n : ''));
+  });
+  out.value = lines.join('\n');
+}
+form.addEventListener('input', update);
+update();
+document.getElementById('feedback-copy').addEventListener('click', async () => {
+  const status = document.getElementById('feedback-status');
+  try { await navigator.clipboard.writeText(out.value);
+    status.textContent = 'Copied. Paste it into your message.';
+  } catch { out.select();
+    status.textContent = 'Copy failed; the text is selected, copy it manually.'; }
+});
+</script>
+</section>
+<section>
+<h2>Reporting back</h2>
+<p>By card and row is perfect: "card 1 fine, card 2 rows 1–15 fine,
+row 16 blank, card 4 opens but dots 7/8 missing". The checklist file
+in card 2 lists the expected dot pattern for every byte. Whatever
+the result, HELIPAD will prepare books in the format your device
+likes best. Let your braille take off straight up! 🚁</p>
+</section>
+</main>
+<footer><p>Test files generated by HELIPAD; regenerate with
+tools/build-device-test.mjs.</p></footer>
+</body>
+</html>
