@@ -1,6 +1,6 @@
 # HELIPAD
 
-Land your text, take off in braille. A static web page that converts
+Let your braille take off straight up! A static web page that converts
 text to braille in your browser — made for a friend who calls her
 braille reader her helicopter, and for anyone else who reads braille
 in more than one language.

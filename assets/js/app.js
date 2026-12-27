@@ -19,7 +19,7 @@ const els = {
 
 const I18N = {
   nl: {
-    tagline: "Land je tekst, vlieg weg in braille. Voor de helikopter van een vriendin.",
+    tagline: "Laat je braille recht omhoog opstijgen!",
     learnLink: 'Leer een braillesysteem',
     privacy: '<strong>Privacy:</strong> alles gebeurt in je browser. Je tekst wordt nergens heen gestuurd.',
     systemLabel: 'Taal / braillesysteem', searchPlaceholder: 'Zoek een systeem…',
@@ -54,7 +54,7 @@ const I18N = {
     learningNote: 'Voor een nieuwe taal leren is graad 1 (onverkort) het duidelijkst; verkortingen komen later.',
   },
   en: {
-    tagline: "Land your text, take off in braille. For a friend's helicopter.",
+    tagline: "Let your braille take off straight up!",
     learnLink: 'Learn a braille system',
     privacy: '<strong>Privacy:</strong> everything happens in your browser. Your text is never sent anywhere.',
     systemLabel: 'Language / braille system', searchPlaceholder: 'Search systems…',

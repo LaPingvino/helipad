@@ -161,7 +161,7 @@ export async function buildOutputs(sourceText, mode) {
 const STRINGS = {
   nl: {
     title: 'HELIPAD — gemengd braille / mixed braille',
-    tagline: 'Eén document, meerdere braillesystemen. Voor de helikopter van een vriendin.',
+    tagline: 'Eén document, meerdere braillesystemen. Laat je braille recht omhoog opstijgen!',
     backLink: 'Terug naar de gewone omzetter',
     privacy: 'Privacy: alles gebeurt in je browser. Je tekst wordt nergens heen gestuurd.',
     sourceH: 'Document (uitwisselformaat)',
@@ -194,7 +194,7 @@ const STRINGS = {
   },
   en: {
     title: 'HELIPAD — mixed braille / gemengd braille',
-    tagline: 'One document, several braille systems. For a friend\u2019s helicopter.',
+    tagline: 'One document, several braille systems. Let your braille take off straight up!',
     backLink: 'Back to the regular converter',
     privacy: 'Privacy: everything happens in your browser. Your text is sent nowhere.',
     sourceH: 'Document (interchange format)',
