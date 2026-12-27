@@ -27,16 +27,21 @@ export const DEFAULT_SYSTEMS = {
   sr: 'sr-g1.ctb', mk: 'mk-g1.utb', el: 'el.ctb', ar: 'ar.tbl',
   fa: 'fa-ir-g1.utb', he: 'he-IL.utb', ko: 'ko-g1.ctb',
   zh: 'zhcn-g1.ctb', hy: 'hy.tbl', ka: 'ka.utb', hi: 'hi.tbl',
-  th: 'th-g1.ctb',
+  th: 'th-g1.ctb', no: 'no-no-g1.ctb', sv: 'sv-6g1d.ctb',
+  da: 'da-dk-g16.ctb',
 };
-const DEFAULT_GRADES = { en: '1', cs: '1', nl: '0', de: '1', ja: '1', eo: '1' };
+const DEFAULT_GRADES = { bg: '1', ru: '1', de: '1', en: '1', cs: '1',
+  ja: '1', nl: '0', fr: '1', es: '1', no: '1', sv: '1', da: '1',
+  it: '1', pt: '1' };
 export const TRANSLITERATIONS = ['native', 'romaji', 'pinyin', 'transliteration'];
 
 export function defaultPreferences() {
   return {
     version: 1,
     kind: 'helipad-preferences',
-    languages: ['en', 'cs', 'nl', 'de', 'ja', 'eo'].map((code) => ({
+    // Sensible polyglot seed; order and systems are editable.
+    languages: ['bg', 'ru', 'de', 'en', 'cs', 'ja', 'nl', 'fr', 'es',
+      'no', 'sv', 'da', 'it', 'pt'].map((code) => ({
       code,
       system: DEFAULT_SYSTEMS[code],
       grade: DEFAULT_GRADES[code] || '',

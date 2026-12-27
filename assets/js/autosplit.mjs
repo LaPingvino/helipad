@@ -83,6 +83,12 @@ const LATIN = {
     words: 'i w z na nie to się że do tak jak ale po za od przez dla jest są był była ja ty on ona my wy oni' },
   tr: { strong: 'ğışİ', weak: 'çöü', seq: [],
     words: 'bir ve bu da de ne çok için gibi daha en hiç kadar sonra önce ben sen o biz siz onlar' },
+  no: { strong: '', weak: 'æøåé', seq: [],
+    words: 'og er det som på til av for med at har ikke jeg du han hun vi dere de en et den denne dette være vil kan skal fra om men så også etter før' },
+  sv: { strong: '', weak: 'äöåé', seq: [],
+    words: 'och är det som på till av för med att har inte jag du han hon vi ni de en ett den denna detta vara vill kan ska från om men så också efter före' },
+  da: { strong: '', weak: 'æøåé', seq: [],
+    words: 'og er det som på til af for med at har ikke jeg du han hun vi I de en et den denne dette være vil kan skal fra om men så også efter før' },
 };
 for (const p of Object.values(LATIN)) p.wordSet = new Set(p.words.split(' '));
 

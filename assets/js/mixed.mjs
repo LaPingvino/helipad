@@ -47,6 +47,7 @@ export const SYSTEMS = {
   bg: 'Bulgarian', sr: 'Serbian', mk: 'Macedonian', el: 'Greek',
   ar: 'Arabic', fa: 'Persian', he: 'Hebrew', ko: 'Korean',
   zh: 'Chinese (Mandarin, with tones)', hy: 'Armenian',
+  no: 'Norwegian', sv: 'Swedish', da: 'Danish',
   ka: 'Georgian', hi: 'Hindi', th: 'Thai',
 };
 const LETTER = {};

@@ -437,9 +437,17 @@ test('hints: confident evidence beats a hint (hint is not override)', () => {
 test('hints: preferences persist shape, export/import round-trip', () => {
   const prefs = defaultPreferences();
   assert.deepEqual(prefs.languages.map((l) => l.code),
-    ['en', 'cs', 'nl', 'de', 'ja', 'eo']);
-  assert.equal(prefs.languages[0].system, 'en-ueb-g1.ctb');
+    ['bg', 'ru', 'de', 'en', 'cs', 'ja', 'nl', 'fr', 'es',
+     'no', 'sv', 'da', 'it', 'pt']);
+  assert.ok(!prefs.languages.some((l) => l.code === 'eo'),
+    'Esperanto is an invitation (course), not a default language');
+  assert.equal(prefs.languages[0].system, 'bg.utb');
   assert.equal(prefs.languages[0].grade, '1');
+  assert.equal(prefs.languages.find((l) => l.code === 'en').system,
+    'en-ueb-g1.ctb');
+  for (const code of ['no', 'sv', 'da'])
+    assert.ok(prefs.languages.find((l) => l.code === code)?.system,
+      `${code} has a default system`);
   assert.equal(prefs.languages.find((l) => l.code === 'ja').system, 'ja-tenji');
   const custom = normalizePreferences({ outputMode: 'C', languages: [
     { code: 'cs' }, { code: 'cs' }, { code: 'en', system: 'en-ueb-g2.ctb', grade: '2' },

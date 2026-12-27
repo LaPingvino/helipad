@@ -26,6 +26,7 @@ export const TABLES = {
   mk: 'mk-g1.utb', el: 'el.ctb', ar: 'ar.tbl', fa: 'fa-ir-g1.utb',
   he: 'he-IL.utb', ko: 'ko-g1.ctb', zh: 'zhcn-g1.ctb',
   hy: 'hy.tbl', ka: 'ka.utb', hi: 'hi.tbl', th: 'th-g1.utb',
+  no: 'no-no-g1.ctb', sv: 'sv-6g1d.ctb', da: 'da-dk-g16.ctb',
 };
 export const BRAILLE_ONLY = ['mus', 'comp8'];
 
