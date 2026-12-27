@@ -1,0 +1,1976 @@
+=EN= Modern Greek in braille
+=EN= A braille book from HELIPAD, for learning on the road.
+=EL= Γεια σας! Καλώς ήρθατε στα ελληνικά μπράιγ.
+
+=EN= Preface
+=EN= This is the openly licensed Wikibooks Modern Greek course, set in braille: alphabet and lessons in order. Greek is in Greek braille (el table, six dots; the eight diphthong cells ai, au, ei, eu, iu, oi, ou, yi are single cells, tonos is a dot-5 prefix, final sigma uses the sigma cell, diaeresis is not marked). English explanations are in English braille, UEB grade 1. Switch markers tell you which system follows: =EL= for Greek, =EN= for English. The Wikibooks course is uneven and still being restructured; it is a starter, not a B2 course. Klik sta Ellinika B2, the commercial exam course, is not openly licensed, so it cannot be included; a permission request is the route there.
+=EN= Attribution and licence: Source: Wikibooks Modern Greek contributors, https://en.wikibooks.org/wiki/Modern_Greek , CC BY-SA 4.0 (dual GFDL). This braille edition is CC BY-SA 4.0. Page revision ids are recorded in the build script output and provenance note.
+
+=EN= Contents
+=EN= page 4: Alphabet
+=EN= page 9: Lesson 01.1
+=EN= page 17: Lesson 01.2
+=EN= page 24: Lesson 01.3
+=EN= page 31: Lesson 01.4
+=EN= page 46: Lesson 01.5
+=EN= page 58: Lesson 01.6
+=EN= page 66: Lesson 01.7
+=EN= page 73: Lesson 02.1
+=EN= page 75: Lesson 02.2
+=EN= page 82: Lesson 03.1
+=EN= page 86: Lesson 03.2
+=EN= page 92: Lesson 03.3
+=EN= page 94: Lesson 04.1
+=EN= page 97: Lesson 04.2
+=EN= page 109: Lesson 04.3
+=EN= page 112: Lesson 04.4
+=EN= page 117: Lesson 04.5
+=EN= page 118: Lesson 05.1
+=EN= page 121: Lesson 05.2
+=EN= page 122: Lesson 05.3
+=EN= page 124: Lesson 05.4
+=EN= page 126: Lesson 05.5
+=EN= page 129: Lesson 06.1
+=EN= page 132: Lesson 06.2
+=EN= page 135: Lesson 06.3
+=EN= page 137: Lesson 06.4
+=EN= page 141: Lesson 06.5
+=EN= page 146: Lesson 07.1
+=EN= page 148: Lesson 07.2
+=EN= page 155: Lesson 07.3
+=EN= page 158: Lesson 07.6
+=EN= page 159: Lesson 08.1
+=EN= page 161: Lesson 08.2
+=EN= page 164: Lesson 08.4
+=EN= page 166: Lesson 08.5
+=EN= page 168: Lesson 09.1
+=EN= page 171: Lesson 09.2
+=EN= page 176: Lesson 09.3
+=EN= page 178: Lesson 09.4
+=EN= page 180: Lesson 10.1
+=EN= page 181: Lesson 10.2
+=EN= page 181: Lesson 010.3
+=EN= page 182: Lesson 10.3
+
+
+=EN= Alphabet
+
+=EN= There are 24 letters in the greek alphabet
+=EN= The greek alphabet has 5 vowel SOUNDS.
+=EN= Some of them look like letters from this alphabet, but they are not to be confused (lowercase "ni" looks like "v" but it is said like "n").
+=EN= The letters
+=EN= Letter — Name — Name (transliterated) — Pronunciation — As in
+=EL= Αα =EN= — =EL= αλφα =EN= — alpha — /a/ — aardvark
+=EL= Ββ =EN= — =EL= βητα =EN= — beta — /v/ — van
+=EL= Γγ =EN= — =EL= γαμα =EN= — gamma — /gh/ — wool
+=EL= Δδ =EN= — =EL= δελτα =EN= — delta — /dh/ — this
+=EL= Εε =EN= — =EL= εψιλον =EN= — epsillon — /e/ — engine
+=EL= Ζζ =EN= — =EL= ζιτα =EN= — zita — /z/ — zone
+=EL= Ηη =EN= — =EL= ητα =EN= — ita — /i/ — wing
+=EL= Θθ =EN= — =EL= θητα =EN= — thita — /th/ — thanks
+=EL= Ιι =EN= — =EL= ιωτα =EN= — yiota — /i/ — wing
+=EL= Κκ =EN= — =EL= καπα =EN= — kappa — /k/ — cat
+=EL= Λλ =EN= — =EL= λαμδα =EN= — lamda — /l/ — light
+=EL= Μμ =EN= — =EL= μι =EN= — mi — /m/ — market
+=EL= Νν =EN= — =EL= νι =EN= — ni — /n/ — not
+=EL= Ξξ =EN= — =EL= ξι =EN= — ksi — /x/ — next
+=EL= Οο =EN= — =EL= ομικρον =EN= — omikron — /o/ — pot
+=EL= Ππ =EN= — =EL= πι =EN= — pi — /p/ — spit
+=EL= Ρρ =EN= — =EL= ρο =EN= — rho — /r/ — right
+=EL= Σσ =EN= , =EL= ς =EN= * — =EL= σιγμα =EN= — sigma — /s/ — sister
+=EL= Ττ =EN= — =EL= ταυ =EN= — taf — /t/ — top
+=EL= Υυ =EN= — =EL= υψιλον =EN= — ipsillon — /i/ — wing
+=EL= Φφ =EN= — =EL= φι =EN= — fi — /f/ — foot
+=EL= Χχ =EN= — =EL= χι =EN= — chi — /h/(ch) — loch (guttural)
+=EL= Ψψ =EN= — =EL= ψι =EN= — psi — /ps/ — lips
+=EL= Ωω =EN= — =EL= ωμεγα =EN= — omega — /o/ — pot
+=EL= ς =EN= is used at the end of a word only.
+=EN= Vowels
+=EN= Combination — pronounced — As in
+=EL= αι =EN= — /e/ — tell
+=EL= ει =EN= — /i/ — sting
+=EL= οι =EN= — /i/ — sting
+=EL= ου =EN= — /oo/(ou) — tool
+=EL= αυ =EN= — /av/ — slav
+=EN= /af/ — foot
+=EL= ευ =EN= — /ev/ — bevel
+=EN= /ef/ — left
+=EN= Consonants
+=EN= Combination — Pronounced
+=EL= μπ =EN= - — /b/
+=EN= - =EL= μπ =EN= - — /mb/
+=EL= ντ =EN= - — /d/
+=EN= - =EL= ντ =EN= - — /nd/
+=EL= γκ =EN= - — /g/
+=EN= - =EL= γκ =EN= - — /ng/
+=EN= - =EL= γγ =EN= - — /ng/
+=EL= τζ =EN= - — /dj/
+=EL= τσ =EN= - — /ts/
+
+
+=EN= Lesson 01.1
+
+=EN= About the Greek language
+=EN= The Greek language is one of the oldest written languages in the world, and Greek literary culture extends back in time even past the invention of writing, to the time of Homer. Greek is a language distinguished by an extraordinarily rich vocabulary; the vast majority of its vocabulary is directly inherited from ancient Greek, like =EL= άνθρωπος =EN= (anthropos - man) or =EL= θάλασσα =EN= (thalassa - sea). Words of foreign origin have entered the language mainly from Latin, Italian and Ottoman Turkish. Greek is also a highly inflected language. During its older periods, loan words into Greek acquired Greek inflections, leaving thus only a foreign root word. However, modern borrowings (from the 20th century on), especially from French and English, are typically not inflected.
+=EN= Up until the twentieth century, the archaic ( =EL= καθαρεύουσα =EN= , "katharevousa," "purist") form of the language was the only one with cultural prestige, and was the formal language of government. Over the course of the twentieth century, however, the written language was changed to resemble the modern spoken language, becoming the modern demotic language ( =EL= δημοτική =EN= , "of the people"), which is now the official language of the Greek and Cypriot states. The last change became effective as late as 1981, with the abolition of the polytonic system. This book is about the modern language, not classical or biblical Greek.
+=EN= Introduction
+=EN= This is the Greek alphabet:
+=EL= Αα Ββ Γγ Δδ Εε Ζζ Ηη Θθ Ιι Κκ Λλ Μμ Νν Ξξ Οο Ππ Ρρ Σσς Ττ Υυ Φφ Χχ Ψψ Ωω
+=EN= Each letter also has a name which is slightly different from how we say them in English. An excellent way to learn the Greek alphabet with good pronunciation is through an alphabet song, like this one on YouTube:
+=EN= Greek is generally pronounced as it is written. Six letters are virtually identical to ones in English, and are the subject of this section. Section 2 covers another 12 letters with similar sounds as in English but with different printed forms (some may be familiar from math and science classes). Section 3 covers the last six letters for which there is no exact equivalent in English. Section 4 covers digraphs, which are two letters that, when put together, sound different from each letter individually. (E.g. In English “ph” is a digraph for the sound /f/.) The summary covers other things that help with reading Greek, such as accent marks.
+=EN= IPA ( International Phonetic Alphabet ) letters are used for pronunciation:
+=EN= Letter — English Name — Greek Name — Pronunciation
+=EL= Α =EN=  =EL= α =EN= — alpha — =EL= άλφα =EN= — /a/, similar to f a ther *
+=EL= Ε =EN=  =EL= ε =EN= — epsilon — =EL= έψιλον =EN= — Somewhere between the /ɛ/ and the /e/ in the American pronunciation of c e met e ry ( in the same order )
+=EL= Ι =EN=  =EL= ι =EN= — iota (yota) — =EL= γιώτα =EN= — /i/ as in f ee t
+=EL= Κ =EN=  =EL= κ =EN= — kappa — =EL= κάπα =EN= — /k/ as in cook
+=EL= Ο =EN=  =EL= ο =EN= — omicron — =EL= όμικρον =EN= — /o/ as in B o at
+=EL= Τ =EN=  =EL= τ =EN= — tau — =EL= ταυ =EN= — /t/ as  in s t op **
+=EN= Notes:
+=EN= English pronounces /ɑ/ from the back of the mouth, whereas Greek makes /a/ from the front of the mouth.
+=EN= The Greek /t/ is unaspirated. It's without the extra puff of air at the end that English T has everywhere except after S.
+=EN= The capital letters are all exactly the same as in the Latin alphabet. The small letters show some subtle differences:
+=EN= The lowercase alpha looks similar to the 'single-story' lowercase 'ɑ' in English (not the double-story a).
+=EN= The lowercase epsilon looks like a miniature script e.
+=EN= The lowercase iota is written as a miniature of its uppercase letter with a tail, similar to a lowercase i in script (except the dot is excluded).
+=EN= Lowercase kappa can be written like a miniature version of the uppercase letter; however, the letter is also frequently written in its calligraphic form .
+=EN= The lowercase tau can be a miniature version of the capital one with a tail, whereas the Latin lowercase "t" is written with a cross-stroke.
+=EN= Knowing these few letters, you can already understand when a cartoon shows people shouting " =EL= α =EN= !" or " =EL= ο =EN= !". =EL= ο =EN= also happens to be the masculine article.
+=EN= Let's practice reading some more. For example, do you know the American band whose greatest hit was "Africa"? It's =EL= Τότο =EN= . (All solutions can be found at the bottom of this page)
+=EN= Why is there an accent on the omicron?
+=EN= This accent indicates that the stress should be on the =EL= ο =EN= . It's pronounced TOto, not toTO. Every Greek word of at least two syllables gets one accent indicating which syllable has primary stress. This is a great feature for learners, since - unlike in English or German for example - you don't have to memorize the stress.
+=EN= Here's another word for practice: =EL= κακάο =EN= . This is what the Greeks call cocoa. And =EL= κότα =EN= means "hen" in Greek.
+=EN= You have already begun to read Greek. Please continue with the next section Modern Greek/Lesson 1.2, which covers Greek letters with the same sound as in English but with different forms.
+=EN= Solutions
+=EL= Α α - Ι ι - Κ κ - Ο ο - Τ τ
+=EN= Greek — Transliteration — English
+=EL= Τότο =EN= — Tóto — Toto
+=EL= κακάο =EN= — kakáo — cocoa
+=EL= κότα =EN= — kóta — hen
+=EL= Κ κ
+=EN= Greek — Transliteration — English
+=EL= Κροατία =EN= — Kroatía — Croatia
+
+
+=EN= Lesson 01.2
+
+=EN= This is the second section of lesson 1, on the modern Greek alphabet. The last section covered the 6 letters with the same form and pronunciation as Latin letters:
+=EL= Α =EN= , =EL= α =EN= - alpha,
+=EL= Ε =EN= , =EL= ε =EN= - epsilon,
+=EL= Ι =EN= , =EL= ι =EN= - iota,
+=EL= Κ =EN= , =EL= κ =EN= - kappa,
+=EL= Ο =EN= , =EL= ο =EN= - omicron,
+=EL= Τ =EN= , =EL= τ =EN= - tau
+=EN= This section covers the 12 letters with sounds used in the Latin alphabet, but with different written forms in Greek.
+=EN= Letter — English Name — Greek Name — Pronunciation
+=EL= Β =EN=  =EL= β =EN= — beta — =EL= βήτα =EN= — /v/ as in victory
+=EL= Ζ =EN=  =EL= ζ =EN= — zeta — =EL= ζήτα =EN= — /z/ as in Zeus
+=EL= Η =EN=  =EL= η =EN= — eta — =EL= ήτα =EN= — /i/ as in panth e ism
+=EL= Λ =EN=  =EL= λ =EN= — lambda — =EL= λάμδα =EN= — /l/ as in Lesbos
+=EL= Μ =EN=  =EL= μ =EN= — mu — =EL= μι =EN= — /m/ as in Mediterranean
+=EL= Ν =EN=  =EL= ν =EN= — nu — =EL= νι =EN= — /n/ as in nautical
+=EL= Π =EN=  =EL= π =EN= — pi — =EL= πι =EN= — /p/ as in paraphrase
+=EL= Ρ =EN=  =EL= ρ =EN= — rho — =EL= ρο =EN= — / r, ɾ / as in the Spanish word "pero or perro"•
+=EL= Σ =EN=  =EL= σ =EN=  =EL= ς =EN= — sigma — =EL= σίγμα =EN= — /s/ as in soap
+=EL= Υ =EN=  =EL= υ =EN= — upsilon — =EL= ύψιλον =EN= — /i/ as in th e ology
+=EL= Φ =EN=  =EL= φ =EN= — phi — =EL= φι =EN= — /f/ as in feta
+=EL= Ω =EN=  =EL= ω =EN= — omega — =EL= ωμέγα =EN= — /o/ as in sc o pe
+=EN= Notes:
+=EL= Β =EN= , =EL= β =EN= is always a strong “V” sound. There is no single letter in Greek with the ‘b’ sound. The sound “b”, in Greek, is written with the diphthong ( two letters pronounced with a unique sound) =EL= μπ =EN= , which will be covered in a later section.
+=EL= Ρ =EN= , =EL= ρ =EN= makes the sound of a "tapped or trilled r". Both are made by vibrating your tongue against the roof of your mouth along the back of your front teeth. A "tapped r" is made by doing this only one time while a "trilled r" is made by holding the vibration. In Greek there isn't a difference if you make a trilled or tapped r", the speaker can do either. There are some people that can't perform this sound due to genetic factors.
+=EN= The diphthong " =EL= ντ =EN= " sounds like /d/ or /nd/, such as in =EL= αντίο =EN= /aˈdio/ and =EL= Βυζάντιο =EN= /viˈzandio/.
+=EN= Read the following Greek words, which are the same or similar to common English words ( =EL= ο =EN= , =EL= η =EN= , =EL= το =EN= , all mean “the”):
+=EL= η μαμά, η Κίνα, τρία, το άτομο, η μονοτονία, το μωβ, ο Νίκος, η πέννα, το φύλλο, ο καφέ, η ταβέρνα, το βιβλίο, η Ασία, ο παπά, το πάρκο, η Μαρία, η Άννα, ο Κώστας, ο Αλέκος, η Αμερική
+=EN= More Examples
+=EL= Ν ν
+=EN= width="30%" | Greek — width="30%" | Transliteration — width="30%" | English
+=EL= ΝΑΤΟ =EN= — NATO — North Atlantic Treaty Organisation
+=EL= Άννα =EN= — Ánna — Anna
+=EL= Ιράν =EN= — Irán — Iran
+=EL= Κίνα =EN= — Kína — China
+=EL= Τίρανα =EN= — Tírana — Tirana
+=EL= Ανόι =EN= — Anói — Hanoi
+=EL= Μ μ
+=EN= width="30%" | Greek — width="30%" | Transliteration — width="30%" | English
+=EL= μαμά =EN= — mamá — mom
+=EL= Μαρόκο =EN= — Maróko — Morocco
+=EL= Ομάν =EN= — Omán — Oman
+=EL= Αμμάν =EN= — Ammán — Amman
+=EL= Μαρκ =EN= — Mark — Mark
+=EL= Μαρία =EN= — María — =EL= Μ =EN= aria
+=EL= Μόνικα =EN= — Mónika — Monika
+=EL= αρμονία =EN= — armonía — harmony
+=EL= άτομο =EN= — átomo — atom
+=EL= μονοτονία =EN= — monotonía — monotony
+=EL= Ε ε
+=EN= width="30%" | Greek — width="30%" | Transliteration — width="30%" | English
+=EL= Αρμενία =EN= — Armenía — Armenia
+=EL= Κορέα =EN= — Koréa — Korea
+=EL= Κάρμεν =EN= — Kármen — Karmen
+=EL= Κατερίνα =EN= — Katerína — Catherine
+=EL= κέικ =EN= — kéik — cake
+=EL= κρέμα =EN= — kréma — creme
+=EL= κάμερα =EN= — kámera — camera
+=EL= Λ λ
+=EN= width="30%" | Greek — width="30%" | Transliteration — width="30%" | English
+=EL= αλκοόλ =EN= — alkoól — alcohol
+=EL= κιλό =EN= — kiló — kilo (kilogram)
+=EL= Ιταλία =EN= — Italía — Italy
+=EL= καραμέλα =EN= — karaméla — caramel
+
+
+=EN= Lesson 01.3
+
+=EN= Lesson 1: The Alphabet, Section 3
+=EN= The alphabet so far:
+=EL= Αα Ββ Εε Ζζ Ηη Ιι Κκ Λλ Μμ Νν Οο Ππ Ρρ Σσς Ττ Υυ Φφ Ωω
+=EN= The remaining letters are:
+=EN= Letter — English Name — Greek Name — Pronunciation
+=EL= Γ =EN=  =EL= γ =EN= — gamma — =EL= γάμα =EN= — No true English equivalent. /ʝ/ before /i/ ( =EL= καθη =EN=  =EL= γη =EN=  =EL= τής =EN= ) & /e/ ( =EL= Γε =EN=  =EL= νάρης =EN= ). /ɣ/ before /a/ ( =EL= μα =EN=  =EL= γα =EN=  =EL= ζί =EN= ) & /o/ ( =EL= Λί =EN=  =EL= γο =EN= ).
+=EL= Δ =EN=  =EL= δ =EN= — delta — =EL= δέλτα =EN= — /ð/ as in this
+=EL= Θ =EN=  =EL= θ =EN= — theta — =EL= θήτα =EN= — / =EL= θ =EN= / as in hypo th esis
+=EL= Ξ =EN=  =EL= ξ =EN= — xi — =EL= ξι =EN= — /ks/ as in exit
+=EL= Χ =EN=  =EL= χ =EN= — chi — =EL= χι =EN= — No true English equivalent. /ç/ before /i/ & /e/ as in human (some dialects). Before any other sound, /x/, pronounced from the back of the mouth like a cat hissing or German Bach ( =EL= τέχνη =EN= ).
+=EL= Ψ =EN=  =EL= ψ =EN= — psi — =EL= ψι =EN= — /ps/ as in syno ps is
+=EN= See the summary for the entire alphabet.
+=EN= Solutions
+=EL= Π π
+=EN= width="30%" | Greek — width="30%" | Transliteration — width="30%" | English
+=EL= Πεκίνο =EN= — Pekíno — Beijing
+=EL= Πιέρ =EN= — Piér — Pierre
+=EL= ρεπόρτερ =EN= — repórter — reporter
+=EL= πακέτο =EN= — pakéto — packet
+=EL= Πάολο =EN= — Páolo — Paolo
+=EL= Νεπάλ =EN= — Nepál — Nepal
+=EL= Μπ μπ
+=EN= width="30%" | Greek — width="30%" | Transliteration — width="30%" | English
+=EL= μπαρ =EN= — mpar — bar
+=EL= μπικίνι =EN= — mpikíni — bikini
+=EL= μπετόν =EN= — mpetón — beton
+=EL= μπανάνα =EN= — mpanána — banana
+=EL= Καμπέρα =EN= — Kampéra — Canberra
+=EL= Μπενίν =EN= — Mpenín — Benin
+=EL= Σ σ/ς
+=EN= width="30%" | Greek — width="30%" | Transliteration — width="30%" | English
+=EL= παπάς =EN= — papás — priest
+=EL= μπαμπάς =EN= — mpampás — papa, dad
+=EL= Πέτρος =EN= — Pétros — Peter
+=EL= Ισπανία =EN= — Ispanía — Spain
+=EL= Κόστα =EN=  =EL= Ρίκα =EN= — Kósta Ríka — Costa Rica
+=EL= Πακιστάν =EN= — Pakistán — Pakistan
+=EL= Σρι =EN=  =EL= Λάνκα =EN= — Sri Lánka — Sri Lanka
+=EL= Λάος =EN= — Láos — Laos
+=EL= Παρίσι =EN= — Parísi — Paris
+=EL= Όσλο =EN= — Óslo — Oslo
+=EL= Σαν =EN= — San — San
+=EL= Μπρισμπέιν =EN= — Mprismpéin — Brisbane
+=EL= Καράκας =EN= — Karákas — Caracas
+=EL= Σάο =EN=  =EL= Πάολο =EN= — Sáo Páolo — Sao Paolo
+=EL= Ελσίνκι =EN= — Elsínki — Helsinki
+=EL= ιστορία =EN= — istoría — history
+=EL= Ντ ντ
+=EN= width="30%" | Greek — width="30%" | Transliteration — width="30%" | English
+=EL= Σαντάμ =EN= — Santám — Saddam
+=EL= Μόντρεαλ =EN= — Móntreal — Montreal
+=EL= Τορόντο =EN= — Torónto — Toronto
+=EL= Ντολόρες =EN= — Ntolóres — Dolóres
+=EL= Αντόνιο =EN= — António — Antonio
+=EL= Μαντόννα =EN= — Mantónna — Madonna
+=EL= ντισκοτέκ =EN= — ntiskoték — discotheque
+=EL= στούντιο =EN= — stoúntio — studio
+=EL= Δ δ
+=EN= width="30%" | Greek — width="30%" | Transliteration — width="30%" | English
+=EL= Ιρλανδία =EN= — Irlandía — Ireland
+=EL= Καναδάς =EN= — Kanadás — Canada
+=EL= Ολλανδία =EN= — Ollandía — Holland
+=EL= Ανδόρρα =EN= — Andórra — Andorra
+=EL= Δανία =EN= — Danía — Denmark
+=EL= Ινδία =EN= — Indía — India
+=EL= Ιορδανία =EN= — Iordanía — Jordan
+=EL= Ισλανδία =EN= — Islandía — Iceland
+=EL= διαμάντι =EN= — diamánti — diamond
+=EL= διάλεκτος =EN= — diálektos — dialect
+=EL= Ανδρέας =EN= — Andréas — Andreas
+=EL= δισκέτα =EN= — diskéta — diskette
+=EL= Λονδίνο =EN= — Londíno — London
+=EL= Τολέδο =EN= — Tolédo — Toledo
+=EL= Ρόδος =EN= — Ródos — Rhodes
+
+
+=EN= Lesson 01.4
+
+=EN= This is the fourth lesson teaching you how to read, write and pronounce Greek. By this time, you're already more than halfway done. The rest of the letters will be easy to learn.
+=EN= Let's start with Eta:
+=EL= Η η
+=EN= Even though the capital letter looks like an H and the small letter looks somewhat like a small N, this is actually a vowel. In Hellenistic, Medieval, and Modern Greek, it is pronounced like the Spanish "i" (IPA [i]), same as the letter Iota. In Ancient Greek, it used to be pronounced like a long "e", as in the word "pain". That's why words which got derived in the past from Greek and are spelled with an Eta are actually spelled with an E in English, which is also a different sound from the original eta. An example: =EL= δημοκρατία =EN= became "democracy" and not "dimocracy" in English. In Attic Greek it must have sounded different from both. Fortunately, this reference to those English words is a way to know whether a Modern Greek word is spelled with Eta or Iota. In standard transliteration this letter is rendered as ī (the dash is used in order to distinguish it from Iota), while in names and toponyms it is transcribed simply as i (with the disadvantage of being unable to distinguish it from Iota). Sometimes h is used just because of the similarity of the respective capital letters, providing though a weird and wrong spelling. Practice your reading now:
+=EL= ακαδημία
+=EL= Κρήτη
+=EL= Αμερική
+=EL= ηλεκτρονικά
+=EL= Ισραήλ
+=EL= Ινδονησία
+=EL= Μαδρίτη
+=EL= Τρίπολη
+=EL= Άρης
+=EL= Σπάρτη
+=EL= Ταϊλάνδη
+=EN= There is yet another letter that sounds like i: upsilon.
+=EL= Υ υ
+=EN= The shape of this Greek letter seems to refer us to both Y and U, and that's correct: when English words derive from Greek ones, most of times this letter is rendered as Y in English and vice versa. Also, in very ancient Greek this letter was pronounced like the u in "rule" (IPA [u]) but later it transformed to the French U sound (German Ü, IPA [y], sound which doesn't exist in English). In medieval Greek the letter started sounding just like Iota and Eta. Example words:
+=EL= δυναμική
+=EL= ανάλυση
+=EL= Σύδνεϋ
+=EL= Τόκυο
+=EL= Συρία
+=EL= Υεμένη
+=EN= Now you're probably wondering how to write the u sound as in "rule" in Modern Greek. Greeks need two letters for this: Omikron and Upsilon ( =EL= ου =EN= ). This probably sounds familiar to those who have studied French, because French also spells [u] as "ou". Here are a lot of sample words with this letter combination, for practice:
+=EL= Ουκρανία
+=EL= Ρουμανία
+=EL= Τουρκία
+=EL= μουσική
+=EL= Καμπούλ
+=EL= Καλκούτα
+=EL= Ιερουσαλήμ
+=EL= Σεούλ
+=EL= Περού
+=EL= Ρουάντα
+=EN= Now you're going to learn another very important Greek letter: Omega.
+=EL= Ω ω
+=EN= This is the second variety of O in Greek. The O that you already learned is called Omikron, which translates to "small O". This one is called Omega, which translates to "big O". They are both pronounced the same, as o in obey. In standard transliteration, this letter is rendered as ō because in ancient Greek it had the sound of a long [o], which made it essentially a different vowel. Transcription in names and toponyms is usually just o. Sometimes unofficially it is rendered as w (inspired by the shape of the small letter), but this leads to weird and incorrect spelling, as in some pretty weird-looking transliterations, like "egw agapw". Knowing this letter (and the ones taught before), you can read some new words:
+=EL= Ιαπωνία
+=EL= Ρωσία
+=EL= ωροσκόπιο
+=EL= ερωτικός
+=EL= άρωμα
+=EL= Κώστας
+=EL= Κως
+=EL= Πορτ-ω-Πρενς
+=EL= Ρώμη
+=EL= Πολωνία
+=EN= The last letter I'd like to introduce to you in this lesson is Beta.
+=EL= Β β
+=EN= As I mentioned earlier, this letter sounds like an English V (IPA [v]), not like a B. That's why it is often used for English words that contain V or W. In classical Greek it was pronounced like English B, explaining the common origin of the two letters, but the pronunciation changed to V in Hellenistic Greek. Compare the sound of Beta to the sound of the Spanish 'B', which has a V sound unless it's found in the beginning of a word. Beta is generally used very often and there are lots of example words that you can use for practice:
+=EL= ασβέστης
+=EL= αμβροσία
+=EL= Βιετνάμ
+=EL= Βολιβία
+=EL= Λίβανος
+=EL= Ιβάν
+=EL= Οττάβα
+=EL= Κούβα
+=EL= Κουβέιτ
+=EL= Αλβανία
+=EL= Λίβερπουλ
+=EL= Βρετανία
+=EL= Βανκούβερ
+=EL= Μελβούρνη
+=EL= Βιέννη
+=EL= Βατικανό
+=EL= Βουδαπέστη
+=EL= Ελ Σαλβαδόρ
+=EL= Βέρνη
+=EL= Βομβάη
+=EL= Ρέυκιαβικ
+=EL= Κολομβία
+=EL= Βαρσοβία
+=EL= Λισαβόνα
+=EL= Δουβλίνο
+=EL= Ταϊβάν
+=EN= That's it for this lesson! If you didn't have trouble reading the example words, you're ready to continue with the next lesson!
+=EN= Solutions
+=EL= Η η
+=EN= width="30%" | Greek — width="30%" | Transliteration — width="30%" | English
+=EL= δημοκρατία =EN= — dīmokratía — democracy
+=EL= ακαδημία =EN= — akadīmía — academy
+=EL= Κρήτη =EN= — Krī́tī — Crete
+=EL= Αμερική =EN= — Amerikī́ — America
+=EL= ηλεκτρονικά =EN= — īlektroniká — electronics
+=EL= Ισραήλ =EN= — Israī́l — Israel
+=EL= Ινδονησία =EN= — Indonīsía — Indonesia
+=EL= Μαδρίτη =EN= — Madrítī — Madrid
+=EL= Τρίπολη =EN= — Trípolī — Tripoli
+=EL= Άρης =EN= — Árīs — Ares (Greek god of war)
+=EL= Σπάρτη =EN= — Spártī — Sparta
+=EL= Ταϊλάνδη =EN= — Taïlándī — Thailand
+=EL= Υ υ
+=EN= width="30%" | Greek — width="30%" | Transliteration — width="30%" | English
+=EL= δυναμική =EN= — dynamikī́ — dynamics
+=EL= ανάλυση =EN= — análysī — analysis
+=EL= Σύδνεϋ =EN= — Sýdneÿ — Sydney
+=EL= Τόκυο =EN= — Tókyo — Tokyo
+=EL= Συρία =EN= — Syría — Syria
+=EL= Υεμένη =EN= — Yeménī — Yemen
+=EL= Ου ου
+=EN= width="30%" | Greek — width="30%" | Transliteration — width="30%" | English
+=EL= Ουκρανία =EN= — Oukranía — Ukraine
+=EL= Ρουμανία =EN= — Roumanía — Romania
+=EL= Τουρκία =EN= — Tourkía — Turkey
+=EL= μουσική =EN= — mousikī́ — music
+=EL= Καμπούλ =EN= — Kampoúl — Kabul
+=EL= Καλκούτα =EN= — Kalkoúta — Calcutta
+=EL= Ιερουσαλήμ =EN= — Ierousalī́m — Jerusalem
+=EL= Σεούλ =EN= — Seoúl — Seoul
+=EL= Περού =EN= — Peroú — Peru
+=EL= Ρουάντα =EN= — Rouánta — Rwanda
+=EL= Ω ω
+=EN= width="30%" | Greek — width="30%" | Transliteration — width="30%" | English
+=EL= Ιαπωνία =EN= — Iapōnía — Japan
+=EL= Ρωσία =EN= — Rōsía — Russia
+=EL= ωροσκόπιο =EN= — ōroskópio — horoscope
+=EL= ερωτικός =EN= — erōtikós — erotic
+=EL= άρωμα =EN= — árōma — aroma
+=EL= Κώστας =EN= — Kṓstas — Kostas
+=EL= Κως =EN= — Kōs — Kos
+=EL= Πορτ =EN= - =EL= ω =EN= - =EL= Πρενς =EN= — Port-ō-Prens — Port-au-Prince
+=EL= Ρώμη =EN= — Rṓmī — Rome
+=EL= Πολωνία =EN= — Polōnía — Poland
+=EL= Β β
+=EN= width="30%" | Greek — width="30%" | Transliteration — width="30%" | English
+=EL= ασβέστης =EN= — asvéstīs — asbestos
+=EL= αμβροσία =EN= — amvrosía — ambrosia
+=EL= Βιετνάμ =EN= — Vietnám — Vietnam
+=EL= Βολιβία =EN= — Volivía — Bolivia
+=EL= Λίβανος =EN= — Lívanos — Lebanon
+=EL= Ιβάν =EN= — Iván — Ivan
+=EL= Οττάβα =EN= — Ottáva — Ottawa
+=EL= Κούβα =EN= — Koúva — Cuba
+=EL= Κουβέιτ =EN= — Kouvéit — Kuwait
+=EL= Αλβανία =EN= — Alvanía — Albania
+=EL= Λίβερπουλ =EN= — Líverpoul — Liverpool
+=EL= Βρετανία =EN= — Vretanía — Britain
+=EL= Βανκούβερ =EN= — Vankoúver — Vancouver
+=EL= Μελβούρνη =EN= — Melvoúrnī — Melbourne
+=EL= Βιέννη =EN= — Viénnī — Vienna
+=EL= Βατικανό =EN= — Vatikanó — Vatican
+=EL= Βουδαπέστη =EN= — Voudapéstī — Budapest
+=EL= Ελ =EN=  =EL= Σαλβαδόρ =EN= — El Salvadór — El Salvador
+=EL= Βέρνη =EN= — Vérnī — Bern
+=EL= Βομβάη =EN= — Vomváī — Bombay
+=EL= Ρέυκιαβικ =EN= — Réykiavik — Reykjavik
+=EL= Κολομβία =EN= — Kolomvía — Colombia
+=EL= Βαρσοβία =EN= — Varsovía — Warsaw
+=EL= Λισαβόνα =EN= — Lisavóna — Lisbon
+=EL= Δουβλίνο =EN= — Douvlíno — Dublin
+=EL= Ταϊβάν =EN= — Taïván — Taiwan
+
+
+=EN= Lesson 01.5
+
+=EN= This is the fifth lesson and second-to-last lesson teaching you how to read, write and pronounce Greek.
+=EN= The first new letter you'll learn is Phi:
+=EL= Φ φ
+=EN= Neither of the letters has any resemblance to English letters. The pronunciation is familiar though: it's just like an English F (IPA [f]). If English derived a word containing Phi from Greek, it is typically spelled with ph instead of simply f - just like in the letter name "Phi" itself. Practise using the following Greek words:
+=EL= φιλοσοφία
+=EL= φιλμ
+=EL= φεμινισμός
+=EL= φαρμακείο
+=EL= ελέφαντας
+=EL= Φίλιπ
+=EL= Αφρική
+=EL= Σαν Φρανσίσκο
+=EN= The next letter is easier again. This is Zeta:
+=EL= Ζ ζ
+=EN= The capital Zeta looks like a Z and the small Zeta looks like a more curvy version of it. It's pronounced as an English Z (IPA [z]), too. Easy, isn't it? Example words:
+=EL= ντίζελ
+=EL= Βραζιλία
+=EL= Τερέζα
+=EL= Βενεζουέλα
+=EL= Ζάμπια
+=EL= Ζιμπάμπουε
+=EL= Καζακστάν
+=EL= Νέα Ζηλανδία
+=EN= An interesting combination in Greek is Tau-Zeta:
+=EL= Τζ τζ
+=EN= This is pronounced as a combination of the sounds of Tau and Zeta (IPA [dz]). Although "j" is a letter in the English alphabet, there is no such letter in Greek. Instead, we use =EL= τζ =EN= , whose combined sounds make the "j" sound. =EL= τζ =EN= is not a letter in the Greek alphabet. It is what the previous statement says, just a sound coming from a combination of letters. In words derived from English, this combination is sometimes used to replace the j sound as in "journalist" or the g sound as in "general". There is a large Greek population that pronounced the letter combination as [dʒ], it is dependent one ones accent. Practise reading the following words:
+=EL= ατζέντα
+=EL= έιτζ
+=EL= Φίτζι
+=EL= Τζορτζ Μπους
+=EL= Αζερμπαϊτζάν
+=EL= Ρίο ντε Τζανέιρο
+=EL= Τζακάρτα
+=EL= Καμπότζη
+=EN= Now you're going to learn another very important Greek letter: Gamma.
+=EL= Γ γ
+=EN= This is equivalent of G in Greek, except that it isn't pronounced as a regular English G. When Gamma is followed by a 'light' vowel sound such as E or I, it is pronounced like the English Y in "year" (IPA [ʝ]). When it is followed by a 'dark' vowel sound such as A, O or U, it is pronounced in a way that doesn't exist in English, kind of like the ch in "Bach" or the lake "Loch Ness" in Scotland, with the difference that vocal chords should be vibrated when pronouncing it (IPA ). (Listen to a sound sample.)
+=EN= This letter comes up very often in Greek, so you'll have lots of opportunities to practise.
+=EL= Πορτογαλία
+=EL= φιγούρα
+=EL= Γερμανία
+=EL= Βουλγαρία
+=EL= βιολογία
+=EL= Βέλγιο
+=EL= γεωλογία
+=EL= πρόγραμμα
+=EL= γραφικά
+=EL= Αργεντινή
+=EL= Πράγα
+=EL= Νορβηγία
+=EL= Αλγερία
+=EL= Αφγανιστάν
+=EL= Γεωργία
+=EL= Γουατεμάλα
+=EL= Γουινέα
+=EL= Γρενάδα
+=EL= Μαδαγασκάρη
+=EN= A variation occurs when there are two Gammas in a row:
+=EL= γγ
+=EN= This combination is pronounced like the ng in the English word "finger" (IPA: [ŋg]). Examples:
+=EL= Ουγγαρία
+=EL= Αγγλία
+=EL= Μογγολία
+=EL= άγγελος
+=EN= Finally, how to spell the actual [g] sound as in "garden"? For that, you need two letters again: Gamma and Kappa.
+=EL= Γκ γκ
+=EN= Sometimes when this combination is at the middle of words then it represents the sound ng in the English word "finger" (like =EL= γγ =EN= ), but when the word is a foreign loanword and the intention is to have a [g] sound, then it is pronounced as [g]. Though, this detail is not very significant for the pronunciation and it is not wrong to always pronounce =EL= γκ =EN= as a [g] sound.
+=EN= Greek words you already know that include this combination are:
+=EL= γκαράζ
+=EL= γκέτο
+=EL= Γκάνα
+=EL= Αγκόλα
+=EL= γκάλοπ
+=EL= γκαλερί
+=EL= Σανγκάη
+=EL= Κογκό
+=EL= Μπανγκλαντές
+=EN= That's it for this lesson! If you didn't have trouble reading the example words, you're ready to continue with the next lesson!
+=EN= Solutions
+=EL= Φ φ
+=EN= width="30%" | Greek — width="30%" | Transliteration — width="30%" | English
+=EL= φιλοσοφία =EN= — filosofía — philosophy
+=EL= φιλμ =EN= — film — film
+=EL= φεμινισμός =EN= — feminismós — feminism
+=EL= φαρμακείο =EN= — farmakeío — pharmacy
+=EL= ελέφαντας =EN= — eléfantas — elephant
+=EL= Φίλιπ =EN= — Fílip — Philip
+=EL= Αφρική =EN= — Afrikī́ — Africa
+=EL= Σαν =EN=  =EL= Φρανσίσκο =EN= — San Fransísko — San Francisco
+=EL= Ζ ζ
+=EN= width="30%" | Greek — width="30%" | Transliteration — width="30%" | English
+=EL= ντίζελ =EN= — ntízel — diesel
+=EL= Βραζιλία =EN= — Vrazilía — Brazil
+=EL= Τερέζα =EN= — Teréza — Theresa
+=EL= Βενεζουέλα =EN= — Venezouéla — Venezuela
+=EL= Ζάμπια =EN= — Zámpia — Zambia
+=EL= Ζιμπάμπουε =EN= — Zimpámpoue — Zimbabwe
+=EL= Καζακστάν =EN= — Kazakstán — Kazakhstan
+=EL= Νέα =EN=  =EL= Ζηλανδία =EN= — Néa Zīlandía — New Zealand
+=EL= Τζ τζ
+=EN= width="30%" | Greek — width="30%" | Transliteration — width="30%" | English
+=EL= ατζέντα =EN= — atzénta — agenda
+=EL= έιτζ =EN= — éitz — Aids
+=EL= Φίτζι =EN= — Fítzi — Fiji
+=EL= Τζορτζ =EN=  =EL= Μπους =EN= — Tzortz Mpous — George Bush
+=EL= Αζερμπαϊτζάν =EN= — Azermpaïtzán — Azerbaijan
+=EL= Ρίο =EN=  =EL= ντε =EN=  =EL= Τζανέιρο =EN= — Río nte Tzanéiro — Rio de Janeiro
+=EL= Τζακάρτα =EN= — Tzakárta — Jakarta
+=EL= Καμπότζη =EN= — Kampótzī — Cambodia
+=EL= Γ γ
+=EN= width="30%" | Greek — width="30%" | Transliteration — width="30%" | English
+=EL= Πορτογαλία =EN= — Portogalía — Portugal
+=EL= φιγούρα =EN= — figoúra — figure
+=EL= Γερμανία =EN= — Germanía — Germany
+=EL= Βουλγαρία =EN= — Voulgaría — Bulgaria
+=EL= βιολογία =EN= — viología — biology
+=EL= Βέλγιο =EN= — Vélgio — Belgium
+=EL= γεωλογία =EN= — geōlogía — geology
+=EL= πρόγραμμα =EN= — prógramma — program
+=EL= γραφικά =EN= — grafiká — graphics
+=EL= Αργεντινή =EN= — Argentinī́ — Argentina
+=EL= Πράγα =EN= — Prága — Prague
+=EL= Νορβηγία =EN= — Norvīgía — Norway
+=EL= Αλγερία =EN= — Algería — Algeria
+=EL= Αφγανιστάν =EN= — Afganistán — Afghanistan
+=EL= Γεωργία =EN= — Geōrgía — Georgia
+=EL= Γουατεμάλα =EN= — Gouatemála — Guatemala
+=EL= Γουινέα =EN= — Gouinéa — Guinea
+=EL= Γρενάδα =EN= — Grenáda — Grenada
+=EL= Μαδαγασκάρη =EN= — Madagaskárī — Madagascar
+=EL= γγ
+=EN= width="30%" | Greek — width="30%" | Transliteration — width="30%" | English
+=EL= Ουγγαρία =EN= — Ouggaría — Hungary
+=EL= Αγγλία =EN= — Agglía — England
+=EL= Μογγολία =EN= — Moggolía — Mongolia
+=EL= άγγελος =EN= — ággelos — angel
+=EL= Γκ γκ
+=EN= width="30%" | Greek — width="30%" | Transliteration — width="30%" | English
+=EL= γκαράζ =EN= — gkaráz — garage
+=EL= γκέτο =EN= — gkéto — ghetto
+=EL= Γκάνα =EN= — Gkána — Ghana
+=EL= Αγκόλα =EN= — Agkóla — Angola
+=EL= γκάλοπ =EN= — gkálop — gallop
+=EL= γκαλερί =EN= — gkalerí — gallery
+=EL= Σανγκάη =EN= — Sangkáī — Shanghai
+=EL= Κογκό =EN= — Kogkó — Congo
+=EL= Μπανγκλαντές =EN= — Mpangklantés — Bangladesh
+
+
+=EN= Lesson 01.6
+
+=EN= This is the last actual lesson teaching you how to read, write and pronounce Greek. After this lesson you will know all Greek letters and the only thing you'll still have to learn are a few letter combinations, which will be treated in the "Wrapping up" lesson.
+=EN= The next letter you should learn is Theta:
+=EL= Θ θ
+=EN= Both the upper and lowercase letters look different from the Latin alphabet. This letter is pronounced as the th in thumb and coincidentally the IPA symbol for this sound is a lowercase Theta: [ =EL= θ =EN= ]. Here are some sample words that you should be able to read now:
+=EL= μαθηματικά
+=EL= κιθάρα =EN= (a musical instrument)
+=EL= Θεσσαλονίκη
+=EL= θεραπεία
+=EL= απαθής
+=EL= αθλητής
+=EL= αμφιθέατρο
+=EL= ανθολ =EN= o =EL= γία
+=EL= ανθρωπολογία
+=EL= αντιπαθητικός
+=EN= Now for a letter that looks somewhat familiar again:
+=EL= Χ χ
+=EN= This is the letter Chi. The uppercase letter looks exactly like an X and the lowercase letter is slimmer and drops below the baseline like an English y. The pronunciation is not like X though. It's either of two sounds: when Chi is followed by a 'light' vowel sound such as e or i, it sounds like the h in English huge, (IPA [ç]) (which is equivalent to the ch in German Ich). When it is followed by any other vowel sound or by a consonant, it is pronounced like the ch in the Scottish word loch or the German word Bach (IPA [x]).
+=EN= Some words for practise:
+=EL= τεχνολογία
+=EL= Χιλή
+=EL= συγχρονίζω
+=EL= Χουάν =EN= (Spanish name)
+=EL= Χοσέ =EN= (another Spanish name)
+=EL= Κοπεγχάγη
+=EL= Ζυρίχη
+=EL= Νέο Δελχί
+=EL= Στοκχόλμη
+=EL= αραχνοφοβία
+=EN= Now you're probably wondering how to write the x (ks) sound that is rather common in Greek. The answer is the letter Xi:
+=EL= Ξ ξ
+=EN= This letter looks unfamiliar, but it sounds exactly like the English x as in axe (IPA [ks]).
+=EN= Here are some examples:
+=EL= ξενοφοβία
+=EL= Μεξικό
+=EL= Βρυξέλλες
+=EL= εξάγωνο
+=EL= Λουξεμβούργο
+=EL= Αλέξανδρος
+=EL= ορθόδοξος
+=EL= λεξικό
+=EL= οξυγόνο
+=EN= The very last Greek letter to learn is Psi.
+=EL= Ψ ψ
+=EN= Psi is pronounced like ps as in apse (IPA [ps]). There are not that many English words with this letter combination, but in Greek it is more common. Practise reading:
+=EL= ψυχολογία
+=EL= ψυχίατρος
+=EL= αποκάλυψη
+=EL= αυτοψία
+=EN= Solutions
+=EL= Θ θ
+=EN= width="30%" | Greek — width="30%" | Transliteration — width="30%" | English
+=EL= μαθηματικά =EN= — mathīmatiká — mathematics
+=EL= κιθάρα =EN= — kithára — guitar
+=EL= Θεσσαλονίκη =EN= — Thessaloníkī — Thessaloniki
+=EL= θεραπεία =EN= — therapeía — therapy
+=EL= απαθής =EN= — apathī́s — apathetic
+=EL= αθλητής =EN= — athlītī́s — athlete
+=EL= αμφιθέατρο =EN= — amfithéatro — amphitheatre
+=EL= ανθολ =EN= o =EL= γία =EN= — anthología — anthology
+=EL= ανθρωπολογία =EN= — anthrōpología — anthropology
+=EL= αντιπαθητικός =EN= — antipathītikós — antipathetic
+=EL= Χ χ
+=EL= τεχνολογία =EN= — technología — technology
+=EL= Χιλή =EN= — Chilī́ — Chile
+=EL= συγχρονίζω =EN= — sygchronízo — synchronize
+=EL= Χουάν =EN= — Chouán — Juan
+=EL= Χοσέ =EN= — Chosé — José
+=EL= Κοπεγχάγη =EN= — Kopegchágī — Copenhagen
+=EL= Ζυρίχη =EN= — Zyríchī — Zurich
+=EL= Νέο =EN=  =EL= Δελχί =EN= — Néo Delchí — New Delhi
+=EL= Στοκχόλμη =EN= — Stokchólmī — Stockholm
+=EL= αραχνοφοβία =EN= — arachnofovía — arachnophobia
+=EL= Ξ ξ
+=EL= ξενοφοβία =EN= — xenofovía — xenophobia
+=EL= Μεξικό =EN= — Mexikó — Mexico
+=EL= Βρυξέλλες =EN= — Bryxélles — Brussels
+=EL= εξάγωνο =EN= — exágōno — hexagon
+=EL= Λουξεμβούργο =EN= — Louxemvoúrgo — Luxembourg
+=EL= Αλέξανδρος =EN= — Aléxandros — Alexander
+=EL= ορθόδοξος =EN= — orthódoxos — orthodox
+=EL= λεξικό =EN= — lexikó — lexicon
+=EL= οξυγόνο =EN= — oxygóno — oxygen
+=EL= Ψ ψ
+=EN= width="30%" | Greek — width="30%" | Transliteration — width="30%" | English
+=EL= ψυχολογία =EN= — psychología — psychology
+=EL= ψυχίατρος =EN= — psychíatros — psychiatrist
+=EL= αποκάλυψη =EN= — apokálypsī — apocalypse
+=EL= αυτοψία =EN= — autopsía — autopsy
+=EN= That's all the letters done, there is a summary page following here.
+
+
+=EN= Lesson 01.7
+
+=EN= There are 24 letters in the Greek alphabet, 17 consonants and 7 vowels.
+=EN= Syllables
+=EN= The “ultimate” is the last syllable of a word.
+=EN= The penultimate is the second to last syllable of a word.
+=EN= The anti penultimate is the third from last syllable in a word.
+=EN= The Accent Mark ( =EL= ο =EN=  =EL= τόνος =EN= ). Every Greek word with more than one syllable must have a tonos on one of the last three syllables. The tonos shows which syllable to emphasize when saying the word. Emphasis is shown verbally by making that syllable a little louder, drawing it out a little more, or saying it more sharply. (There is a specific rule for certain long words, which have two accent marks, which is not often encountered and will not be covered here). A tonos is also used to distinguish words spelled the same but with different meanings ( =EL= πως =EN= =that and =EL= πώς =EN= =How?).
+=EN= The tonos marks the syllable that receives the emphasis. Emphasis is very important. The meaning of words spelled or sounding the same, changes with an emphasis on different syllables.
+=EN= The Alphabet
+=EN= Letter — Name — Name (transliterated) — Pronunciation — As in
+=EL= Α =EN=  =EL= α =EN= — =EL= άλφα =EN= — alfa — /a/ — aardvark
+=EL= Β =EN=  =EL= β =EN= — =EL= βήτα =EN= — vita — /v/ — van
+=EL= Γ =EN=  =EL= γ =EN= — =EL= γάμμα =EN= — gamma — /ɣ/ — Transliterating =EL= γ =EN= would be very tricky, if at all possible, in English. But if you're a total Spanish speaker, then it is familiar to you that it's the g sound in the word fuego!
+=EL= Δ =EN=  =EL= δ =EN= — =EL= δέλτα =EN= — dhelta — /ð/ — this
+=EL= Ε =EN=  =EL= ε =EN= — =EL= έψιλον =EN= — epsilon — /e/ — letter
+=EL= Ζ =EN=  =EL= ζ =EN= — =EL= ζίτα =EN= — zita — /z/ — ozone
+=EL= Η =EN=  =EL= η =EN= — =EL= ήτα =EN= — ita — /i/ — wing
+=EL= Θ =EN=  =EL= θ =EN= — =EL= θήτα =EN= — thita — / =EL= θ =EN= / — thanks
+=EL= Ι =EN=  =EL= ι =EN= — =EL= ιώτα =EN= — iota — /i/ — wing
+=EL= Κ =EN=  =EL= κ =EN= — =EL= κάππα =EN= — kappa — /k/ — cat
+=EL= Λ =EN=  =EL= λ =EN= — =EL= λάμδα =EN= — lamda — /l/ — light
+=EL= Μ =EN=  =EL= μ =EN= — =EL= μι =EN= — mu — /m/ — market
+=EL= Ν =EN=  =EL= ν =EN= — =EL= νι =EN= — nu — /n/ — not
+=EL= Ξ =EN=  =EL= ξ =EN= — =EL= ξι =EN= — xi — /ks/ — next
+=EL= Ο =EN=  =EL= ο =EN= — =EL= όμικρον =EN= — omikron — /o/ — pot
+=EL= Π =EN=  =EL= π =EN= — =EL= πι =EN= — pi — /p/ — spit
+=EL= Ρ =EN=  =EL= ρ =EN= — =EL= ρο =EN= — rho — /r/ — =EL= ρ =EN= is a trilled (rolled) r, which isn't found in English. An example from another language is the Spanish word for car, carro.
+=EL= Σ =EN=  =EL= σ =EN=  =EL= ς =EN= * — =EL= σίγμα =EN= — sigma — /s/ — sister
+=EL= Τ =EN=  =EL= τ =EN= — =EL= ταυ =EN= — taf — /t/ — top
+=EL= Υ =EN=  =EL= υ =EN= — =EL= ύψιλον =EN= — ypsilon — /i/ — wing
+=EL= Φ =EN=  =EL= φ =EN= — =EL= φι =EN= — fi — /f/ — foot
+=EL= Χ =EN=  =EL= χ =EN= — =EL= χι =EN= — chi — /x/ — bach
+=EL= Ψ =EN=  =EL= ψ =EN= — =EL= ψι =EN= — psi — /ps/ — lips
+=EL= Ω =EN=  =EL= ω =EN= — =EL= ωμέγα =EN= — omega — /o/ — pot
+=EL= ς =EN= is used at the end of a word only.
+=EN= Vowels
+=EN= Combination — Pronunciation — As in
+=EL= αι =EN= — /e/ — tell
+=EL= ει =EN= — /i/ — sting
+=EL= οι =EN= — /i/ — sting
+=EL= ου =EN= — /u/ — tool
+=EL= αυ =EN= — /av/ — slav
+=EN= /af/ — after
+=EL= ευ =EN= — /ev/ — bevel
+=EN= /ef/ — left
+=EN= Consonants
+=EN= Combination — Pronunciation
+=EL= μπ =EN= - — /b/
+=EN= - =EL= μπ =EN= - — /mb/
+=EL= ντ =EN= - — /d/
+=EN= - =EL= ντ =EN= - — /nd/
+=EL= γκ =EN= - — /g/
+=EN= - =EL= γκ =EN= - — /ng/
+=EN= - =EL= γγ =EN= - — /ng/
+=EL= τζ =EN= - — /dz/
+=EL= τσ =EN= - — /ts/
+=EN= These consonant combinations are all pronounced as one sound, not two, and many are pronounced in different ways depending on one's dialect. One example is the sound =EL= τσ =EN= which is pronounced as /ts/ch/ or a mix of both not found in English. Furthermore, these letter combinations are the only ones that change the letters sound, but they aren't the only combinations. In fact, if any two consonants within the same syllable are next to each other they are pronounced as one sound. Examples: =EL= χτιζω =EN= and =EL= τεχνη =EN= .
+=EN= Footnotes
+
+
+=EN= Lesson 02.1
+
+=EN= Lesson 2.1: Common Greek Expressions
+=EN= This table will get you started speaking Greek. Don't worry for now that there isn't much explanation, here we just want to familiarise ourselves with the sounds and learn a few expressions which you might commonly hear.
+=EL= Ελληνικά =EN= — Greek
+=EL= Γεια =EN=  =EL= σας =EN= — Hi (formal/plural)
+=EL= Γεια =EN=  =EL= σου =EN= — Hi (informal/singular)
+=EL= Καλημέρα =EN= — Good morning
+=EL= Καλησπέρα =EN= — Good evening
+=EL= Καληνύχτα =EN= — Good night
+=EL= Παρακαλώ =EN= — Please
+=EL= Ευχαριστώ =EN= — Thank you
+=EL= Εκείνο =EN= — That one
+=EL= Πόσο =EN=  =EL= κάνει =EN= ; — How much?
+=EL= Αγγλικά =EN= — English
+=EL= Ναι =EN= — Yes (this is a faux ami for speakers of many European languages)
+=EL= Όχι =EN= — No
+=EL= Συγγνώμη =EN= — Sorry
+=EL= Δεν =EN=  =EL= καταλαβαίνω =EN= — I don't understand
+=EL= Πού =EN=  =EL= είναι =EN=  =EL= η =EN=  =EL= τουαλέτα =EN= ; — Where is the bathroom?
+=EL= Γεια =EN=  =EL= μας =EN= — "Good health/cheers" (Generic toast)
+=EL= Μιλάτε =EN=  =EL= αγγλικά =EN= ; — Do you speak English?
+=EN= Keep practicing, and then when you're ready, move on to the next lesson.
+
+
+=EN= Lesson 02.2
+
+=EN= Lesson 2.2: Greetings
+=EN= In this lesson, you will learn to greet people and ask how they are. You do not need any prior knowledge of Greek, but you do need to be able to read it.
+=EN= Dialogue
+=EN= Hello!
+=EL= Αγγλικά — Ελληνικά
+=EN= Hi! — =EL= Γεια =EN= !
+=EN= Hello! — =EL= Γεια =EN=  =EL= σου =EN= !
+=EN= Hello! (formal) — =EL= Γεια =EN=  =EL= σας =EN= !
+=EN= Good morning! — =EL= Καλημέρα =EN= !
+=EN= Good afternoon! — K =EL= αλό =EN=  =EL= απόγευμα =EN= !
+=EN= Good evening! — =EL= Καλησπέρα =EN= !
+=EN= Good night! — =EL= Καληνύχτα =EN= !
+=EN= Goodbye — =EL= Αντίο
+=EN= Notes
+=EN= Remember that =EL= Γεια =EN=  =EL= σου =EN= can be used to say hello and goodbye.
+=EN= The most formal way to greet is =EL= χαίρετε =EN= !
+=EN= Examples
+=EL= Γεια σας! Πώς είστε;
+=EN= How are you?
+=EL= Αγγλικά — Ελληνικά
+=EN= How are you? — =EL= Πώς =EN=  =EL= είσαι =EN= ;
+=EL= Πώς είστε;
+=EL= Τί κάνεις;
+=EL= Τί κάνετε;
+=EN= Very well! — =EL= πολύ =EN=  =EL= καλά =EN= !
+=EN= Well! — =EL= καλά =EN= !
+=EL= ΟΚ. — Εντάξει
+=EN= So so. — =EL= Έτσι =EN=  =EL= κι =EN=  =EL= έτσι =EN= .
+=EN= Fairly well. — =EL= Αρκετά =EN=  =EL= καλά =EN= .
+=EN= And you? — ..., =EL= εσύ =EN= ;
+=EN= Thank you! — =EL= Ευχαριστώ
+=EN= Notes
+=EN= The answer to =EL= Πώς =EN=  =EL= είσαι =EN= ; could be =EL= είμαι =EN=  =EL= καλά =EN= or it could simply be =EL= καλά =EN= .
+=EL= Τί =EN=  =EL= κάνεις =EN= ; can be used instead of =EL= Πώς =EN=  =EL= είσαι =EN= ; and in this case, the longer form of the answer would be again =EL= είμαι =EN=  =EL= καλά =EN= .
+=EN= The most formal way to greet is =EL= χαίρετε =EN= !
+=EN= Examples
+=EN= Example 1 (informal)
+=EL= Α: Γεια! Τί κάνεις;
+=EL= Β: Πολύ καλά, εσύ;
+=EL= Α: Καλά!
+=EN= Example 2 (informal)
+=EL= Α =EN= : =EL= Γεια =EN=  =EL= σου =EN= ! E =EL= ίσαι =EN=  =EL= καλά =EN= ;
+=EN= Hello! Are you well?
+=EL= Β: Ναι, είμαι καλά, εσύ;
+=EN= Yes, I'm well and you?
+=EL= Α: Είμαι πολύ καλά!
+=EN= I'm very well!
+=EN= Example 3 (formal)
+=EL= Α: Γεια σας! Πώς είστε;
+=EL= Β: Είμαι αρκετά καλά, εσείς;
+=EL= Α: Καλά, ευχαριστώ!
+=EN= Explanations
+=EN= You have probably already noticed the words =EL= είμαι =EN= , =EL= είσαι =EN= and =EL= είστε =EN= . These are three forms of 'to be', corresponding to I am; you are (singular) ; and you are (plural). The =EL= είμαι =EN= needs to be changed into different forms to reflect different meanings. The verb =EL= είμαι =EN= is an irregular verb so the way it is conjugated (changed to mean something slightly different) does not follow any pattern. So it needs to be learned by heart. But for the moment, all we need are these three forms.
+=EN= If we look at the second mini dialog in the above examples, we notice the =EL= είσαι =EN=  =EL= καλά =EN= ; question. This illustrates how yes-no question are formed in Greek. They are formed simply by intonation with no word order change. When we talk about yes-no question, we talk about questions of the form 'Are you' or 'Do you ' e.g. Are you hungry? or Do you like apples?. Further yes-no questions can be formed like this. For example: ' =EL= Είσαι =EN=  =EL= εντάξει =EN= ;'
+=EN= In this lesson, you might have noticed that other questions are formed with the words =EL= τί =EN= and =EL= πώς =EN= . These two words are used to form questions. They correspond to what and how in English. In Greek, simple questions involving these two words are formed by placing the question word at the beginning of the sentence. For example, ' =EL= Πώς =EN=  =EL= είστε =EN= ;' and ' =EL= Τί =EN=  =EL= κάνεις =EN= ;'.
+=EN= You definitely must have noticed that in Greek the question mark is replaced by a semicolon.
+=EN= Summary
+=EN= We have learnt the ways to say hello. ( =EL= Γεια =EN=  =EL= σου =EN= ! =EL= Γεια =EN= !)
+=EN= We now know how to ask how someone is. ( =EL= Πώς =EN=  =EL= είστε =EN= ; =EL= Τί =EN=  =EL= κάνεις =EN= ;)
+=EN= We are able to answer how we are and ask in return. ( =EL= καλά =EN= ! =EL= Είμαι =EN=  =EL= εντάξει =EN= .)
+=EN= We have introduced how to form yes-no questions. (E =EL= ίσαι =EN=  =EL= καλά =EN= ;)
+=EN= We can form simple questions with =EL= τί =EN= and =EL= πώς =EN= . ( =EL= Τί =EN=  =EL= κάνεις =EN= ; =EL= Πώς =EN=  =EL= είστε =EN= ;)
+=EN= The next step
+=EN= You should now do the exercise related to each section (found here), or if you're feeling very confident go to the next lesson, lesson 2.
+
+
+=EN= Lesson 03.1
+
+=EN= Lesson 3.1: Case, Number, Gender, and Article
+=EN= This lesson outlines the basics of case, number, gender, and article in Greek grammar. Greek pronouns, adjectives and articles must have endings that agree in case, number and gender, with the noun they describe.
+=EN= Case
+=EN= In English, only pronouns have a case (i.e. I/me/my), but in Greek all nouns have a case. The Greek word for case is =EL= πτώσεις =EN= . The cases are usually formed by changing the ending of the noun. They help identify how a noun is being used in a sentence.
+=EL= Αγγλικά =EN= — =EL= Ελληνικά =EN= — Description
+=EN= Nominative — =EL= Ονομαστική =EN= — The noun is the subject of a verb
+=EN= Genitive — =EL= Γενική =EN= — The noun is in possession of an object
+=EN= Accusative — =EL= Αιτιατική =EN= — The noun is the object of a verb or preposition
+=EN= Vocative — =EL= Κλητική =EN= — The noun is being addressed
+=EN= Ancient Greek had a separate case for direct objects (Accusative) and indirect objects (Dative), but modern Greek uses the Accusative case for both, except in some instances where the Genitive case is used for indirect objects.
+=EN= In the following example, "the bag of the girl" could also be written "the girl's bag", but the form used below is closer to the way the Genitive case is used in Greek.
+=EN= The woman — has — the bag — of the girl.
+=EN= Nominative — (verb) — Accusative — Genitive
+=EN= Number
+=EN= Just like in English, Greek nouns can either be singular or plural.
+=EN= Gender
+=EN= Greek has three genders: masculine, feminine, and neuter.
+=EN= Only in the case of animals or people does the grammatical gender correspond to the normal use of the word gender. For all other nouns, it is best to simply think of their gender as a way of classifying them into different categories.
+=EN= Greek uses articles that are similar to those present in English. In English, the definite article is: the (singular and plural, countable and uncountable). The definite article refers to a specific object or person. The indefinite articles are: a before a consonant or consonant sound and an before a vowel or vowel sound. The indefinite articles refer to a generic object or person. The definite articles in Greek are =EL= ο =EN= , =EL= η =EN= , and =EL= το =EN= . The indefinite articles in Greek are =EL= ένα =EN= ( =EL= ν =EN= ), =EL= μία =EN= / =EL= μια =EN= , =EL= ένα =EN= .
+=EN= Summary
+=EN= This lesson introduced the concept of case, gender, number, and article in Greek. Case is a way of expressing the grammatical purpose of a noun. The cases in Greek are Nominative, Genitive, Accusative, and Vocative. Number is a way of identifying the quantity of a noun. Number can either be singular or plural. Gender is best seen as a way of categorizing nouns into groups. The genders in Greek are masculine, feminine, and neuter. An article is a way of further identifying how a noun is being used in a sentence. Greek has both a definite and indefinite article.
+=EN= Exercises
+=EN= There are exercises available here.
+
+
+=EN= Lesson 03.2
+
+=EN= Lesson 3.2: Gender of Nouns
+=EN= In Lesson 3.1 we saw that in modern Greek there are three genders, masculine, feminine, and neuter. Every noun has a gender. For some nouns this is obvious (like actor and actress in English), but for some it is less obvious. The endings of nouns often help to identify the gender, though there are many exceptions. Later we will see that adjectives have to agree with the gender of the nouns, as well as some of the question words. For now though, we introduce the definite article for each gender, and some common nouns.
+=EN= Masculine nouns
+=EL= Σκύλος =EN= , dog, is a masculine noun. Note the different forms of the definite article.
+=EN= Case — Singular — - — Plural — -
+=EN= Nominative — =EL= ο =EN=  =EL= σκύλος =EN= — the dog — =EL= οι =EN=  =EL= σκύλοι =EN= — the dogs
+=EN= Accusative — =EL= τον =EN=  =EL= σκύλο =EN= — the dog — =EL= τους =EN=  =EL= σκύλους =EN= — the dogs
+=EN= NOTE: Previously it was possible to drop the " =EL= ν =EN= " at the end of =EL= τον =EN= under certain circumstances. In Modern Greek (as of very recently) this is no longer true, and the masculine definite article should always be =EL= τον =EN= , though you will find lots of counter-examples still.
+=EN= The ending - =EL= ος =EN= is the most common one for masculine nouns, and =EL= σκύλος =EN= demonstrates their regular pattern. Another noun in -o =EL= ς =EN= is =EL= άνθρωπος =EN= (e.g. anthropology), human/man
+=EL= Ο =EN=  =EL= σκύλος =EN=  =EL= δαγκώνει =EN=  =EL= τον =EN=  =EL= άνθρωπο =EN= . — The dog bites the man.
+=EL= Ο =EN=  =EL= άνθρωπος =EN=  =EL= δαγκώνει =EN=  =EL= τον =EN=  =EL= σκύλο =EN= . — The man bites the dog.
+=EN= Although - =EL= ος =EN= is by far the most common ending for masculine nouns, there are others, including
+=EN= - =EL= ας =EN= as in =EL= πατέρας =EN= , father, and - =EL= ης =EN= , as in =EL= ναύτης =EN= , sailor..
+=EN= For example: =EL= Ο =EN=  =EL= σκύλος =EN=  =EL= δαγκώνει =EN=  =EL= τον =EN=  =EL= πατέρα =EN= . The dog bites the father.
+=EN= Feminine nouns
+=EN= The noun =EL= Η =EN=  =EL= ώρα =EN= (the hour, the time) is shown below:
+=EN= Case — Singular — - — Plural — -
+=EN= Nominative — =EL= η =EN=  =EL= ώρα =EN= — the hour — =EL= οι =EN=  =EL= ώρες =EN= — the hours
+=EN= Accusative — =EL= την =EN=  =EL= ώρα =EN= — the hour — =EL= τις =EN=  =EL= ώρες =EN= — the hours
+=EN= NOTE: With the feminine accusative the final =EL= ν =EN= of =EL= την =EN= can be dropped under certain circumstances, but should be retained if the noun starts with a vowel, or =EL= κ =EN= , =EL= π =EN= , =EL= τ =EN=  =EL= χ =EN= , =EL= θ =EN= , =EL= ξ =EN=  =EL= φ =EN= , =EL= ψ =EN= , =EL= σ
+=EL= Πάω =EN=  =EL= στην =EN=  =EL= Θάλασσα =EN= — I go to the sea.
+=EL= Πάω =EN=  =EL= στη =EN=  =EL= δουλειά =EN= — I go to (the) work.
+=EN= NOTE: The presence of the additional sigma is because I'm going TO the sea, and =EL= σε =EN= + accusitive gets abbreviated, this will be explained more fully in TBC and serves only as a common example for now.
+=EN= Neuter nouns
+=EL= Το =EN=  =EL= παιδί =EN= (the child) is an example of a neuter noun.
+=EN= Case — Singular — - — Plural — -
+=EN= Nominative — =EL= το =EN=  =EL= παιδί =EN= — the child — =EL= τα =EN=  =EL= παιδιά =EN= — the children
+=EN= Accusative — =EL= το =EN=  =EL= παιδί =EN= — the child — =EL= τα =EN=  =EL= παιδιά =EN= — the children
+=EN= Below is an example of a sentence using the noun.
+=EN= T =EL= ο =EN=  =EL= παιδί =EN=  =EL= έχει =EN=  =EL= το =EN=  =EL= σκύλο =EN= . — The child has the dog.
+=EN= Summary Table
+=EN= A summary table of the definitive article. Note that the " =EL= ν =EN= " is kept only if the following word starts with =EL= κ =EN= , =EL= π =EN= , =EL= τ =EN= , =EL= ψ =EN= , =EL= ξ =EN= or a vowel.
+=EN= Case — Masc. Sing. — Fem. Sing. — Neut. Sing. — Masc. Plu. — Fem. Plu. — Neut. Plu.
+=EN= Nom. — =EL= ο =EN= — =EL= η =EN= — =EL= το =EN= — =EL= οι =EN= — =EL= οι =EN= — =EL= τα
+=EN= Gen. — =EL= του =EN= — =EL= της =EN= — =EL= του =EN= — =EL= των =EN= — =EL= των =EN= — =EL= των
+=EN= Acc. — =EL= τον =EN= — =EL= τη =EN= ( =EL= ν =EN= ) — =EL= το =EN= — =EL= τους =EN= — =EL= τις =EN= — =EL= τα
+=EN= Summary
+=EN= We have seen TBC.
+=EN= Exercises
+=EN= Now try the exercises here.
+
+
+=EN= Lesson 03.3
+
+=EN= Lesson 3.3: Summary of Pronouns
+=EN= Pronouns are used to replace nouns, e.g. John goes becomes He goes.
+=EN= Pronouns have cases, number and gender just as regular nouns do.
+=EN= A summary of all the pronouns is given in the table below.
+=EN= Case — Nominative (En) — Nominative (Gr) — Genitive (Gr, Strong) — Genitive (Gr, Weak) — Accusative (Gr, Strong) — Accusative (Gr, Weak)
+=EN= 1st Sing. — I — =EL= εγώ =EN= — =EL= εμένα =EN= — =EL= μου =EN= — =EL= εμένα =EN= — =EL= με
+=EN= 2nd Sing. — You — =EL= εσύ =EN= — =EL= εσένα =EN= — =EL= σου =EN= — =EL= εσένα =EN= — =EL= σε
+=EN= 3rd Sing. — He/She/It — =EL= αυτός =EN= / =EL= αυτή =EN= / =EL= αυτό =EN= — =EL= αυτού =EN= / =EL= αυτής =EN= / =EL= αυτού =EN= — =EL= του =EN= / =EL= της =EN= / =EL= του =EN= — =EL= αυτόν =EN= / =EL= αυτήν =EN= / =EL= αυτό =EN= — =EL= τον =EN= / =EL= την =EN= / =EL= το
+=EN= 1st Plu. — We — =EL= εμείς =EN= — =EL= εμάς =EN= — =EL= μας =EN= — =EL= εμάς =EN= — =EL= μας
+=EN= 2nd Plu. — You — =EL= εσείς =EN= — =EL= εσάς =EN= — =EL= σας =EN= — =EL= εσάς =EN= — =EL= σας
+=EN= 3rd Plu. — They — =EL= αυτοί =EN= / =EL= αυτές =EN= / =EL= αυτά =EN= — =EL= αυτών =EN= / =EL= αυτών =EN= / =EL= αυτών =EN= * — =EL= τους =EN= / =EL= τους =EN= / =EL= τους =EN= — =EL= αυτούς =EN= / =EL= αυτές =EN= / =EL= αυτά =EN= — =EL= τους =EN= / =EL= τις =EN= / =EL= τα
+=EN= Though no-one uses this, =EL= αυτούς =EN= , is used instead.
+
+
+=EN= Lesson 04.1
+
+=EN= Lesson 4.1: To Be and To Have
+=EN= Two important verbs are =EL= έχω =EN= , to have, and =EL= είμαι =EN= , to be.
+=EL= έχω =EN= - I have
+=EN= The first-conjugation verb =EL= έχω =EN= is regular in the present tense (this is covered in the next lesson).
+=EN= Verb Table
+=EN= - — Sing. — Plu.
+=EN= 1st — =EL= έχω =EN= — =EL= έχουμε
+=EN= 2nd — =EL= έχεις =EN= — =EL= έχετε
+=EN= 3rd — =EL= έχει =EN= — =EL= έχουν
+=EN= Examples
+=EL= είμαι =EN= - I am
+=EN= To be in English is expressed in the active voice, but the Greek =EL= είμαι =EN= is passive, and doesn't have an active form.
+=EN= The ending - =EL= μαι =EN= is a typical, regular ending for passive verbs. Although we won't be concerned with passive constructions until later, =EL= είμαι =EN= is so important that you need to get it under your belt right away.
+=EN= Verb Tables
+=EN= - — Sing. — Plu.
+=EN= 1st — =EL= είμαι =EN= — =EL= είμαστε
+=EN= 2nd — =EL= είσαι =EN= — =EL= είστε
+=EN= 3rd — =EL= είναι =EN= — =EL= είναι
+=EN= Examples
+=EN= Summary
+=EN= We have introduced the verb =EL= έχω =EN= - to have.
+=EN= We have introduced the verb =EL= είμαι =EN= - to be.
+=EN= We have learnt these verbs in the present tense.
+=EN= Exercises
+=EN= Now try the exercises here.
+
+
+=EN= Lesson 04.2
+
+=EN= Lesson 4.2: First Conjugation Verbs
+=EN= In this lesson we'll learn about verbs that are classed as the "first conjugation". Verbs in this conjugation can be recognised because their accent falls before the final syllable. In the second conjugation the accent falls on the final syllable. Second conjugation verbs are covered in the next lesson.
+=EN= The subject pronouns are usually omitted, because the form of the verb indicates the subject. This is common in many languages (Spanish and Italian too). The subject pronoun can be used for emphasis though [citation needed].
+=EN= Verb Formation
+=EL= Γράφω =EN= is an example of a verb belonging to the first conjugation. The verb ending changes depending on the number and person the verb refers to. The verb endings are appended to the stem. The present tense endings for first conjugation verbs are shown in the table.
+=EL= γράφ =EN= - =EL= ω =EN= — I write
+=EL= γράφ =EN= - =EL= εις =EN= — You (singular) write
+=EL= γράφ =EN= - =EL= ει =EN= — He/she/it writes
+=EL= γράφ =EN= - =EL= ουμε =EN= — We write
+=EL= γράφ =EN= - =EL= ετε =EN= — You (plural) write  You plural is like "you all" or "y'all" in English.
+=EL= γράφ =EN= - =EL= ουν =EN= — They write
+=EN= There is no infinitive in modern Greek. For naming a verb, the first-person singular of the present tense is used as a generic term. For example, we refer to the verb =EL= γράφω =EN= , to write.
+=EN= To summarize the conjugation of a verb, we write it in a table like this:
+=EN= - — Sing. — Plu.
+=EN= 1st — =EL= γράφω =EN= — =EL= γράφουμε
+=EN= 2nd — =EL= γράφεις =EN= — =EL= γράφετε
+=EN= 3rd — =EL= γράφει =EN= — =EL= γράφουν
+=EN= Common First Conjugation Verbs
+=EN= The following verbs belong to the first conjugation:
+=EN= Greek — English — Example phrases
+=EL= ακολουθώ =EN= — follow — =EL= Ακολούθησε =EN=  =EL= τον =EN=  =EL= Οδυσσέα =EN=  =EL= στην =EN=  =EL= αυλή =EN= .  He/She/It followed Odysseus into the yard.
+=EL= αλλάζω =EN= — change
+=EL= ακουμπώ =EN= — touch
+=EL= ανοίγω =EN= — open — =EL= πότε =EN=  =EL= ανοίγει =EN= ;  when does it open?
+=EL= αρέσω =EN= — be liked; please — =EL= Μου =EN=  =EL= αρέσει =EN=  =EL= το =EN=  =EL= παγωτό =EN= I like ice cream ~ Ice cream  pleases me.
+=EL= ανακοινώνω =EN= — announce
+=EL= αξιολογώ =EN= — evaluate
+=EL= αμφισβητώ =EN= — doubt
+=EL= αγαπώ =EN= — love
+=EL= αγοράζω =EN= — buy; shop
+=EL= απαντώ =EN= — answer
+=EL= αποστηθίζω =EN= — memorize
+=EL= αποκλείω =EN= — ban
+=EL= απολαμβάνω =EN= — enjoy
+=EL= απογοητεύω =EN= — disappoint
+=EL= βάζω =EN= — put — =EL= Βάζω =EN=  =EL= ένα =EN=  =EL= βιβλίο =EN=  =EL= στο =EN=  =EL= τραπέζι =EN= . I put a book on the table.
+=EL= βοηθώ =EN= / =EL= βοηθάω =EN= — help
+=EL= βελτιώνω =EN= — improve
+=EL= βλέπω =EN= — see — =EL= Δεν =EN=  =EL= τα =EN=  =EL= βλέπω =EN=  =EL= καλά =EN=  =EL= τα =EN=  =EL= πράγματα =EN= .  I don't see things looking that good.
+=EL= γράφω =EN= — write — =EL= Γράφετε =EN=  =EL= βιβλίο =EN= ; Are you(pl) writing a book?
+=EL= γνωρίζω =EN= — know
+=EL= γοητεύω =EN= — charm; fascinate
+=EL= γελώ =EN= — laugh
+=EL= δίνω =EN= — give — =EL= Δίνει =EN=  =EL= το =EN=  =EL= βιβλίο =EN= . She gives the book.
+=EL= διαβάζω =EN= — read — =EL= Μην =EN=  =EL= τον =EN=  =EL= ενοχλείς =EN=  =EL= όταν =EN=  =EL= διαβάζει =EN= . Don't bother him when he's reading.
+=EL= διορθώνω =EN= — correct; fix
+=EL= διορίζω =EN= — appoint
+=EL= δουλεύω =EN= — work; pull one's leg
+=EL= διδάσκω =EN= — teach; instruct
+=EL= δακρύζω =EN= — shed tears
+=EL= ευχαριστώ =EN= — thank — =EL= Ευχαριστώ =EN= , =EL= αλλά =EN=  =EL= δε =EN=  =EL= θα =EN=  =EL= πάρω =EN= . =EL= Τ =EN= hanks, but no thanks.
+=EL= επικοινωνώ =EN= — communicate
+=EL= ενημερώνω =EN= — inform
+=EL= εκτυπώνω =EN= — print
+=EL= εκλέγω =EN= — elect; choose
+=EL= πληρώνω =EN= — pay
+=EL= θέλω =EN= — want — =EL= Ο =EN=  =EL= Σταύρος =EN=  =EL= θέλει =EN=  =EL= την =EN=  =EL= Ελένη =EN= . Stavros desires Eleni.
+=EL= Θαυμάζω =EN= — admire
+=EL= Θυμώνω =EN= — get angry
+=EL= κάμνω =EN= / =EL= κάνω =EN= — do — =EL= Τι =EN=  =EL= κάνεις =EN= ; How do you do? =EL= κάνω =EN=  =EL= τοστ =EN= I make a toasted/grilled sandwich. =EL= κάνω =EN=  =EL= μήλα =EN= ― produce apples =EL= κάνω =EN=  =EL= αυγά =EN= ― lay eggs . . .
+=EL= κλείνω =EN= — close — =EL= Κλείνω =EN=  =EL= την =EN=  =EL= πόρτα =EN= .I close the door.
+=EL= κόβω =EN= — cut
+=EL= κοιτάζω =EN= — look; look at; look after — =EL= Κοιτάζει =EN=  =EL= την =EN=  =EL= τσέπη =EN=  =EL= του =EN= . He is interested in his pocket [his money]
+=EL= κουβαλώ =EN= — carry; cart
+=EL= κρατώ =EN= — hold
+=EL= κολυμπώ =EN= — swim
+=EL= καλώ =EN= — call
+=EL= καταλαβαίνω =EN= — understand; see; gather
+=EL= κλαίω =EN= — cry
+=EL= ξεχάνω =EN= — forget
+=EL= λέω =EN= — say
+=EL= λύνω =EN= — solve; break; dismantle; loosen; release; untie; resolve
+=EL= λατρεύω =EN= — adore; worship; love
+=EL= μπορώ =EN= — can; may; might
+=EL= μετακινώ =EN= — move
+=EL= μιλώ =EN= / =EL= μιλάω =EN= — speak
+=EL= Μαθαίνω =EN= — learn
+=EL= μαγειρεύω =EN= — cook
+=EL= μελετώ =EN= — study
+=EL= μισώ =EN= — hate
+=EL= μεγαλώνω =EN= — grow up; grow; enlarge; raise
+=EL= μοιάζω =EN= — resemble; seem; look
+=EL= νομίζω =EN= — think
+=EL= νικώ =EN= — win
+=EL= οργανώνω =EN= — organize
+=EL= πηγαίνω =EN= — go; drive; fare; ride; travel
+=EL= παίρνω =EN= — take; get; retrieve; collect
+=EL= πιάνω =EN= — catch
+=EL= πάω =EN= — go
+=EL= πατώ =EN= — push; step
+=EL= πέφτω =EN= — fall; crash; plunge; tumble; drop
+=EL= πίνω =EN= — drink
+=EL= παρακαλώ =EN= — please; beg; request
+=EL= περπατώ =EN= / =EL= περπατάω =EN= — walk, stroll
+=EL= πηδώ =EN= / =EL= πηδάω =EN= — jump; leap — =EL= Πήδηξα =EN=  =EL= στη =EN=  =EL= θάλασσα =EN= . I jumped into the sea.
+=EL= περνώ =EN= / =EL= περνάω =EN= — pass, go pass, overtake [with =EL= από =EN= ], pass through; put on (clothing); coat (paint); while (to pass time idly), spend (time)
+=EL= παίζω =EN= — play — =EL= Παίζουν =EN=  =EL= ποδόσφαιρο =EN= . They are playing football
+=EL= διαπρέπω =EN= — excel; distinguish oneself
+=EL= παρουσιάζω =EN= — present; exhibit; host; display
+=EL= πιστεύω =EN= — believe; think, assume
+=EL= προαγώ =EN= — promote, advance, further (to advocate or urge on behalf of, or otherwise create positive conditions for)
+=EL= φτάνω =EN= — arrive; come; stretch, come up to, extend — =EL= Φτάνει =EN=  =EL= το =EN=  =EL= καλοκαίρι =EN= .  Summer is coming.
+=EL= φτιάχνω =EN= — make
+=EL= φεύγω =EN= — leave; exit; go away
+=EL= φωνάζω =EN= — call; shout; yell; cry; scream
+=EL= φιλώ =EN= — kiss
+=EL= ψάχνω =EN= — search; seek
+=EL= συνεχίζω =EN= — continue; keep going; carry on
+=EL= σβήνω =EN= — erase; extinguish; turn off; blow out (candle)
+=EL= συζητώ =EN= / =EL= συζητάω =EN= — discuss; debate; talk over
+=EL= τρώω =EN= — eat — =EL= Θέλω =EN=  =EL= να =EN=  =EL= τρώω =EN=  =EL= υγιεινά =EN= , =EL= αλλά =EN=  =EL= χθες =EN=  =EL= έφαγα =EN=  =EL= τρία =EN=  =EL= χάμπουργκερ =EN= . I want to eat healthily, but yesterday I ate three hamburgers.
+=EL= τρέχω =EN= — run; move quickly; sprint
+=EL= υπάρχω =EN= — exist; be, live — =EL= Σκέφτομαι =EN= , =EL= άρα =EN=  =EL= υπάρχω =EN= .  I think, therefore I am.
+=EL= χάνω =EN= — lose; miss, not have — =EL= Θα =EN=  =EL= χάσει =EN=  =EL= το =EN=  =EL= τρένο =EN= .  He will miss the train.
+=EL= χαμογελάω =EN= — smile — =EL= Η =EN=  =EL= τύχη =EN=  =EL= μού =EN=  =EL= χαμογέλασε =EN= Fortune [has] smiled at me. (I was lucky)
+=EL= χρησιμοποιώ =EN= — use; employ; utilize
+=EL= ρωτώ =EN= / =EL= ρωτάω =EN= — ask; inquire; question — =EL= Σε =EN=  =EL= ρωτώ =EN=  =EL= μία =EN=  =EL= ερώτηση =EN= . I am asking you a question
+=EN= Vocabulary:
+=EN= Conjugations of some of these verbs:
+=EN= Summary
+=EN= Exercises
+=EN= Now try the exercise found here.
+
+
+=EN= Lesson 04.3
+
+=EN= Lesson 4.2: Second Conjugation Verbs
+=EN= Class II verbs have the accent on the final syllable. They are divided into two subcategories, IIA which end in =EL= άω =EN= or class IIB which end in =EL= ώ =EN= . First conjugation verbs were covered in the previous lesson.
+=EN= Class IIA - =EL= άω
+=EN= These end in =EL= άω =EN= , though sometimes the =EL= α =EN= is omitted. In this case the first person singular looks like a class IIB verb. [I'm not sure how you tell it's not in this case, other than learning. Thankfully dropping the =EL= α =EN= is fairly rare apparently, and every ending except first person singular is different so it should be easy to spot].
+=EN= The endings for a class IIA verb are - =EL= άω =EN= , - =EL= άς =EN= , - =EL= άει =EN= , - =EL= άμε =EN= , - =EL= άτε =EN= , - =EL= άν =EN= . Using the summary notation introduced in the previous lesson and the example verb =EL= μιλάω =EN= - to speak:
+=EN= - — Sing. — Plu.
+=EN= 1st — =EL= μιλάω =EN= — =EL= μιλάμε
+=EN= 2nd — =EL= μιλάς =EN= — =EL= μιλάτε
+=EN= 3rd — =EL= μιλάει =EN= — =EL= μιλούν
+=EN= There are a number of useful verbs that are of this form, given here in the 1st person:
+=EL= μιλάω =EN= — to speak
+=EL= πάω =EN= — to go
+=EL= ξυπνάω =EN= — to wake up
+=EL= σταματάω =EN= — to stop
+=EL= πεινάω =EN= — to be hungry
+=EL= διψάω =EN= — to be thirsty
+=EN= Class IIB - =EL= ώ
+=EN= Class IIB verbs look a lot like class I verbs, the endings are the same letters in all cases except 2nd person plural, and the accent remains on the final syllable. So the endings are - =EL= ώ =EN= , - =EL= είς =EN= , - =EL= εί =EN= , - =EL= ούμε =EN= , - =EL= είτε =EN= , - =EL= ούν =EN= .
+=EN= [Class IIB verbs ended with - =EL= έω =EN= previously, hence they are historically more similar to class IIA even if at first glance they look more like class I. The key is whether the accent is on the stem or the final syllable.]
+=EN= An example using the summary notation again, =EL= μπορώ =EN= - to be able (can):
+=EN= - — Sing. — Plu.
+=EN= 1st — =EL= μπορώ =EN= — =EL= μπορούμε
+=EN= 2nd — =EL= μπορείς =EN= — =EL= μπορείτε
+=EN= 3rd — =EL= μπορεί =EN= — =EL= μπορούν
+=EN= Summary
+=EN= We have TBC
+=EN= Exercises
+=EN= Now try the exercise found here.
+
+
+=EN= Lesson 04.4
+
+=EN= Lesson 4.4: 1st Conjugation Passive Verbs
+=EN= Passive verbs are verbs in which the action is done to the subject, rather than in which the subject acts on an object.
+=EN= NOTE: Many verbs therefore have both active and passive forms
+=EL= Παντρεύω =EN= . — I marry (i.e. perform a wedding in the capacity of a priest, mayor and/or best man/woman).
+=EL= Παντρεύομαι =EN= . — I am getting married.
+=EN= Just as the first-person singular present-tense form, =EL= παντρεύω =EN= , is used to refer to the active verb in general, so the first-person singular present tense of the passive voice, =EL= παντρεύομαι =EN= , refers to the passive form in general.
+=EL= Το =EN=  =EL= κρασί =EN=  =EL= με =EN=  =EL= ζαλίζει =EN= . — The wine makes me dizzy.
+=EL= Ζαλίζομαι =EN= . — I get dizzy.
+=EN= In Greek the passive is used to express reflexive verbs, i.e. the idea of doing something to oneself, or to describe someone's own physical or mental state, or cases where the verb can't take an object (for example I sleep).
+=EL= Κρύβω =EN=  =EL= τα =EN=  =EL= λεφτά =EN= . — I hide the money.
+=EL= Κρύβομαι =EN= . — I hide (myself)
+=EL= Η =EN=  =EL= μητέρα =EN=  =EL= χτενίζει =EN=  =EL= το =EN=  =EL= παιδί =EN= . — The mother combs the child's hair.
+=EL= Η =EN=  =EL= μητέρα =EN=  =EL= χτενίζεται =EN= . — The mother combs her (own) hair.
+=EL= Χτενίζω =EN=  =EL= τα =EN=  =EL= μαλλιά =EN=  =EL= μου =EN= — to comb one's own hair (a lyrical construction)
+=EL= Πού =EN=  =EL= χτενίζεσαι =EN= ; — Where do you get your hair done?
+=EN= In many cases, the passive form has a meaning that can't be guessed simply by taking the same concept and making the subject of the verb the recipient of the action. The following are some passive verbs:
+=EL= βρίσκομαι =EN= — to be, to be located
+=EL= γυμνάζομαι =EN= — drill, train (sports)
+=EL= διαλύομαι =EN= — break apart
+=EL= ετοιμάζομαι =EN= — get ready
+=EL= γεννιέμαι =EN= — be born
+=EN= Endings / Formation
+=EN= These verbs take the endings: - =EL= ομαι =EN= , - =EL= εσαι =EN= , - =EL= εται =EN= , - =EL= όμαστε =EN= , - =EL= εστε =EN= , - =EL= ονται =EN= .
+=EN= Using the summary notation introduced in the previous lesson and the example verb =EL= έρχομαι =EN= - to come:
+=EN= - — Sing. — Plu.
+=EN= 1st — =EL= έρχομαι =EN= — =EL= ερχόμαστε
+=EN= 2nd — =EL= έρχεσαι =EN= — =EL= έρχεστε
+=EN= 3rd — =EL= έρχεται =EN= — =EL= έρχονται
+=EN= There are a number of useful verbs that are of this form, given here in the 1st person:
+=EL= έρχομαι =EN= — to come
+=EL= σκέφτομαι =EN= — to think
+=EL= βρίσκομαι =EN= — to be found
+=EL= γίνομαι =EN= — to become
+=EL= λύνομαι =EN= — to be solved
+=EL= αυξάνομαι =EN= — to be raised
+=EL= φαίνομαι =EN= — appear (~"phenomenon")
+=EL= χρειάζομαι =EN= — need, require
+=EL= κάθομαι =EN= — sit
+=EL= δέχομαι =EN= — receive, accept
+=EN= Summary
+=EN= We have TBC
+=EN= Exercises
+=EN= Now try the exercise found here.
+
+
+=EN= Lesson 04.5
+
+=EN= Lesson 4.5: Passive Verbs (2nd Conjugation)
+=EN= This lesson will teach the endings of the 2nd conjugation in the passive voice, namely - =EL= άμαι =EN= , - =EL= άσαι =EN= , - =EL= άται =EN= , - =EL= όμαστε =EN= , - =EL= άστε =EN= , - =EL= ούνται =EN= .
+=EN= - — Sing. — Plu.
+=EN= 1st — =EL= κοιμάμαι =EN= — =EL= κοιμόμαστε
+=EN= 2nd — =EL= κοιμάσαι =EN= — =EL= κοιμάστε
+=EN= 3rd — =EL= κοιμάται =EN= — =EL= κοιμούνται
+=EL= θυμάμαι =EN= — remember (~"thymus")
+=EL= φοβάμαι =EN= — be afraid (~"phobia")
+=EL= αισθάνομαι =EN= — feel (~"aesthetics")
+=EL= κοιμάμαι =EN= — sleep
+=EL= αποκοιμάμαι =EN= — fall asleep
+
+
+=EN= Lesson 05.1
+
+=EN= Introducing Yourself
+=EL= Πώς =EN=  =EL= είναι =EN=  =EL= το =EN=  =EL= όνομά =EN=  =EL= σας =EN= - What is your name? (Literally, "How are you named?")
+=EL= Πώς =EN=  =EL= σε =EN=  =EL= λένε =EN= ; - What is your name? (Informal)
+=EL= Πώς =EN=  =EL= σας =EN=  =EL= λένε =EN= ; - What is your name? (Formal)
+=EL= Το =EN=  =EL= όνομά =EN=  =EL= μου =EN=  =EL= είναι =EN=  =EL= Μιχάλης =EN= - My name is Michael.
+=EL= Με =EN=  =EL= λένε =EN=  =EL= Μιχάλη =EN= - My name is Michael (Literally, "They call me Michael.")
+=EN= I'm Greek.
+=EL= Αγγλικά — Ελληνικά
+=EN= English — =EL= ο =EN=  =EL= Άγγλος =EN= , =EL= η =EN=  =EL= Αγγλίδα =EN= ( listen )
+=EN= American — o =EL= Αμερικανός =EN= , =EL= η =EN=  =EL= Αμερικανίδα =EN= ( listen )
+=EN= French — =EL= ο =EN=  =EL= Γάλλος =EN= , =EL= η =EN=  =EL= Γαλλίδα =EN= ( listen )
+=EN= German — =EL= ο =EN=  =EL= Γερμανός =EN= , =EL= η =EN=  =EL= Γερμανίδα =EN= ( listen )
+=EN= Chinese — =EL= ο =EN=  =EL= Κινέζος =EN=  =EL= η =EN=  =EL= Κινέζα =EN= ( listen )
+=EN= Spanish — =EL= ο =EN=  =EL= Ισπανός =EN= , =EL= η =EN=  =EL= Ισπανίδα =EN= ( listen )
+=EN= Greek — =EL= ο =EN=  =EL= Έλληνας =EN= , =EL= η =EN=  =EL= Ελληνίδα =EN= ( listen )
+=EN= Turkish — =EL= ο =EN=  =EL= Τούρκος =EN= , =EL= η =EN=  =EL= Τουρκάλα =EN= ( listen )
+=EN= Notes
+=EN= Note that every one of these words has =EL= ο =EN= or =EL= η =EN= in front of it this tells us that these are nouns. The =EL= ο =EN= or =EL= η =EN= also tells us the gender, =EL= ο =EN= is for masculine and =EL= η =EN= is for feminine.
+=EN= Some of the words introduced in the above table have two forms, one for males and another for females. This roughly corresponds to the actor and actress that is present in English. If the masculine ends in =EL= ος =EN= the feminine is often formed by adding =EL= ίδα =EN= after dropping the =EL= ος =EN= . But this is not always the case if we look at the words for Chinese. It is wrong to use the masculine form to describe yourself if you are female.
+=EN= Examples
+=EL= Είμαι Άγγλος.
+=EL= Είσαι Ελληνίδα;
+=EL= Είμαι Γερμανίδα.
+
+
+=EN= Lesson 05.2
+
+=EN= Lesson 5.2: "Can you repeat that, please?"
+=EN= When learning a new language, there will inevitably be some times when you don't understand something, possibly the speaker is going too fast, you might need something repeating. Here is a hopefully useful list of phrases to make sure you understand what's going on.
+=EN= M =EL= ε =EN=  =EL= συγχωρείτε =EN= — Sorry/Excuse Me (formal)
+=EL= Συγγνώμη =EN= ! — Sorry/Excuse Me (informal)
+=EL= Δεν =EN=  =EL= καταλαβαίνω =EN= — I don't understand
+=EL= Μπορείτε =EN=  =EL= να =EN=  =EL= το =EN=  =EL= επαναλάβετε =EN= ; — Can you repeat that?
+=EL= Παρακαλώ =EN=  =EL= μιλάτε =EN=  =EL= πιο =EN=  =EL= αργά =EN= ; — Please speak slower
+=EL= Μιλάτε =EN=  =EL= αγγλικά =EN= ; — |Do you speak English?
+=EL= Να =EN=  =EL= επαναλάβω =EN=  =EL= την =EN=  =EL= ερώτηση =EN= ; — Shall I repeat the question?
+=EL= Δεν =EN=  =EL= θυμάμαι =EN= — |I don't remember
+=EL= Δεν =EN=  =EL= ξέρω =EN= . — I don't know
+
+
+=EN= Lesson 05.3
+
+=EN= Lesson 5.3: Question words
+=EN= In this lesson, we'll learn about the question words.
+=EN= Question words
+=EN= The question words are listed in the table.
+=EL= τι =EN= — What
+=EL= πότε =EN= — When
+=EL= πού =EN= — Where
+=EL= γιατί =EN= — Why
+=EL= πώς =EN= — How
+=EL= ποιος =EN= / =EL= α =EN= / =EL= ο =EN= — Who (m/f/n) (sing.)
+=EL= ποιοι =EN= / =EL= ες =EN= / =EL= α =EN= — Who (m/f/n) (plu.)
+=EL= πόσος =EN= / =EL= η =EN= / =EL= ο =EN= — How much (m/f/n) (sing.)
+=EL= πόσοι =EN= / =EL= ες =EN= / =EL= α =EN= — How many (m/f/n) (plu.)
+=EL= Ποιος =EN=  =EL= είναι =EN=  =EL= αυτός =EN= ? — Who's this?
+=EL= Τι =EN=  =EL= κάνεις =EN=  =EL= σήμερα =EN= ? — How are you doing today?
+=EL= Πότε =EN=  =EL= έρχεσαι =EN= ? — When are you coming?
+=EL= Ποιανού =EN=  =EL= είναι =EN=  =EL= αυτί =EN=  =EL= το =EN=  =EL= μολύβι =EN= ? — Whose pencil is this?
+=EL= Γιατί =EN=  =EL= έφυγες =EN= — Why did you leave?
+=EN= Sample Dialogue
+=EN= Summary
+=EN= We have learnt the question words.
+=EN= Exercises
+=EN= Now try the exercises here.
+
+
+=EN= Lesson 05.4
+
+=EN= Lesson 5.4
+=EN= In this lesson you'll hear some sample dialogues that will get you used to listening to directions and teach you some more vocab.
+=EN= Directions
+=EL= βόρειος =EN= — north
+=EL= νότιος =EN= — south
+=EL= ανατολή =EN= — east
+=EL= δύση =EN= — west
+=EL= δεξιός =EN= — right
+=EL= αριστερός =EN= — left
+=EL= ευθεία =EN=  =EL= μπροστά =EN= — straight ahead
+=EL= δίπλα =EN=  =EL= σε =EN= — next to
+=EL= μπροστά =EN=  =EL= από =EN= — in front of
+=EL= πίσω =EN= — behind
+=EL= πάνω =EN=  =EL= από =EN= — above
+=EL= κάτω =EN= — down
+=EL= κοντά =EN=  =EL= σε =EN= — near (to)
+=EL= πολύ =EN=  =EL= μακριά =EN=  =EL= από =EN= — far (from)
+=EN= Dialogue 1
+
+
+=EN= Lesson 05.5
+
+=EN= Lesson 05.5: Notes on sentence structure
+=EN= The order of words in a Greek sentence is much more free than in English, but you can correctly construct a sentence using the familiar English syntax of subject+verb, or subject+verb+object. The subject is usually omitted when it is a pronoun.
+=EN= Sentences:
+=EL= Είναι =EN=  =EL= καλό =EN= . — It is good.
+=EL= Είναι =EN=  =EL= κακό =EN= . — It is bad.
+=EN= In Greek, adjectives change their endings to agree with the gender and number of the nouns
+=EN= they describe (declension). The following vocabulary list introduces some nouns that happen to be neuter,
+=EN= and some adjectives, which are given in neuter form. The word =EL= το =EN= is the definite article, like English "the," used with
+=EN= singular neuter nouns.
+=EN= Vocabulary:
+=EL= νερό =EN= — water
+=EL= κρασί =EN= — wine
+=EL= τσάι =EN= — tea
+=EL= καυτό =EN= — hot
+=EL= κρύο =EN= — cold
+=EL= άσπρο =EN= — white
+=EL= κόκκινο =EN= — red
+=EL= θέλω =EN= — to want
+=EN= Sentences:
+=EL= Το =EN=  =EL= νερό =EN=  =EL= είναι =EN=  =EL= κρύο =EN= . — The water is cold
+=EL= Το =EN=  =EL= κρασί =EN=  =EL= είναι =EN=  =EL= κρύο =EN= . — The wine is cold.
+=EL= Το =EN=  =EL= τσάι =EN=  =EL= είναι =EN=  =EL= καυτό =EN= . — The tea is hot.
+=EL= Το =EN=  =EL= άσπρο =EN=  =EL= κρασί =EN=  =EL= είναι =EN=  =EL= κρύο =EN= . — The white wine is cold.
+=EN= Negatives are formed by placing =EL= δεν =EN= before the verb. The question mark in Greek is the semicolon.
+=EN= Sentences:
+=EL= Το =EN=  =EL= κόκκινο =EN=  =EL= κρασί =EN=  =EL= δεν =EN=  =EL= είναι =EN=  =EL= κρύο =EN= . — The red wine is not cold
+=EL= Το =EN=  =EL= νερό =EN=  =EL= δεν =EN=  =EL= είναι =EN=  =EL= καυτό =EN= . — The water is not hot.
+=EN= Dialog:
+=EL= Χαίρετε =EN= . — Hello.
+=EL= Χαίρετε =EN= . — Hello.
+=EL= Έχετε =EN=  =EL= τσάι =EN= ; — Do you have tea?
+=EL= Οχι =EN= , =EL= δεν =EN=  =EL= έχουμε =EN=  =EL= τσάι =EN= . =EL= Θέλετε =EN=  =EL= νερό =EN= ; — No, we don't have tea. Do you want water?
+=EL= Ναι =EN= , =EL= ευχαριστώ =EN= . — Yes, thank you.
+=EN= Money/To =EL= χρήμα =EN= , =EL= τα =EN=  =EL= λεφτά
+=EN= Greece uses the euro, =EL= το =EN=  =EL= ευρώ =EN= , as its currency. One hundredth of a euro is =EL= ενα =EN=  =EL= λεπτό =EN= . Both words are neuter, and the plural and singular forms of =EL= ευρώ =EN= are the same.
+=EL= το ευρώ — τα ευρώ
+=EL= το λεπτό — τα λεπτά
+=EN= Dialog in a wine shop:
+=EL= Τι =EN=  =EL= θέλετε =EN= ; — What would you like?
+=EL= Πόσο =EN=  =EL= κάνει =EN=  =EL= το =EN=  =EL= μπουκάλι =EN= ; — How much is the bottle?
+=EL= Εννέα =EN=  =EL= ευρώ =EN=  =EL= και =EN=  =EL= δεκα =EN=  =EL= λεπτά =EN= . — Nine euros and ten cents.
+
+
+=EN= Lesson 06.1
+
+=EN= Lesson 6.1: Numbers 1-10
+=EN= This lesson will teach you the cardinal numbers 1-10, i.e. as used for counting.
+=EN= 1 - 10
+=EN= The numbers 1 - 10 are listed below, along with some sample English words derived from the Greek, which might help you learn them.
+=EN= Number — Greek — English Derivatives
+=EN= 1 — =EL= ένα =EN= — Unary
+=EN= 2 — =EL= δύο =EN= — Duet
+=EN= 3 — =EL= τρία =EN= — Trio, Trilogy
+=EN= 4 — =EL= τέσσερα =EN= — Tesseract
+=EN= 5 — =EL= πέντε =EN= — Pentagon
+=EN= 6 — =EL= έξι =EN= — Hexagon
+=EN= 7 — =EL= επτά =EN= or =EL= εφτά =EN= — Heptathlon
+=EN= 8 — =EL= οκτώ =EN= or =EL= οχτώ =EN= — Octopus
+=EN= 9 — =EL= εννέα =EN= or =EL= εννιά =EN= — Ennead
+=EN= 10 — =EL= δέκα =EN= — Decathlon
+=EN= The Exceptions
+=EN= The numbers above are all strictly speaking the neutral form of the numbers, which are used when counting generally. As seen in previous lessons there are masculine, feminine, neutral, and singular and plural nouns. Obviously there is no plural form of "1" and no singular form of any number bigger than 1. Also in all cases but three the masculine, feminine and neutral are the same. The only exceptions are 1, 3 and 4. These are the nominative forms.
+=EN= Number — Masc. — Fem. — Neut.
+=EL= 1 — ένας — μια — ένα
+=EL= 3 — τρεις — τρεις — τρία
+=EL= 4 — τέσσερις — τέσσερις — τέσσερα
+=EN= A further grammatical note
+=EN= The forms listed here are all in the nominative case. The numbers are declinable and so change for the accusative and genitive.
+=EN= Summary
+=EN= We have learnt the cardinal numbers 1 - 10.
+=EN= We have learnt that there are three exceptions that decline with gender.
+=EN= Exercises
+=EN= Now try the exercises here
+
+
+=EN= Lesson 06.2
+
+=EN= Lesson 6.2: Numbers 11-100
+=EN= This lesson will teach you the next batch of cardinal numbers, 11-100. Counting beyond the number 10 follows the same pattern found in the English language.
+=EN= 11 - 19
+=EN= Number — Greek
+=EN= 11 — =EL= έντεκα =EN= (or =EL= ένδεκα =EN= )
+=EL= 12 — δώδεκα
+=EL= 13 — δεκατρία
+=EL= 14 — δεκατέσσερα
+=EL= 15 — δεκαπέντε
+=EL= 16 — δεκαέξι
+=EL= 17 — δεκαεπτά
+=EL= 18 — δεκαοχτώ
+=EL= 19 — δεκαεννέα
+=EN= 20 - 29
+=EN= Number — Greek
+=EL= 20 — είκοσι
+=EL= 21 — είκοσι ένα
+=EL= 22 — είκοσι δύο
+=EL= 23 — είκοσι τρία
+=EL= 24 — είκοσι τέσσερα
+=EL= 25 — είκοσι πέντε
+=EL= 26 — είκοσι έξι
+=EL= 27 — είκοσι επτά
+=EL= 28 — είκοσι οκτώ
+=EL= 29 — είκοσι εννέα
+=EN= 30 - 100
+=EN= Number — Greek
+=EL= 30 — τριάντα
+=EL= 40 — σαράντα
+=EL= 50 — πενήντα
+=EL= 60 — εξήντα
+=EL= 70 — εβδομήντα
+=EL= 80 — ογδόντα
+=EL= 90 — ενενήντα
+=EL= 100 — εκατό
+=EN= Examples
+=EN= Some simple sentences using numbers are listed below.
+=EL= Η =EN=  =EL= βλουζα =EN=  =EL= κοστηζει =EN=  =EL= πενήντα =EN=  =EL= πέντε =EN=  =EL= ευρώ =EN= — The shirt costs 55 euros
+=EN= A sample dialogue is also included.
+=EN= The numbers are going to be commonly used in the lesson on buying things and if you want to learn more about any of the examples please check out that lesson.
+=EN= Summary
+=EN= We have learnt the numbers 11 - 100.
+=EN= We have seen examples of how to use these numbers.
+=EN= Exercises
+=EN= Now try the exercises here.
+
+
+=EN= Lesson 06.3
+
+=EN= Lesson 6.3: Numbers to 100+
+=EN= This lesson will teach you the numbers over 100
+=EN= Numbers 100+
+=EN= Number — Greek
+=EL= 100 — εκατό
+=EL= 200 — διακόσια
+=EL= 300 — τριακόσια
+=EL= 400 — τετρακόσια
+=EL= 500 — πεντακόσια
+=EL= 600 — εξακόσια
+=EN= 700 — =EL= επτακόσια =EN= (coll. =EL= εφτακόσια =EN= )
+=EN= 800 — =EL= οκτακόσια =EN= (coll. =EL= οχτακόσια =EN= )
+=EL= 900 — εννιακόσια
+=EL= 1000 — χίλια
+=EL= 2000 — δύο χιλιάδες
+=EN= 1,000,000 (1 million) — =EL= ένα =EN=  =EL= εκατομμύριο
+=EN= 1,000,000,000 (1 billion) — =EL= ένα =EN=  =EL= δισεκατομμύριο
+=EN= Declining Numbers
+=EN= The 100s decline, as do the thousands. However, note that once over 1000 (e.g. 2000) the "thousand" remains in the feminine plural.
+=EN= I.e: =EL= εφτακόσιοι =EN= , =EL= εφτακόσιες =EN= , =EL= εφτακόσια =EN= - masc., fem., neut., nominative.
+=EN= I.e: =EL= χίλιοι =EN= , =EL= χίλιες =EN= , =EL= χίλια =EN= - masc., fem., neut., nominative.
+
+
+=EN= Lesson 06.4
+
+=EN= Lesson 6.4: Time
+=EN= This lesson teaches you how to tell the time, as well as some useful expressions.
+=EN= Introduction
+=EL= τι =EN=  =EL= ώρα =EN=  =EL= είναι =EN= ; — What time is it?
+=EL= Η =EN=  =EL= ώρα =EN=  =EL= είναι =EN=  =EL= οκτώ =EN= . — The time is eight o'clock.
+=EL= Είναι =EN=  =EL= οκτώ =EN= . — It's eight o'clock.
+=EL= Είναι =EN=  =EL= οκτώ =EN=  =EL= και =EN=  =EL= δέκα =EN= . — It's ten past eight.
+=EN= Because =EL= ώρα =EN= is feminine, the feminine forms of the numbers are used for time:
+=EL= Είναι =EN=  =EL= τέσσερις =EN= . — It's four o'clock.
+=EN= Vocabulary
+=EL= παρά =EN= (short of) — in expressions of time, "to"
+=EL= και =EN= (and) — in expressions of time, "past"
+=EL= ακριβώς =EN= (exactly) — in expressions of time, "sharp"
+=EL= μισή =EN= — half (feminine form, used with the feminine =EL= ώρα =EN= )
+=EL= τέταρτο =EN= — quarter
+=EN= Examples:
+=EL= Είναι =EN=  =EL= οκτώ =EN=  =EL= παρά =EN=  =EL= δέκα =EN= . — It's ten to eight.
+=EL= Είναι =EN=  =EL= οκτώ =EN=  =EL= ακριβώς =EN= . — It's eight o'clock sharp.
+=EL= Είναι =EN=  =EL= οκτώ =EN=  =EL= και =EN=  =EL= μισή =EN= . — It's half past eight.
+=EL= Είναι =EN=  =EL= οκτώ =EN=  =EL= και =EN=  =EL= τέταρτο =EN= . — It's quarter past eight.
+=EN= Vocabulary
+=EL= το =EN=  =EL= πρωί =EN= — the morning
+=EL= το =EN=  =EL= μεσημέρι =EN= — the noon
+=EL= το =EN=  =EL= απόγευμα =EN= — the afternoon
+=EL= το =EN=  =EL= βράδυ =EN= — the evening
+=EL= η =EN=  =EL= νύχτα =EN= — the night
+=EL= το =EN=  =EL= ρολόι =EN= — the clock (~Spanish "reloj")
+=EL= νωρίς =EN= — early
+=EL= αργά =EN= — late
+=EL= τώρα =EN= — now
+=EL= μετά =EN= — later
+=EN= Useful Questions
+=EN= The expression " =EL= τι =EN=  =EL= ώρα =EN= " can be used to form many useful questions, such as
+=EL= Τι =EN=  =EL= ώρα =EN=  =EL= θα =EN=  =EL= φύγουμε =EN= ; — What time will we leave?
+=EL= Τι =EN=  =EL= ώρα =EN=  =EL= θα =EN=  =EL= πάμε =EN= ; — What time will we go?
+=EL= Τι =EN=  =EL= ώρα =EN=  =EL= θα =EN=  =EL= πάς =EN=  =EL= στη =EN=  =EL= δουλειά =EN= ; — What time will you go to work?
+=EL= Θα =EN=  =EL= φάω =EN=  =EL= στις =EN=  =EL= έξι =EN= . — I will eat at 6.
+=EN= Usage of noon, afternoon etc.
+=EN= Be careful, the words may have the same literal meaning, but they do not correspond to the same time! Morning is between 5am to 12pm. Noon for Greeks is approximately between 12pm to 4pm. The afternoon is approximately between 4 to 8pm. The evening is from 8pm to 12am and the night comes afterwards. However in actual speech "night" is rarely used when specifying the time. Usually both "evening" and "morning" are used for times between 1am and 2am. Afterwards it is always "morning". Although, if asked, people will refer to the time between 3am and 5am as "night", when specifying the time they will refer to it as "morning".
+=EL= Γιατί =EN=  =EL= με =EN=  =EL= ξυπνάς =EN=  =EL= στις =EN=  =EL= τρεις =EN=  =EL= το =EN=  =EL= πρωί =EN= ; — Why are you waking me up at three o'clock in the morning?
+=EL= Μείναμε =EN=  =EL= στο =EN=  =EL= εστιατόριο =EN=  =EL= μέχρι =EN=  =EL= τις =EN=  =EL= δύο =EN= to =EL= βράδυ =EN= . — We stayed at the restaurant until two o'clock in the evening.
+
+
+=EN= Lesson 06.5
+
+=EN= Lesson 6.5: Days and Months
+=EN= In this lesson we'll use the numbers that we've previously learnt, and we'll use them to express the date.
+=EN= Days
+=EN= Several of the days of the week have names related to numbers. Except for =EL= Σαββατο =EN= , Saturday, which is neuter, they are all feminine.
+=EL= Κυριακή =EN= (Lord's day) — Sunday
+=EL= Δευτέρα =EN= (Second day) — Monday
+=EL= Τρίτη =EN= (Third day) — Tuesday
+=EL= Τετάρτη =EN= (Fourth day) — Wednesday
+=EL= Πέμπτη =EN= (Fifth day) — Thursday
+=EL= Παρασκευή =EN= ("Preparation") — Friday
+=EL= Σάββατο =EN= ("Sabbath") — Saturday
+=EN= Months
+=EN= January — =EL= Ιανουάριος =EN= / =EL= Γενάρης
+=EN= February — =EL= Φεβρουάριος =EN= / =EL= Φλεβάρης
+=EN= March — =EL= Μάρτιος =EN= / =EL= Μάρτης
+=EN= April — =EL= Απρίλιος =EN= / =EL= Απρίλης
+=EN= May — =EL= Μάιος =EN= / =EL= Μάης
+=EN= June — =EL= Ιούνιος =EN= / =EL= Ιούνης
+=EN= July — =EL= Ιούλιος =EN= / =EL= Ιούλης
+=EN= August — =EL= Αύγουστος
+=EN= September — =EL= Σεπτέμβριος =EN= / =EL= Σεπτέμβρης
+=EN= October — =EL= Οκτώβριος =EN= / =EL= Οκτώβρης
+=EN= November — =EL= Νοέμβριος =EN= / =EL= Νοέμβρης
+=EN= December — =EL= Δεκέμβριος =EN= / =EL= Δεκέμβρης
+=EN= Vocabulary
+=EL= η =EN=  =EL= μέρα =EN= — the day
+=EL= η =EN=  =EL= εβδομάδα =EN= — the week
+=EL= χτες =EN= or =EL= χθες =EN= — yesterday
+=EL= σήμερα =EN= — today
+=EL= αύριο =EN= — tomorrow
+=EN= Giving the day / date
+=EL= Είναι =EN=  =EL= Παρασκευή =EN= . — It is Friday.
+=EL= Σήμερα =EN=  =EL= είναι =EN=  =EL= Τετάρτη =EN= . — Today is Wednesday.
+=EL= Τι =EN=  =EL= μέρα =EN=  =EL= είναι =EN= ; — What day is it?
+=EL= Είναι =EN=  =EL= στις =EN= 16 =EL= Νοεμβρίου =EN= . — It's on the 16th of November.
+=EN= In the final example you'll see that the month is in the genitive, because it's the 16th OF November. For all the days of the months use =EL= στις =EN= + the number in the feminine (because it's the day, which is feminine plural). The first of the month is treated slightly differently, here use the ordinal number.
+=EL= Είναι =EN=  =EL= στις =EN=  =EL= είκοσι =EN=  =EL= μια =EN=  =EL= Νοεμβρίου =EN= . — It's the 21st of November
+=EL= Την =EN=  =EL= πρώτη =EN=  =EL= Νοεμβρίου =EN= . — The 1st of November
+=EN= Summary
+=EN= We have learnt the names for the days of the week.
+=EN= We have learnt the names of the months.
+=EN= We have learnt that to describe the date we use =EL= στις =EN= + feminine number + month in genitive.
+=EN= We have learnt the exception is the 1st, which uses =EL= την =EN=  =EL= πρώτη =EN= + month in genitive.
+=EN= We have learnt useful vocabulary to describe the recent days, months and years.
+=EN= Exercises
+=EN= Now try the exercises found here.
+
+
+=EN= Lesson 07.1
+
+=EN= Lesson 7.1: Present Tense Irregular Verbs
+=EN= As with all languages there are some verbs which are irregular. This page will have a list of some of the common verbs which are irregular in the present tense. The first three examples look very close to regular verbs but with a few letters missing, I think this is where there used to be an additional =EL= γ =EN= in the verb which got lost, so some vowels had to go to make it still readable, but I'm still looking for a source for that. The final verb we will later see looks very familiar to a different class of regular verbs.
+=EL= τρώω =EN= - to eat
+=EN= Verb table
+=EN= - — Sing. — Plu.
+=EN= 1st — =EL= τρώω =EN= — =EL= τρώμε
+=EN= 2nd — =EL= τρως =EN= — =EL= τρώτε
+=EN= 3rd — =EL= τρώει =EN= — =EL= τρώνε
+=EN= Examples
+=EL= λέω =EN= - to say
+=EN= Verb table
+=EN= - — Sing. — Plu.
+=EN= 1st — =EL= λέω =EN= — =EL= λέμε
+=EN= 2nd — =EL= λες =EN= — =EL= λέτε
+=EN= 3rd — =EL= λέει =EN= — =EL= λένε
+=EN= Examples
+=EL= ακούω =EN= - to listen/hear
+=EN= Verb table
+=EN= - — Sing. — Plu.
+=EN= 1st — =EL= ακούω =EN= — =EL= ακούμε
+=EN= 2nd — =EL= ακούς =EN= — =EL= ακούτε
+=EN= 3rd — =EL= ακούει =EN= — =EL= ακούν
+=EN= Examples
+=EL= Πηγαίνω =EN= / =EL= πάω =EN= - to go
+=EN= Verb table
+=EN= - — Sing. — Plu.
+=EN= 1st — =EL= πάω =EN= — =EL= πάμε
+=EN= 2nd — =EL= πας =EN= — =EL= πάτε
+=EN= 3rd — =EL= πάει =EN= — =EL= πάνε
+=EN= Examples
+=EN= Exercises
+=EN= Now try the exercises here .
+
+
+=EN= Lesson 07.2
+
+=EN= Lesson 7.2: Prepositions
+=EN= Prepositions are notoriously difficult, often not following any consistent rules, though in my experience Greek is one of the most consistent languages. This lesson is simply broken into two sections, a list of some common prepositions, and a section of dialogues and usage examples.
+=EN= Vocabulary
+=EL= με =EN= — with, by means of
+=EL= μαζί =EN=  =EL= με =EN= — together with
+=EL= χωρίς =EN= — without
+=EL= για =EN= — for
+=EL= από =EN= — from (moving away from)
+=EL= σε =EN= , =EL= εις =EN= — in, at, on, moving to
+=EL= μέσα =EN=  =EL= σε =EN= — into
+=EL= πάνω =EN=  =EL= σε =EN= — on
+=EL= πάνω =EN=  =EL= από =EN= — above, over
+=EL= κάτω =EN=  =EL= από =EN= — below, under
+=EL= ύστερα =EN=  =EL= από =EN= — after
+=EL= πρίν =EN= — before (~"pre-")
+=EL= πρό =EN= — before, in front of (~"proactive")
+=EL= ενάντια =EN=  =EL= σε =EN= — against
+=EL= εναντίον =EN= — against
+=EL= εκ =EN= , =EL= εξ =EN= — from, out of (~"ex-wife")
+=EN= Usage Examples
+=EL= Το =EN=  =EL= κλειδί =EN=  =EL= της =EN=  =EL= Άννας =EN=  =EL= είναι =EN=  =EL= κάτω =EN=  =EL= από =EN=  =EL= το =EN=  =EL= τραπέζι =EN= . — Anna's key is under the table.
+=EL= Είμαι =EN=  =EL= από =EN=  =EL= την =EN=  =EL= Αμερική =EN= . — I'm from America.
+=EL= Από =EN=  =EL= που =EN=  =EL= είσαι =EN= ; — Where are you from?
+=EN= If the preposition =EL= σε =EN= is followed by a definite article, the joint form =EL= στο =EN= ( =EL= ν =EN= )/ =EL= στη =EN= ( =EL= ν =EN= )/ =EL= στο =EN= ( =EL= σε =EN= plus =EL= το =EN= ( =EL= ν =EN= )/ =EL= τη =EN= ( =EL= ν =EN= )/ =EL= το =EN= ) is used:
+=EL= Το =EN=  =EL= κλειδί =EN=  =EL= της =EN=  =EL= Άννας =EN=  =EL= είναι =EN=  =EL= στο =EN=  =EL= τραπέζι =EN= . — Anna's key is on the table.
+=EL= Ο =EN=  =EL= Παύλος =EN=  =EL= είναι =EN=  =EL= στο =EN=  =EL= θεάτρο =EN= . — Paul is at the theater.
+=EN= As a remnant of ancient Greek's more complex case system, certain prepositions ( =EL= πρό =EN= , =EL= εναντίον =EN= , =EL= εκ =EN= / =EL= εξ =EN= ) are supposed to take the genitive case rather than the object (accusative) case. In these constructions, the genitive is really being used as the dative (indirect object) case, as in the use of the genitive with the verb =EL= αρέσω =EN= . This is a usage that is dying out, and a beginner doesn't need to worry about it too much. There are, however, certain fixed phrases that will seem inexplicable otherwise:
+=EL= πρό =EN=  =EL= Χριστού =EN= , =EL= π =EN= . =EL= Χ =EN= . — before Christ
+=EL= εν =EN=  =EL= τάξει =EN= — OK
+=EN= Prepositions as Prefixes
+=EN= It is extremely common for Greek verbs to be formed by adding a preposition as a prefix to a simpler verb. However, the preposition
+=EN= may be in a different form than the ones given above, e.g., =EL= εις =EN= rather than =EL= σε =EN= . A common prefix is =EL= συν =EN= -/ =EL= συμ =EN= -, from the ancient Greek preposition =EL= συν =EN= , with, together. Two other prefixes based on ancient Greek prepositions are =EL= δια =EN= , for, because of, relating to, and =EL= υπό =EN= , under (~"hypodermic").
+=EL= βάλλω =EN= — to shoot; in ancient Greek, to throw (~"ballistic")
+=EL= εισβάλλω =EN= — to invade: =EL= σε =EN= (modern =EL= εις =EN= )+ =EL= βάλλω =EN= , 'throw in'
+=EL= συμβάλλω =EN=  =EL= σε =EN= — to contribute to: =EL= συν =EN= + =EL= βάλλω =EN=  =EL= σε =EN= , 'throw together'
+=EL= εκβάλλω =EN= — to debouch
+=EL= αποβάλλω =EN= — to expel
+=EL= καταβάλλω =EN= — to pay, put down money, buckle to
+=EL= διαβάλλω =EN= — to slander someone, put someone down
+=EL= υποβάλλω =EN= — to submit something, subject to, suggest
+=EL= πνέω =EN= — to blow (~"pneumatic")
+=EL= εισπνέω =EN= — to inhale something
+=EL= εκπνέω =EN= — to exhale, die, expire, terminate something
+=EL= διαπνέω =EN= — to run through
+=EL= λείπω =EN= — to be away, to be lacking
+=EL= καταλείπω =EN= — to leave something behind
+=EL= εκλείπω =EN= — to vanish, be in eclipse (~"eclipse")
+=EL= διαλείπω =EN= — to be intermittent (also =EL= διάλειψη =EN= = lapse of memory)
+=EL= υπολείπομαι =EN= (passive) — to fall short of (also =EL= υπόλοιπο =EN= = the rest, residual)
+
+
+=EN= Lesson 07.3
+
+=EN= Lesson 7.3: Comparative and Superlative
+=EN= Comparative
+=EN= The comparative is formed in two ways, but which can not be applied to all adjectives:
+=EN= a) With the word =EL= πιο =EN= (= more) and the adjective. It is this way which is used most, both orally and in writing. In some cases, in a typical style, it is used in its place the word =EL= πλέον =EN= , e.g.
+=EL= Το =EN=  =EL= αεροπλάνο =EN=  =EL= είναι =EN=  =EL= πιο =EN=  =EL= γρήγορο =EN=  =EL= από =EN=  =EL= το =EN=  =EL= τρένο =EN= . (=The plane is faster than the train).
+=EL= Ο =EN=  =EL= υπουργός =EN=  =EL= αποδείχτηκε =EN=  =EL= πλέον =EN=  =EL= ενημερωμένος =EN=  =EL= όλων =EN=  =EL= των =EN=  =EL= παρισταμένων =EN= .(=The minister turned out to be more informed than all those present).
+=EN= "Noun 1 (nominative) =EL= είναι =EN=  =EL= πιο =EN= adjective =EL= από =EN= noun 2 (accusative)".
+=EN= E.g. =EL= Το =EN=  =EL= τραπέζι =EN=  =EL= είναι =EN=  =EL= πιο =EN=  =EL= μεγάλο =EN=  =EL= από =EN=  =EL= την =EN=  =EL= καρέκλα
+=EN= The adjective has to agree with the first noun.
+=EN= Comparisons
+=EN= Comparisons of adjectives like -er and -est in English are expressed using the endings - =EL= τερος =EN= and - =EL= τατος =EN= :
+=EL= πλούσιος =EN= — rich
+=EL= πλουσιότερος =EN= — richer
+=EL= ο =EN=  =EL= πλουσιότατος =EN= — the richest
+=EL= ένας =EN=  =EL= πλούσιος =EN=  =EL= πολιτικός =EN= — a rich politician
+=EL= ένας =EN=  =EL= πλουσιότερος =EN=  =EL= πολιτικός =EN= — a richer politician
+=EL= ο =EN=  =EL= πλουσιότατος =EN=  =EL= πολιτικός =EN= — the richest politician
+=EL= η =EN=  =EL= πλουσιότατη =EN=  =EL= βασίλισσα =EN= — the richest queen
+=EN= Note the shift in the accent toward the end of the word. The common word =EL= μεγάλος =EN= , big, has the irregular form =EL= μεγαλύτερος =EN= .
+=EN= The word =EL= πιο =EN= can be used instead:
+=EL= Αυτός =EN=  =EL= ο =EN=  =EL= πολιτικός =EN=  =EL= είναι =EN=  =EL= πιο =EN=  =EL= πλούσιος =EN= . — That politician is richer.
+=EL= Αυτός =EN=  =EL= ο =EN=  =EL= πολιτικός =EN=  =EL= είναι =EN=  =EL= ο =EN=  =EL= πιο =EN=  =EL= πλούσιος =EN= . — That politician is the richest.
+=EN= Vocabulary:
+=EL= πολύ =EN= — much
+=EL= πολλοί =EN= — many
+=EL= πόσος =EN= — how much
+=EL= πόσοι =EN= — how many
+=EL= περισσότερος =EN= — more
+=EL= ελάχιστος =EN= — least
+=EL= λίγο =EN= — a little
+=EL= λίγοι =EN= — a few
+=EL= τόσο =EN= ... =EL= όσο =EN= ... — as ... as ...
+=EL= κοντά =EN= — almost (used with numbers and amounts)
+=EL= αρκετά =EN= — enough
+=EL= πάρα =EN=  =EL= πολύ =EN= — very much
+=EN= Superlative
+=EN= To be completed.
+
+
+=EN= Lesson 07.6
+
+=EN= Lesson 07.6: The verb =EL= υπάρχω =EN= , to exist
+=EN= The verb =EL= υπάρχω =EN= , to exist, is used where we would say there is or there are in English.
+=EL= Υπάρχουν =EN=  =EL= αγελάδες =EN=  =EL= στην =EN=  =EL= ύπαιθρο =EN= . — There are cows in the countryside.
+=EL= Υπάρχει =EN=  =EL= κανένα =EN=  =EL= πουλί =EN=  =EL= στο =EN=  =EL= δέντρο =EN= ; — Is there any bird =EL= ο =EN= n the tree? (lit. Is there no bird on the tree?)
+=EL= Σκέπτομαι =EN= , =EL= άρα =EN=  =EL= υπάρχω =EN= . — I think, therefore I am.
+
+
+=EN= Lesson 08.1
+
+=EN= Family
+=EN= Vocabulary
+=EL= ο =EN=  =EL= πατέρας =EN= — the father
+=EL= η =EN=  =EL= μητέρα =EN= — the mother
+=EL= ο =EN=  =EL= άντρας =EN= — the man, the husband
+=EL= η =EN=  =EL= γυναίκα =EN= — the woman, the wife
+=EL= ο =EN=  =EL= γιος =EN= — the son
+=EL= η =EN=  =EL= κόρη =EN= — the girl, daughter
+=EL= ο =EN=  =EL= αδελφός =EN= — the brother
+=EL= η =EN=  =EL= αδελφή =EN= — the sister
+=EL= ο =EN=  =EL= παππούς =EN= — the grandfather
+=EL= η =EN=  =EL= γιαγιά =EN= — the grandmother
+=EL= ο =EN=  =EL= θείος =EN= — the uncle
+=EL= η =EN=  =EL= θεία =EN= — the aunt
+=EL= ο =EN=  =EL= ανιψιός =EN= — the nephew (~"nepotism")
+=EL= η =EN=  =EL= ανιψιά =EN= — the niece
+=EL= ο =EN=  =EL= πεθερός =EN= — The father-in-law
+=EL= η =EN=  =EL= πεθερά =EN= — The mother-in-law
+=EN= Examples
+=EL= ο =EN=  =EL= πατέρας =EN=  =EL= μου =EN= — my father
+=EL= ο =EN=  =EL= γιος =EN=  =EL= σας =EN= — your son
+=EL= Η =EN=  =EL= Ελένη =EN=  =EL= είναι =EN=  =EL= η =EN=  =EL= κόρη =EN=  =EL= μου =EN= . — Helen is my daughter.
+=EL= Είναι =EN=  =EL= η =EN=  =EL= μητέρα =EN=  =EL= της =EN=  =EL= Αννας =EN= . — She's Anna's mother.
+=EL= Είναι =EN=  =EL= το =EN=  =EL= σπίτι =EN=  =EL= των =EN=  =EL= αδελφών =EN= . — It's the brothers' house.
+=EN= Note that in Greek, a definite article is used with a person's name.
+
+
+=EN= Lesson 08.2
+
+=EN= Lesson 8.2: Buying Something
+=EN= In this lesson you'll learn how to buy something and how to ask how much something costs.
+=EN= I buy - =EL= αγοράζω
+=EN= The verb "to buy" is =EL= αγοράζω =EN= and is a regular class I verb in the present tense (see the lesson here. It's summarized below.
+=EN= - — Sing. — Plu.
+=EN= 1st — =EL= αγοράζω =EN= — =EL= αγοράζουμε
+=EN= 2nd — =EL= αγοράζεις =EN= — =EL= αγοράζετε
+=EN= 3rd — =EL= αγοράζει =EN= — =EL= αγοράζουν
+=EN= How much does it cost?
+=EN= To ask how much something costs you can use =EL= κάνει =EN= / =EL= κάνουν =EN= (singlur/plural) or =EL= κοστίζει =EN= / =EL= κοστίζουν =EN= (again singular/plural). Both of these verbs are regular type I in the present tense.
+=EL= Πόσο =EN=  =EL= κοστίζει =EN=  =EL= αυτό =EN= ; — How much does it (that) cost?
+=EL= Πόσο =EN=  =EL= κάνει =EN=  =EL= το =EN=  =EL= φαγήτο =EN= ; — How much is the food?
+=EN= Useful adjectives
+=EN= The following table contains some useful vocabulary.
+=EL= ακριβός =EN= — expensive
+=EL= φτηνός =EN= — cheap
+=EL= ορίστε =EN= — here you go/here it is
+=EN= Sample Conversation
+=EN= Summary
+=EN= We have learnt the verb =EL= αγοράζω =EN= (to buy).
+=EN= We have learnt how to ask how much something costs.
+=EN= We've practiced using the numbers that we learnt in 6.1 to 6.3.
+=EN= Exercises
+=EN= Now try the exercise here.
+
+
+=EN= Lesson 08.4
+
+=EN= Lesson 8.4: Eating and Drinking in Greece
+=EN= The verb =EL= τρώ =EN= ( =EL= γ =EN= ) =EL= ω =EN= , to eat
+=EN= Present tense:
+=EL= τρώω — τρώμε
+=EL= τρως — τρώτε
+=EL= τρώει — τρώνε
+=EN= Imperfect:
+=EL= έτρωγα — τρώγαμε
+=EL= έτρωγες — τρώγατε
+=EL= έτρωγε — έτρωγαν
+=EN= Past (The aorist stem is =EL= φαγ =EN= -):
+=EL= έφαγα — φάγαμε
+=EL= έφαγες — φάγατε
+=EL= έφαγε — έφαγαν
+=EN= Notice the =EL= έ =EN= - prefix on the past tense of all persons except first and second person plural.
+=EN= Example:
+=EL= Ο =EN=  =EL= Αδάμ =EN=  =EL= και =EN=  =EL= η =EN=  =EL= Εύα =EN=  =EL= έφαγαν =EN=  =EL= το =EN=  =EL= φρούτο =EN= . — Adam and Eve ate the fruit.
+=EN= The verb =EL= πίνω =EN= , to drink
+=EN= Present tense:
+=EL= πίνω — πίνουμε
+=EL= πίνεις — πίνετε
+=EL= πίνει — πίνουν
+=EN= Imperfect:
+=EL= έπινα — πίναμε
+=EL= έπινες — πίνατε
+=EL= έπινε — έπιναν
+=EN= Past:
+=EL= ήπια — ήπιαμε
+=EL= ήπιες — ήπιατε
+=EL= ήπιε — ήπιαν
+=EN= Example:
+=EL= Ο =EN=  =EL= Σωκράτης =EN=  =EL= ήπιε =EN=  =EL= το =EN=  =EL= κώνειο =EN= . — Socrates drank the hemlock.
+=EN= (The scientific name for hemlock is conium maculatum, which is Latin for "poison hemlock."
+=EN= A very popular rock band in Greece during the sixties and seventies bore the name "Socrates drank the conium.")
+
+
+=EN= Lesson 08.5
+
+=EN= Lesson 8.5: Days/Months Part II
+=EN= In this lesson we will learn some more vocabulary and expressions relating to the dates.
+=EN= Vocab
+=EL= πρόπερσι =EN= — The year before last
+=EL= περύσι =EN= — Last year
+=EN= Last month
+=EN= Last month
+=EN= Last week
+=EN= Last week
+=EL= προχτές =EN= — The day before yesterday
+=EL= χτες =EN= — Yesterday
+=EL= σήμερα =EN= — Today
+=EL= φέτος =EN= — This year
+=EL= αύριο =EN= — Tomorrow
+=EL= μεθαύριο =EN= — The day after tomorrow
+=EL= την =EN=  =EL= αλλή =EN=  =EL= εβδομάδα =EN= — Next week
+=EN= Next week
+=EL= τον =EN=  =EL= αλλό =EN=  =EL= μήνα =EN= — Next month
+=EN= Next month
+=EL= του =EN=  =EL= χρόνου =EN= — Next year
+=EN= Describing when things happened
+=EN= Since June - =EL= από =EN=  =EL= τον =EN=  =EL= Ιούνιο
+=EN= For the last 2 years - =EL= εδώ =EN=  =EL= και =EN=  =EL= δύο =EN=  =EL= χρόνια
+=EN= 3 weeks ago - =EL= πρίν =EN= 3 =EL= εβδομάδες
+=EN= Summary
+=EN= We have TBC
+=EN= Exercises
+=EN= Now try the exercise found here.
+
+
+=EN= Lesson 09.1
+
+=EN= Active Imperfect Tense
+=EN= 1st Conjugation
+=EN= The imperfect tense is used to describe an action in the past that was continuous or repeated. For verbs in the first conjugation, it is formed from the progressive stem by moving the accent to the third syllable from the end, and adding endings that differ from those used in the present. The following example illustrates this with the verb =EL= διαβάζω =EN= (to read):
+=EN= Present:
+=EL= διαβάζω — διαβάζουμε
+=EL= διαβάζεις — διαβάζετε
+=EL= διαβάζει — διαβάζουν
+=EN= Imperfect:
+=EL= διάβαζα — διαβάζαμε
+=EL= διάβαζες — διαβάζατε
+=EL= διάβαζε — διάβαζαν
+=EN= Example:
+=EL= Η =EN=  =EL= γιαγιά =EN=  =EL= μου =EN=  =EL= διάβαζε =EN= . — My grandmother used to read.
+=EN= If the stem of the verb is too short to allow an accent on the third syllable from the end, the prefix =EL= ε =EN= - is added, take for example the verb =EL= γράφω =EN= (to write):
+=EL= έγραφα — γράφαμε
+=EL= έγραφες — γράφατε
+=EL= έγραφε — έγραφαν
+=EN= 2nd Conjugation
+=EN= The Imperfect is the Past Continuous in English.
+=EN= Both first order verbs like =EL= αγαπώ =EN= (to love) and second order verbs like =EL= καλώ =EN= (to call), use the suffix - =EL= ούσ =EN= -:
+=EL= καλούσα — καλούσαμε
+=EL= καλούσες — καλούσατε
+=EL= καλούσε — καλούσαν
+=EN= Examples:
+=EL= Η =EN=  =EL= μητέρα =EN=  =EL= καλούσε =EN=  =EL= το =EN=  =EL= παιδί =EN=  =EL= της =EN= . — The mother was calling her child.
+=EL= Το =EN=  =EL= παιδί =EN=  =EL= αγαπούσε =EN=  =EL= τη =EN=  =EL= μητέρα =EN=  =EL= του =EN= . — The child loved his mother.
+=EN= Passive Imperfect Tense
+=EN= Review of the present passive; =EL= εμπιστεύομαι =EN= , to trust:
+=EL= εμπιστεύομαι — εμπιστευόμαστε
+=EL= εμπιστεύεσαι — εμπιστεύεστε
+=EL= εμπιστεύεται — εμπιστεύονται
+=EN= The passive imperfect, like the active imperfect, indicates an action in the past that was ongoing:
+=EL= εμπιστευόμουν — εμπιστευόμασταν
+=EL= εμπιστευόσουν — εμπιστευόσασταν
+=EL= εμπιστευόταν — εμπιστεύονταν
+
+
+=EN= Lesson 09.2
+
+=EN= Aorist
+=EN= The aorist is the simple past in English. It is used for:
+=EN= Narrating past events (those that lie entirely in the past)
+=EN= Note that the aorist stem is not just associated with the past, it is also used:
+=EN= In subordinating constructions such as " =EL= θα =EN= " and " =EL= θέλω =EN= / =EL= μπορώ =EN=  =EL= να =EN= ".
+=EN= 1st Conjugation
+=EN= The past tense is used to indicate an action that occurred at one time in the past, or that has been completed. It is formed in the same way as the imperfect, but from the aorist stem.
+=EN= Past:
+=EL= διάβασα — διαβάσαμε
+=EL= διάβασες — διαβάσατε
+=EL= διάβασε — διάβασαν
+=EN= Example:
+=EL= Χτες =EN= , =EL= διάβασε =EN=  =EL= την =EN=  =EL= εφημερίδα =EN= . — Yesterday, he read the newspaper.
+=EN= Formation of the aorist stem in the first conjugation
+=EN= We have already seen that aorist stems are often formed by adding an "s" sound. The following list shows more of the common patterns:
+=EL= λύνω =EN= — =EL= λύσω =EN= — =EL= έλυσα =EN= — loosen
+=EL= θέτω =EN= — =EL= θέσω =EN= — =EL= έθεσα =EN= — put, place
+=EL= ακούω =EN= — =EL= ακούσω =EN= — =EL= άκουσα =EN= — hear
+=EL= νιώθω =EN= — =EL= νιώσω =EN= — =EL= ένιωσα =EN= — feel
+=EL= διαβάζω =EN= — =EL= διαβάσω =EN= — =EL= διάβασα =EN= — read
+=EL= αλλάζω =EN= — =EL= αλλάξω =EN= — =EL= άλλαξα =EN= — change
+=EL= υπάρχω =EN= — =EL= υπάρξω =EN= — =EL= υπήρξα =EN= — exist
+=EL= ανοίγω =EN= — =EL= ανοίξω =EN= — =EL= άνοιξα =EN= — open
+=EL= επιδιώκω =EN= — =EL= επιδιώξω =EN= — =EL= επίδιωξα =EN= — aim
+=EL= σπρώχνω =EN= — =EL= σπρώξω =EN= — =EL= έσπρωξα =EN= — push
+=EL= διδάσκω =EN= — =EL= διδάξω =EN= — =EL= δίδαξα =EN= — teach
+=EL= γράφω =EN= — =EL= γράψω =EN= — =EL= έγραψα =EN= — write
+=EL= λείπω =EN= — =EL= λείψω =EN= — =EL= έπειψα =EN= — lack
+=EL= σκύβω =EN= — =EL= σκύψω =EN= — =EL= έσκυψα =EN= — lean, bend over
+=EN= Examples:
+=EL= Έλυσαν =EN=  =EL= τις =EN=  =EL= ζώνες =EN=  =EL= τους =EN= . — They loosened their belts.
+=EL= Μπορούμε =EN=  =EL= να =EN=  =EL= ακούσουμε =EN=  =EL= τους =EN=  =EL= σκύλους =EN= . — We can hear the dogs.
+=EL= Ο =EN=  =EL= Ευκλείδης =EN=  =EL= ήταν =EN=  =EL= Έλληνας =EN=  =EL= μαθηματικός =EN= , =EL= που =EN=  =EL= δίδαξε =EN=  =EL= στην =EN=  =EL= Αλεξάνδρεια =EN=  =EL= της =EN=  =EL= Αιγύπτου =EN= . =EL= Στις =EN=  =EL= μέρες =EN=  =EL= μας =EN=  =EL= είναι =EN=  =EL= γνωστός =EN=  =EL= ως =EN=  =EL= ο =EN=  =EL= πατέρας =EN=  =EL= της =EN=  =EL= γεωμετρίας =EN= . — Euclid was a greek mathematician who taught in Alexandria, Egypt. Today (lit. "in our days") he is known as the father of geometry.
+=EN= 2nd Conjugation
+=EN= Verbs use one of the suffixes - =EL= ασ =EN= -, - =EL= ησ =EN= , - =EL= εσ =EN= -. The accent also goes to the previous syllable:
+=EN= The verb =EL= αγαπώ =EN= (to love) becomes =EL= αγάπησα
+=EL= αγάπησα — αγαπήσαμε
+=EL= αγάπησες — αγαπήσατε
+=EL= αγάπησε — αγάπησαν
+=EN= The verb =EL= διψώ =EN= (to go thirsty) becomes =EL= δίψασα
+=EL= δίψασα — διψάσαμε
+=EL= δίψασες — διψάσατε
+=EL= δίψασε — δίψασαν
+=EN= The verb =EL= καλώ =EN= (to call, to invite) becomes =EL= κάλεσα
+=EL= κάλεσα — καλέσαμε
+=EL= κάλεσες — καλέσατε
+=EL= κάλεσε — κάλεσαν
+=EN= Examples:
+=EL= Η =EN=  =EL= μητέρα =EN=  =EL= κάλεσε =EN=  =EL= το =EN=  =EL= παιδί =EN=  =EL= της =EN= . — The mother called her child.
+=EL= Τα =EN=  =EL= παιδιά =EN=  =EL= δίψασαν =EN= . — The children went thirsty.
+
+
+=EN= Lesson 09.3
+
+=EN= Perfect and Pluperfect
+=EN= As in English, the perfect tenses are formed using the helping verb to have.
+=EN= The Perfect tense (same as Present Perfect in English) is called =EL= Παρακείμενος =EN= (parakeimenos, "being close") is formed by the verb =EL= έχω =EN= in present tense followed by the third person singular of the past subjunctive of the verb. The past subjunctive is formed by the aorist stem plus the suffix - =EL= ει =EN= .
+=EL= Έχω =EN=  =EL= γραψει =EN= . — I have written.
+=EL= Έχουμε =EN=  =EL= γραψει =EN= . — We have written.
+=EN= The Pluperfect tense (same as Past Perfect in English) is called =EL= Υπερσυντέλικος =EN= (hypersyndelikos, "hyper-perfect") is formed by the verb =EL= έχω =EN= in past tense followed by the third person singular of the past subjunctive of the verb
+=EL= Είχα =EN=  =EL= γραψει =EN= . — I had written.
+=EL= Είχαμε =EN=  =EL= γραψει =EN= . — We had written.
+=EL= Είχε =EN=  =EL= αποχαιρετήσει =EN=  =EL= τη =EN=  =EL= γυναικα =EN=  =EL= του =EN= . — He had said goodbye to his wife.
+
+
+=EN= Lesson 09.4
+
+=EN= Lesson 9.5: Past tenses of =EL= είμαι =EN= and =EL= έχω
+=EN= The verbs =EL= είμαι =EN= and =EL= έχω =EN= have only a single past tense, rather than separate imperfect and past tenses.
+=EL= Είμαι =EN= - To Be
+=EN= Verb Table
+=EN= - — Sing. — Plu.
+=EN= 1st — =EL= ήμουν =EN= — =EL= ήμασταν
+=EN= 2nd — =EL= ήσουν =EN= — =EL= ήσασταν
+=EN= 3rd — =EL= ήταν =EN= — =EL= ήταν
+=EN= Examples
+=EL= Ο =EN=  =EL= Αχιλλέας =EN=  =EL= ήταν =EN=  =EL= γιός =EN=  =EL= του =EN=  =EL= Πηλέα =EN= , =EL= βασιλιά =EN=  =EL= των =EN=  =EL= Μυρμιδόνων =EN= , =EL= και =EN=  =EL= της =EN=  =EL= Νηρηίδας =EN=  =EL= Θέτιδας =EN= . — Achilles was the son of Peleus, king of the Myrmidons, and the nymph Thetis.
+=EL= Έχω =EN= - To Have
+=EN= - — Sing. — Plu.
+=EN= 1st — =EL= είχα =EN= — =EL= είχαμε
+=EN= 2nd — =EL= είχες =EN= — =EL= είχατε
+=EN= 3rd — =EL= είχε =EN= — =EL= είχαν
+=EN= Examples
+=EN= Summary
+=EN= We have learnt
+=EN= Exercises
+=EN= Now try the exercises here.
+=EN= Notes
+=EN= from
+
+
+=EN= Lesson 10.1
+
+=EN= Lesson 10.1: The Simple Future
+=EN= In this lesson we'll introduce how to talk about things that will happen. I.e. the future tense.
+=EN= Type I
+=EN= The simple future is formed from =EL= Θα =EN= + aorist (simple) stem + the present endings.
+=EN= TBC — TBC
+=EN= Type II
+=EN= Passive Type I
+=EN= Passive Type II
+=EN= Irregular Verbs
+=EN= Summary
+=EN= We have learnt TBC
+=EN= Exercises
+=EN= Now try the exercises here.
+
+
+=EN= Lesson 10.2
+
+=EN= Lesson 10.2: The Continuous Future
+=EN= Type I
+=EN= TBC — TBC
+=EN= Type II
+=EN= Passive Type I
+=EN= Passive Type II
+=EN= Irregular Verbs
+=EN= Summary
+=EN= We have learnt TBC
+=EN= Exercises
+=EN= Now try the exercises here.
+
+
+=EN= Lesson 010.3
+
+=EN= REDIRECT Modern Greek/Lesson 10.3
+
+
+=EN= Lesson 10.3
+
+=EN= Lesson 10.3: Future Perfect
+=EN= Future Perfect is another future tense, which is formed with the word =EL= θα =EN= preceding the Perfect tense and signifies that in a moment in the future, an action will be a thing of the past. Its Greek name is =EL= συντελεσμένος =EN=  =EL= μέλλοντας =EN= (syndelesmenos mellondas) and it is equivalent to the Future Perfect in English.
+=EL= Θα =EN=  =EL= έχω =EN=  =EL= γράψει =EN= . — I will have written.
+=EN= Note that in Greek there is no equivalent to the Future Perfect Continuous tense. Both meanings are expressed with Future Perfect and usually the actual nuance is derived from the neighboring words.
+=EL= Θα =EN=  =EL= έχω =EN=  =EL= γράψει =EN= . — I will have written.
+=EL= Θα =EN=  =EL= έχω =EN=  =EL= γράψει =EN= . — I will have been writing.
+=EN= Due to the lack of Future Perfect Continuous, very often the phrase is changed to Future Continuous.
+=EN= No Greek equivalent. — I will have been waiting for two hours when the plane arrives.
+=EN= The phrase changes to — -
+=EL= Θα =EN=  =EL= περιμένω =EN=  =EL= δύο =EN=  =EL= ώρες =EN=  =EL= μέχρι =EN=  =EL= να =EN=  =EL= έρθει =EN=  =EL= το =EN=  =EL= αεροπλάνο =EN= . — I will be waiting for two hours until the plane arrives.
+
+=EN= End of book. Generated by HELIPAD. Let your braille take off straight up!

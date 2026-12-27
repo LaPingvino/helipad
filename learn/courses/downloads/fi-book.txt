@@ -1,0 +1,1241 @@
+=EN= Finnish in braille
+=EN= A braille book from HELIPAD, for learning on the road.
+=FI= Hei! Tervetuloa suomen pistekirjoitukseen.
+
+=EN= Preface
+=EN= This is the openly licensed Wikibooks Finnish course, set in braille. Finnish is in Finnish braille grade 1 (fi table). English explanations are in English braille, UEB grade 1. Switch markers: =FI= for Finnish, =EN= for English. Honest scope: the Wikibooks course is fragmentary, a starter with alphabet, phrases, dialogue and grammar chapters, not a full A1 to B2 course. Suomen mestari is commercial and A Taste of Finnish has no open licence; both are permission requests, not sources here.
+=EN= Attribution and licence: Source: Wikibooks Finnish contributors, https://en.wikibooks.org/wiki/Finnish , CC BY-SA 4.0 (dual GFDL). This braille edition is CC BY-SA 4.0.
+
+=EN= Contents
+=EN= page 2: Introduction
+=EN= page 10: Aakkoset
+=EN= page 15: Phrases
+=EN= page 15: Time
+=EN= page 18: Hyvää päivää
+=EN= page 22: Nimet ja kansalaisuudet
+=EN= page 29: Dialogue 1
+=EN= page 43: Grammar-Vowel harmony
+=EN= page 49: Grammar-Cases
+=EN= page 73: Grammar-Verbs
+=EN= page 81: Grammar-Suffixes
+=EN= page 88: Grammar-Conditional
+=EN= page 98: Appendix A
+
+
+=EN= Introduction
+
+=EN= ^^Contents^^ | Introduction | Alphabet>>
+=EN= ----
+=EN= Overview
+=EN= Finnish (suomi in Finnish) is a language belonging to the Finnic branch of the Finno-Ugric branch of the Uralic language family. It is not an Indo-European language. Its closest linguistic relatives are the Estonian, Karelian, and Sámi languages. It is also somewhat distantly related to Hungarian and several minor languages spoken in northern Russia.
+=EN= Altogether about six million people speak Finnish. It is spoken in Finland as an official language, as a minority language in Sweden (mainly in Northern Sweden and Stockholm), in the Russian Federation (in the Republic of Karelia and the province of Leningrad), in northern Norway (Finnmark) and in Finnish immigrant communities in the Great Lakes region of the United States and Canada.
+=EN= Language structure
+=EN= The language is structured mostly in the fashion of Subject-Verb-Object (SVO) like in English, but it also might go Object-Subject-Verb, Verb-Subject-Object or Object-Verb-Subject, as the word order is very flexible in Finnish. However, in relation to English, its has a lot quirks, like the fashion of the prepositions (in Finnish, they are actually postpositions), vowel harmony and the absence of articles and sometimes pronouns. For example the phrase “I am in the car” changes to “(I) am car|in”, “olen autossa”.
+=EN= Differences between spoken and written Finnish
+=EN= There is a significant difference between formal written Finnish and colloquial spoken Finnish. Most Finns, especially the younger generation, speak the language in an informal way, and while the differences between colloquial Finnish and formal Finnish aren't enormous, it can be difficult to develop a natural conversational style purely based on literary study. In practice, you will be understood without difficulty, but one should not expect the conversation of native speakers to match the precise grammatical fashion in which the language is taught. See also the slang and accents of Finnish.
+=EN= Borrowed words
+=EN= Finnish, like most languages, has borrowed words from other languages. However, many have been altered in the process of nativization to the extent that they may not even be recognizable. Finnish grammar does not allow words to end in any consonants other than a single 's', 'n', 't', 'l' or 'r', so in borrowing, a vowel is often added, e.g. vokaali. In addition, if the preceding consonant is geminate, it is borrowed as such, e.g. konsonantti.
+=EN= Also, Finnish does not differentiate voiced-unvoiced pairs like 'b' and 'p', or 'g' and 'k', although newer loans preserve the spelling, if not the pronunciation. Foreign spelling idiosyncrasies such as the letter 'c' are rarely used. Consonant clusters are usually removed in older loans. For example, strand → ranta. Phonemic long vowels may be added, e.g. laki < lag (Swedish, cf. English "law"), but laaki < slag (Swedish, cf. English "slay").
+=EN= Examples:
+=EN= baari, pubi – bar, pub
+=EN= bussi – bus (the proper word is linja-auto)
+=EN= dieetti – diet
+=EN= elefantti – elephant (though the more Finnish, but equally used word is norsu)
+=EN= euro – euro (currency used in Finland)
+=EN= pankki – bank
+=EN= paperi – paper
+=EN= posti – post office
+=EN= radio – radio
+=EN= sekki (or shekki) – cheque
+=EN= shampoo (or sampoo) – shampoo
+=EN= tee – tea
+=EN= televisio – television
+=EN= turisti – tourist (although turisti is an international word, the more local word being matkailija)
+=EN= False friends
+=EN= Some of the false friends can be similar to Swedish, an example is appelsiini that is similar to the Norwegian and Swedish appelsin meaning orange (think of it as an apple from China).
+=EN= There aren't many false friends in Finnish, but beware, because there are a few!
+undefined ale – sale, not "ale"
+=EN= appelsiini – orange, not "apple"
+=EN= dokumentti – both documentary and document
+=EN= greippi – grapefruit, not "grape"
+=EN= kinkkinen – tricky, not "kinky"
+=EN= kudos - tissue (as in muscle tissue), not "kudos"
+=EN= he – they, not "he"
+=EN= me – we, not "me"
+=EN= motoristi – motocyclist, not "motorist"
+=EN= viina – liquor, not "wine"
+=FI= likööri - liqueur, not "liquor"
+=EN= Exercise Number One
+=EN= Figure out what these Finnish words are in English. You will find the answers at the back of the book.
+=EN= historia
+=EN= projekti
+=EN= lista
+=EN= faksi
+=EN= galleria
+=EN= linkki
+=EN= skandaali
+=EN= kopio
+=EN= idiootti
+=EN= klassikko
+=EN= Exercise Number Two
+=EN= These are more difficult. Many of them are loans from languages other than English but they still bear some similarity to their English translations.
+=EN= lamppu
+=EN= lasi
+=EN= pommi
+=EN= tikku
+=EN= tuhat
+=EN= naula
+=EN= mies
+=EN= kortti
+=EN= valkoinen
+=EN= torstai
+
+
+=EN= Aakkoset
+
+=EN= ^^Contents^^ | >
+=EN= In short, the basic alphabet of the Finnish language:
+=EN= ----
+=EN= Finnish is a very phonetic language, as every pronunciation has its own letter. That is to say that things are "pronounced exactly as they are written" so SAMPA and IPA notations of Finnish words are almost identical to the written language. However, do not take this too literally; there are certainly many details in speech that cannot be easily expressed in written language, and Finnish is no exception.
+=FI= The glyphs 'ä' and 'ö' have been borrowed from Swedish. They are independent letters and phonemes (sounds), not modified nor accented letters. Changing 'Ä' into 'A' or 'Ö' into 'O' is akin to changing 'Q' into 'O'.
+=FI= Ä is similar to the following bolded sounds in English: "A fat pancake man sat on a cat."
+=FI= Ö is similar to the following bolded sounds in British English: "Girls all over the world tried to figure out what all the words mean until a consensus was reached that it cannot be worked out."
+=EN= Go through each of the letters of the alphabet and practice saying them:
+=EN= Letter — Pronunciation — IPA — English approximation — Audio sample
+=EN= Aa — aah — ɑ — aunt — |
+=EN= Bb — beh — b — best — |
+=EN= Cc — seh — s — cement — |
+=EN= Dd — deh — d — demonstrate — |
+=EN= Ee — eeh — e — electricity — |
+=EN= Ff — aeff — f — affection — |
+=EN= Gg — geh — g — gave — |
+=EN= Hh — hoh — h — hold — |
+=EN= Ii — eeh — i — eat — |
+=EN= Jj — yee — j — yield — |
+=EN= Kk — kooh — k — covert — |
+=EN= Ll — ael — l — altitude — |
+=EN= Mm — aem — m — ambrosia — |
+=EN= Nn — aen — n — ant — |
+=EN= Oo — ooh — o — oval — |
+=EN= Pp — peeh — p — pellet — |
+=EN= Qq — kuuh — k — cook
+=EN= Rr — aer — r — arrogant — |
+=EN= Ss — aes — s — ask — |
+=EN= Šš — hattu-aes — ʃ — shoot; used mainly in transliteration and optionally in some borrowed words, e.g. šeriffi. — |
+=EN= Tt — teeh — t — tepid — |
+=EN= Uu — oo — u — foot — |
+=EN= Vv — veeh — ʋ — very — |
+=EN= Ww — kahksoisveeh — ʋ — very. This is not an independent letter in Finnish, but an variant of V often used archaicly. In a Finnish dictionary, you will find words beginning with v and w mixed. — |
+=EN= Xx — aex — ks — axe — |
+=EN= Yy — eew — y — cute — |
+=EN= Zz — tset — z/ts — like ts — |
+=EN= Žž — hattu-tset — ʒ — mirage, treasure; used mainly in transliteration and optionally in some borrowed words, e.g. džonkki — |
+=EN= Åå — ruotsalainen ooh — o — oval; used only in Swedish names. — |
+=FI= Ää — aeae — æ — Adam asks for apple advice — |
+=FI= Öö — oeoe — ø — Curled girl spoke an absurd word — |
+
+
+=EN= Phrases
+
+=EN= Finnish phrases by themes
+=EN= Time
+=EN= Countries, cities and other geographical names
+=EN= Love
+
+
+=EN= Time
+
+=EN= Time in the Finnish language
+=EN= Years
+=FI= Mikä vuosi nyt on? — What year is it now?
+=EN= It is 2008 now
+=EN= Months
+=EN= January
+=EN= February
+=EN= March
+=EN= April
+=EN= May
+=EN= June
+=EN= July
+=EN= August
+=EN= September
+=EN= October
+=EN= November
+=EN= December
+=EN= Dates
+=EN= The common Finnish date format is dd.mm.yyyy
+=EN= for example 29.11. 2008 (November 29, 2008) can be read either
+=FI= kahdeskymmenesyhdeksäs yhdettätoista kaksituhattakahdeksan
+=EN= or
+=FI= kahdeskymmenesyhdeksäs marraskuuta kaksituhattakahdeksan
+=EN= Days of Week
+=EN= Monday
+=EN= Tuesday
+=EN= Wednesday
+=EN= Thursday
+=EN= Friday
+=EN= Saturday
+=EN= Sunday
+=EN= In Finland Monday is the first day of the week.
+=EN= The clock
+=EN= Officially Finland uses 24 hours time format, although 12 hour format is being used aside it informally: kello on 13.30, kello on puoli kaksi, (it's 13:30).
+=FI= : yksi, kaksi, kolme, neljä, viisi, kuusi, seitsemän, kahdeksan, yhdeksän, kymmenen, yksitoista, kaksitoista, kolmetoista, neljätoista, viisitoista, kuusitoista, seitsemäntoista, kahdeksantoista, yhdeksäntoista, kaksikymmentä, kaksikymmentäyksi, kaksikymmentäkaksi, kaksikymmentäkolme, kaksikymmentäneljä
+=EN= It is one o' clock
+=EN= It is two o' clock
+=EN= At one o' clock
+=EN= At two o' clock
+=EN= It is five (minutes) past one
+
+
+=EN= Hyvää päivää
+
+=EN= >
+=EN= ----
+=EN= The first thing most people expect to say when meeting people is “Hello” or “Hi”. The polite and (very) formal way to greet people is to call them Mr, Mrs or Miss. These forms are used quite rarely in Finnish language.
+=EN= Mr. – herra
+=EN= Mrs. – rouva
+=EN= Miss – neiti
+=EN= There are several words you can use for "Hello":
+=EN= Hei, Moi, and Terve.
+=EN= Hei has become semiformal and is more formal than Moi or Terve. These greetings may also be translated as an informal way of saying "Good bye".
+=EN= Hei Hei - Goodbye
+=EN= Or you can say:
+=FI= Näkemiin or a more informal version nähdään – Goodbye (literally "we shall see again").
+=EN= You may also wish someone a good day, just as in English:
+=FI= Hyvää huomenta or Huomenta – "Good morning" or (less formal) "Morning".
+=FI= Hyvää aamupäivää – An alternative greeting used in the morning (literally Good early-day or morning day).
+=FI= Hyvää päivää or Päivää – "Good day" or "Day". Very common, rather formal greeting.
+=FI= Hyvää iltapäivää – "Good afternoon"; not used very commonly.
+=FI= Hyvää iltaa or Iltaa – "Good evening".
+=FI= Mitä kuuluu? or Kuinka voit / voitte? (more polite) – How are you?
+=FI= Kiitos, hyvää. – Fine, thank you.
+=FI= Ei niin hyvää, kiitos. – Not so good, thank you.
+=EN= Where are you from?
+=EN= Note that Italy is Italia in Finnish.
+=EN= Espoo is a city west of Helsinki.
+=FI= Mistä olet kotoisin? – Where are you from?
+=FI= or (more formal) Mistä olette kotoisin?
+=FI= Olen (kotoisin)... -sta/-stä, -lta/-ltä – I am from...
+=EN= Example: Olen (kotoisin) Italiasta – I am from Italy.
+=FI= Missä asut? – Where do you live?
+=FI= Asun... -ssa/-ssä, -lla/-llä – I live in...
+undefined Example: Asun Espoossa – I live in Espoo.
+=EN= Example Dialog Number One
+=EN= Here is an informal setting between Pekka and his friend Jussi.
+=EN= Pekka: Hei, Jussi.
+=EN= Jussi: Terve, Pekka.
+=EN= Example Dialog Number Two
+=FI= This is a (very) formal setting between Mr Virtanen and Mrs Mäkelä.
+=FI= Herra Virtanen: Hyvää huomenta, rouva Mäkelä.
+=FI= Rouva Mäkelä: Hyvää päivää, herra Virtanen.
+=FI= Herra Virtanen: Mitä kuuluu?
+=FI= Rouva Mäkelä: Kiitos, hyvää.
+=EN= Exercises
+=EN= Fill in the English translations, from memory, for the Finnish phrases below.
+=EN= You might want to review them first!
+=EN= Moi: _____________
+=FI= Hyvää päivää: _____________
+=FI= Päivää: _____________
+=FI= Hyvää huomenta: _____________
+=FI= Mitä kuuluu?: _____________
+=FI= Hyvää iltaa!: _____________
+=EN= Olen Italiasta: _____________
+=EN= Hei hei!: _____________
+=FI= Mistä olet kotoisin?: _________________
+
+
+=EN= Nimet ja kansalaisuudet
+
+=EN= ^^Contents^^ >
+=EN= ----
+=EN= Now we are going to learn how to ask what someone's name is and ask what your name is. We are also looking on how to say your nationality, but first you need to know how to say the verb “to be”.
+=EN= Olla – to be
+=EN= + olla - to be
+=EN= Finnish — English — Finnish — English
+=FI= 1st person — (minä) olen — I am   1 — (me) olemme — we are
+=FI= 2nd person — (sinä) olet — you are   1 — (te) olette — you are   3
+=FI= 3rd person — hän on — he/she is   2 — he ovat — they (persons) are
+=EN= It — se on — it is — ne ovat — they (non-persons) are
+=FI= “Minä” and “sinä” are “mä” and “sä” in the common Finnish slang.
+=FI= “Hän” means 'he' or 'she', there's no distinction.
+=EN= "Te olette" can also be used when being polite, to only one person. This polite form is sometimes used to people who you are not acquainted with. This is similar to the French vous and the German Sie, although it is used more rarely.
+=FI= In Finnish, minä, sinä, me and te are usually not used, as the verb form shows the person and number in question. If they are used, it is usually to emphasize the subject in the sentence.
+=EN= Name
+=FI= Mikä on nimesi? – What is your name?
+=FI= Mikä on teidän nimenne? – What is your name? (more polite)
+undefined Nimeni on... – My name is...
+=EN= Olen... – I am...
+=EN= Example Dialog Number One
+undefined Pekka is meeting someone.
+=FI= Pekka: Hei, mikä on nimesi?
+=FI= Päivi: Terve. Nimeni on Päivi.
+=EN= Pekka: Olen Pekka.
+=EN= Example Dialog Number Two
+=EN= Mr. Virtanen is meeting a new client.
+=FI= Herra Virtanen: Hyvää huomenta, mikä on teidän nimenne?
+=FI= Herra Hämäläinen: Hyvää päivää, nimeni on Hämäläinen. Mitä kuuluu?
+=FI= Herra Virtanen: Kiitos, hyvää, herra Hämäläinen.
+=EN= Nationality
+=FI= We are now going to learn how to say your nationality. You say I am “Olen...” then the country, say England, “englanti” and a stem -lainen or -läinen”. So I am English is “Olen englantilainen”. It works for other countries “Olen ranskalainen”, “I am French”. To ask for someone's nationality, say:
+=FI= Mikä on kansallisuutesi? – What is your nationality?
+=FI= Mikä on kansalaisuutenne? – What is your nationality? (more polite)
+=EN= Olen... – I am ...
+=EN= yhdysvaltalainen – from United States
+=EN= amerikkalainen – American
+=EN= englantilainen – English
+=EN= skotlantilainen – Scottish
+=EN= walesilainen – Welsh. Note that the word Wales ends in a consonant. An i is added between "wales" and "lainen" to make it flow better.
+=EN= pohjoisirlantilainen – Northern Irish
+=EN= irlantilainen – Irish
+=FI= eteläafrikkalainen – South African
+=EN= kanadalainen – Canadian
+=EN= australialainen – Australian
+=EN= uusiseelantilainen – New Zealander
+=EN= hollantilainen - Dutch
+=FI= filippiiniläinen - Filipino
+=EN= suomalainen – Finnish (Suomi - Finland)
+=EN= ruotsalainen - Swedish (Ruotsi - Sweden)
+=FI= venäläinen - Russian (Venäjä - Russia)
+=EN= However, there are some exceptions to the rule:
+=FI= brittiläinen or britti – British, because the word for Britain is Iso-Britannia.
+=FI= The way of Olen... -lainen/-läinen exists even in cities and areas, so Olen helsinkiläinen is “I am a Helsinkian”, or Olen newyorkilainen "I am a New Yorker".
+=EN= Note that although countries, cities and other definite areas are written with a capital letter in Finnish too, all nationalities are written with a small letter.
+=EN= Exercise Number Two
+=EN= These people are saying where are they from. Can you figure out the cities they are from? Beware, for some of them are quite difficult.
+=EN= Tip: They are all capital cities.
+=EN= Answers are on the Answer pages at the back of the book.
+=EN= Olen lontoolainen.
+=EN= Olen pariisilainen.
+=EN= Olen tokiolainen.
+=FI= Olen berliiniläinen.
+=FI= Olen kööpenhaminalainen.
+=EN= Olen riikalainen.
+=FI= Olen pekingiläinen.
+=EN= Olen kapkaupunkilainen.
+=EN= Olen ateenalainen.
+=EN= Olen tukholmalainen.
+
+
+=EN= Dialogue 1
+
+=EN= Dialogues in Finnish
+=EN= Instructions
+=EN= use the links: almost each word of the dialogue has been wiki-linked to a dictionary or grammar article. Click the links to go to another page. Then come back to this page using the "back" button of your browser (or alt-left arrow of the keyboard in many browsers).
+=EN= Turn on your speakers! This page contains audio!
+=EN= Please note! For the time being this is an unchecked beta version!
+=EN= Kohtaaminen metroasemalla
+=EN= (Encounter at a metro station)
+=FI= Henkilöt (Cast)
+=EN= Tiina, toimittaja, 21 vuotta
+=EN= Markku, opiskelija, Tiinan veli, 22 v.
+=EN= Sakari, saksan opettaja, 23 v.
+=FI= Juha, Tiinan ja Markun isä, 49 v
+=EN= Dialogue as audio
+=EN= Dialogue as text and translation
+=FI= 1 — Sakari: — Hei ... anteeksi, mutta oletko sinä Markku? — |Hi ... excuse me, but are you Markku?
+=FI= 2 — Markku: — Olen. Entä kuka sinä olet? — |(Yes) I am. But who are you?
+=FI= 3 — Sakari: — Minä olen  Sakari, entinen luokkatoverisi. — |I am Sakari, your former classmate
+=FI= 4 — Markku: — Ai, Sakari! Pitkästä aikaa! Mitä kuuluu? — |Oh, Sakari! Long time no see! How are you?
+=FI= 5 — Sakari: — Ihan hyvää. Olen nykyisin saksan opettaja. — |I'm fine. I am a German teacher nowadays.
+=FI= 6 — Markku: — Oho! Minä olen vielä opiskelija. — |Oh my! I am still a student!
+=FI= 7 — Sakari: — Kuka hän on? — |Who is she?
+=FI= 8 — Markku: — Hän on isosiskoni Tiina. — She is my big sister Tiina.
+=EN= 9 — Tiina: — Hei! — |Hello!
+=FI= 10 — Juha: — Markku ja Tiina, missä te olette? Tulkaa jo, meidän täytyy mennä! — |Markku and Tiina, where are you? Hurry up, we need to go!
+=FI= 11 — Tiina: — Minulla on nyt kiire. Isä odottaa, mutta oli hauska tutustua. — |I'm in a hurry now. Dad is waiting, but it was nice to meet you.
+=EN= 12 — Sakari: — Samoin. Hei sitten. — |You too. Bye now!
+=FI= 13 — Tiina: — Hei hei! (Tiina lähtee.) — |Bye bye! (Tiina leaves)
+=FI= 14 — Sakari: — Siskosi on todella kaunis. Onko hän malli? — |Your sister is really beautiful. Is she a model?
+=FI= 15 — Markku: — Ei, vaan hän on toimittaja. Kaunis hän kyllä on. — |No, she is a journalist. Though she is pretty, indeed.
+=EN= 16 — Juha: — Markkuuu! — |Markku
+=EN= 17 — Tiina: — Markku! Tule jo! — |Markku, hurry up!
+=EN= Vocabulary
+=EN= kohtaaminen — encounter — |
+=EN= metroasema — subway station
+=EN= metro — subway / underground / metro
+=EN= asema — station
+=FI= henkilöt -> henkilö — person
+=EN= toimittaja — journalist, reporter
+=EN= opiskelija — student
+=EN= veli — brother
+=EN= saksan -> saksa — German language (when written in lower case, With upper case: Germany)
+=EN= opettaja — teacher
+=EN= ja — and
+=FI= isä — father
+=EN= hei — hello, hi, hey
+=EN= anteeksi — sorry, excuse me
+=EN= oletko — are you
+=FI= sinä — you (singular only)
+=FI= entä — how about
+=EN= kuka — who (interrogative word)
+=EN= olet — (you) are
+=FI= minä — I
+=FI= hän — he / she
+=EN= olen — (I) am
+=EN= Notes on vocabulary and grammar
+=EN= The verb olla (to be)
+=FI= Pay attention to how the verb has been used in the dialogue: "Oletko sinä...?" (are you...?), "olen" ( (I) am), "hän on" (she/he is).
+=EN= Basic conjugation goes as follows:
+=FI= (minä) olen — I am — (me) olemme — we are
+=FI= (sinä) olet — you are — (te) olette — you are
+=FI= hän/se on — she/he/it is — he/ne ovat — they are
+=FI= Note that the pronoun (minä, sinä, me, te) is often omitted in a sentence because conjugation of the verb already indicates, who we are talking about. This means that when we say "olen", it goes without saying that we mean "minä olen": we are talking about "minä". When we talk about "sinä", the verb conjugates differently: "olet", and that form only corresponds the second person of singular.
+=EN= See full Conjugation of olla
+=EN= Use an online conjugator of Finnish verbs
+=EN= Read more about Finnish verb conjugation
+=EN= The word hei
+=EN= The word "hei" can be a greeting like "hello" in English or "hej" in Swedish. Here Sakari used it to draw someone's attention to himself in order to ask a question "are you Markku?". It's a little bit like the English "hey", but there is no rude or impolite connotation in Finnish "hei". Later Tiina says "Hei!" to Sakari after they have been introduced to each others, meaning "hello" or "hi". Later, when she leaves, she says "hei hei!", that is equivalent to the phrase "bye bye!"
+=EN= Cases of nouns in this dialogue
+=EN= luokkatoverisi (classmate) is nominative. Don't be misled by the possessive suffix "-si" in the end. It only indicates "your classmate". Same with the word isosiskoni, that means "my big sister". You can use the word "minun" (my) or "sinun" (your) but you would still have to use the possessive suffix in standard Finnish, so using only the possessive suffix is very convenient. The possessive form of a word is only the headword and the suffix when the word itself ends with a vowel other than /i/.
+=FI= saksan is genitive of saksa, German language. Note that names of languages are written without capitalization. Other genitive cases here are Tiinan ja Markun isä. Note genitive of Markku will be Markun (with one k only).
+=EN= opettaja (teacher) is a nominative, as well as opiskelija (student) and most of the nouns used in this dialogue, apart from the phrases.
+=EN= Forming questions
+=FI= There is always an interrogative in the beginning of a question. It can be either an interrogative pronoun (like "kuka", "mikä", "missä", "milloin", "mistä" etc.) or if it is a yes/no question, you add the suffix "-ko" or "-kö" in the predicative of the sentence. The ending depends on the other vowels in that specific word. If there is /a/, /o/ or /u/, you should use "-ko". In other cases it is always "-kö". This is because of a phenomenon called "vowel harmony". In compound words, the ending depends on the latter part.
+=FI= This means that "to eat" it is "syödä", so "Do you eat" is "Syötkö?", but as "to drink" is "juoda", "Do you drink?" is "Juotko?" You can also add these into other words, for example "Minäkö?" (Me?), "Tiekö?" (Road?) and "Yövuoroko?" (Night shift?). Basically, questions can't be formed with only raising the intonation neither do questions have to have a rising intonation, as you can hear on the recording.
+=FI= 1. Form an indicative sentence, like "Sinä olet Markku."
+=EN= 2. Replace the word you want with an appropriate interrogative word or add a suffix after it.
+=EN= 3. Put the word you changed in the beginning of the sentence.
+=EN= Questions that can be formed using this sentence:
+=FI= Kuka sinä olet?
+=FI= Oletko sinä Markku?
+=FI= Markkuko sinä olet?
+=FI= Sinäkö olet Markku?
+=EN= Questions in this dialogue (followed by the corresponding indicative sentence):
+=FI= Oletko sinä Markku? (Sinä olet Markku.)
+=FI= Kuka sinä olet? (Sinä olet Sakari.)
+=FI= Mitä kuuluu? (Kuuluu hyvää.)
+=FI= Kuka hän on? (Hän on Tiina.)
+=FI= Missä te olette? (Te olette metroasemalla.)
+=FI= Onko hän malli? (Hän on malli.)
+=EN= Finnish names
+=EN= In this story we have the following names. At first they look unique Finnish but in fact they all are Finnish derivatives of international names, usually coming from Greek, Latin, or Hebrew via Swedish, German or English.
+=EN= Tiina <- Tina
+=EN= Markku <- Mark, Marcus
+=EN= Sakari <- Zachary
+=EN= Juha <- John, Johan
+=EN= Exercises
+=EN= Olla / To be
+=EN= Fill in the sentences with correct form of the 'olla (to be) to match the given pronoun and English translation.
+=EN= Click on the line to see the correct answer.
+=FI= Kuka sinä _ _ _ _ ? (who are you?)
+=FI= Kuka sinä olet?
+=FI= Minä _ _ _ _ Markku (I am Markku)
+=FI= Minä olen Markku
+=FI= Hän _ _ Tiina (She is Tiina)
+=FI= Hän on Tiina
+=FI= _ _ _ _ hän Juha? (Is he Juha?)
+=FI= Onko hän Juha?
+=FI= _ _ _ _ _ _ minä kaunis? (Am I pretty?)
+=FI= Olenko minä kaunis?
+=EN= _ _ _ hauska tutustua! (It was nice to meet you!)
+=EN= Oli hauska tutustua!
+undefined Minulla _ _ kiire! (I am in a hurry!)
+=EN= Minulla on kiire!
+=EN= Questions
+=EN= Fill in the sentences with correct words to for an interrogative sentence according to the given English translation.
+=EN= Click on the line to see the correct answer.
+=FI= Hän on Markku (he is Markku)
+=EN= ____ ___ Markku? (is he Markku?)
+=FI= Onko hän Markku?
+=FI= Minä olen isä (I am a father)
+=FI= ______ ____ isä? (Am I the father?)
+=FI= Olenko minä isä?
+=EN= Me olemme metroasemalla (We are on a metro station)
+=EN= __________ __ metroasemalla? (Are we on the metro station?)
+=EN= Olemmeko me metroasemalla?
+=FI= Hänen siskonsa on malli (His/her sister is a model)
+=EN= _____ _______ ____________ malli? (Is his sister a model?)
+=FI= Onko hänen siskonsa malli?
+=EN= Phrases
+=EN= Fill in the sentences with correct words to match the given English translation.
+=EN= Click on the line to see the correct answer.
+=EN= Sakari _ _ _ _ _ _ _ _ _ _. (Sakari is a teacher)
+=EN= Sakari on opettaja.
+=EN= Markku __ _____ entinen _____________. (Markku is my former classmate)
+=EN= Markku on minun entinen luokkatoverini
+=EN= ____ ______, Tiina? (How are you, Tiina?)
+=FI= Mitä kuuluu, Tiina?
+=EN= _____, _____! (Thank you, (I am) good / fine! )
+=FI= Kiitos, hyvää!
+=EN= __________ __ _____. ( My big sister is a model)
+=EN= (Minun) isosiskoni on malli.
+=EN= See also
+=EN= Other dialogues
+=EN= Cover page of the Finnish book
+=EN= Finnish courses of Wikiversity
+
+
+=EN= Grammar-Vowel harmony
+
+=EN= ^^Contents^^ >
+=EN= ----
+=EN= Vowel Harmony
+=EN= Finnish, like many Uralic languages, has vowel harmony and it affects what vowels go with which words. It also affects the postpositions and endings of words.
+=FI= In Finnish, there are eight vowels, a, e, i, o, u, y, ä and ö. They are grouped into three groups; front, neutral and back vowels. See the diagram:
+=EN= The vowels in blue are front vowels (or "hard"), the vowels in green are neutral and the vowels in yellow are back vowels (or "soft").
+=FI= In Finnish, single words contain only vowels of the same type as the initial, stressed syllable. So, for example, the word, aaltoileva contains only neutral and back vowels, while äidillä contains only front and neutral vowels. With respect to vowel harmony, compound words are separate words, e.g. työmaa, with -ta suffixed työ|maa|ta.
+=FI= When a word contains only neutral vowels, its suffixes use front vowels. For example, when the postposition -lla or -llä is added to kieli, it becomes kielellä, not kielella.
+=EN= As a consequence, Finnish speakers often have trouble pronouncing foreign words which do not obey vowel harmony. For example, some Finns may pronounce olympia as olumpia because of the difficulty in producing the sounds of o and y in a row.
+=FI= Vowel harmony applies to foreign words, too. For example, chat is heard as tsät and consequently the frequentatitive verb "to chat" is tsättäillä (also spelled chattäillä, chattailla, chättäillä, etc.). (Note: chattäillä would lack harmony if it was pronounced as written. ch turns into ts because ch would be prononunced as sh(as in shut) or kh(as in khaki) by people unfamiliar with the word.)
+=EN= Mutations
+undefined e → i
+=EN= You may have noticed that nimi (name) corresponds to nimesi (your name), and Suomi (Finland) corresponds to Suomesta (from Finland). This is because there is an e → i mutation. These roots end in an e which changes to i at the end of a word. When a root ending in e has a suffix, the e does not change.
+=EN= Other roots have i both at the end and before a suffix, as in taksi (taxi) and taksissa (in a taxi). The rule is completely regular---a final e becomes i. However, since the mutation `neutralizes' the e/i distinction word finally, you need to remember whether the suffixed form has e or i. Most of the roots that end in e are "old" words like nimi and suomi. Recent borrowings like taksi don't show the e/i alternation because these roots just end in i.
+=EN= The k, p and t mutation
+=FI= Like the i to e mutation, when you put a suffix after a word, some consonants change when you agglutinate. For example Helsinki changes to Helsingissä after you put a suffix, here -ssä, after it. This is called consonant gradation and it mainly affects the consonants k, p and t. So words like pankki change to pankin. Here is a short, not a complete list:
+=EN= initial ending — new ending — result
+=EN= -kk: — -k: — pankki → pankista (bank → from the bank)
+=EN= -pp: — -p: — kauppa → kaupasta (shop → from the shop)
+=FI= -tt: — -t: — tyttö → tytön (girl → girl's)
+=FI= -nk: — -ng: — Helsinki → Helsingistä (Helsinki → from Helsinki)
+=EN= -uku/-yky: — -uvu/-yvy: — puku → puvusta (suit → from the suit)
+=EN= -k: — -: — Turku → Turusta (Turku → from Turku)
+=EN= -t: — -d: — katu → kadulta (street → from the street)
+=EN= -p: — -v: — hupi → huvit (amusement → amusements)
+undefined -rt: — -rr: — murto → murron (break-in → of the break-in)
+=FI= -ti — -si — löytää → löysi (to find → found)
+=EN= End Note
+=EN= Now there is a lot to go through, but take your time and hopefully this will help you to no end. But beware that there is more to go through, as we haven't covered the suffixes yet!
+
+
+=EN= Grammar-Cases
+
+=EN= Nominative case
+=EN= Nominative case vs. Accusative
+=EN= The nominative case is what is used for the subject of the sentence, e.g. what is acting. This is in contrast to the accusative case, which is used for the object—what is acted upon.
+=EN= For an English example, we will use the following sentence:
+=EN= I pet the dog.
+=EN= In this example, I is the subject so it is put into the nominative. The dog, on the other hand, is put into the accusative because it is the object.
+=EN= English does not alter or mark nouns to express case, but rather requires that a strict word order be used (Subject/nominative, Verb, Object) when building sentences from which a noun's case can be automatically inferred.
+=EN= For example, in the following sentences:
+=EN= The dog bites the man.
+=EN= The man bites the dog
+=EN= The dog in the first sentence must be the subject (and so in the nominative case), as it precedes the verb and object (in this case the man). In the second sentence, word order is reversed and so are the roles of the nouns in turn.
+=EN= Finnish, however, does not depend on word order the way that English does to express the case of a noun.
+=EN= Accusative case
+=EN= The accusative is the grammatical case used to mark the direct object of a verb.
+=EN= ----
+=EN= Exercise Number One
+=EN= Make both singular and plural accusative forms of the following nouns.
+=EN= lehti
+=FI= mökki
+=EN= ranskalainen
+=EN= tuuletin
+=EN= alus
+=EN= vaaka
+=EN= ----
+=EN= Exercise Number Two
+=EN= Please translate the following short English sentences into Finnish. You must use accusative.
+=EN= 1.
+=EN= I saw the cottage.
+=EN= I saw the cottages.
+=EN= 2.
+=EN= I noticed the name.
+=EN= I noticed the names.
+=EN= 3.
+=EN= I brought the key.
+=EN= I brought the keys.
+=EN= 4.
+=EN= I heard the piece of news.
+=EN= I heard the news.
+=EN= 5.
+=EN= I read the newspaper completely.
+=EN= I read the newspapers completely.
+=EN= 6.
+=EN= I saw the Frenchman and the Swede.
+=EN= I saw the Frenchmen and the Swedes.
+=EN= 7.
+=EN= I bought the computer and the carpet.
+=EN= I bought the computers and the carpets.
+=EN= 8.
+=EN= I saw the building and the statue.
+=EN= I saw the buildings and the statues.
+=EN= ----
+=EN= Exercise Number Three
+=EN= Translate the following sentences into English. Pay attention to the difference between accusative and partitive and tell which is used.
+=EN= 1. Ammuin linnun.
+=EN= 2. Ammuin lintua.
+=EN= 3. Katsoin elokuvaa.
+=EN= 4. Katsoimme elokuvan.
+=FI= 5. Luitko sanomalehteä?
+=EN= 6. Luin sanomalehden.
+=FI= 7. Kuuntelimme pitkän puheen.
+=FI= 8. Kuuntelimme pitkää puhetta.
+=FI= 9. Onko teillä rahat?
+=FI= 10. Onko hänellä rahaa?
+=EN= 11. Tarvitsen paperia.
+=EN= 12. Tarvitsen paperit.
+=EN= 13. Korjasin uudet tietokoneet.
+=EN= 14. Korjasin uusia tietokoneita.
+=EN= ----
+=EN= Exercise Number Four
+=EN= Please translate the following sentences into English. Some nouns are in partitive and some in accusative.
+=EN= Ostin kilon omenat.
+=EN= Ostin kilon omenoita.
+undefined Talot ja aidat on maalattu.
+=FI= Taloja ja autoteitä on korjattu tällä alueella.
+=FI= Hain tavarat. Sitten otin mukaani viivaimen ja muutamia työkaluja.
+=FI= Näin työpaikallani ruotsalaiset ja norjalaiset joista kerroit. Näin siellä myös aitoja espanjalaisia.
+=EN= Partitive case
+=EN= Partitive is used always in singular if:
+=EN= -We are talking about a material (water, air, metals, food etc.) and it doesn't work as subject of the sentences.
+=EN= -After numbers different from 1 (for example: two cars -> 2 autoa).
+=EN= -With some verbs
+=EN= -When the object is general
+=EN= ----
+=EN= Exercise Number One
+=EN= Translate following sentences into Finnish. You need a partitive case in them.
+=EN= 1. Three books. — 6. Four litres.
+=EN= 2. Five euros. — 7. 500 citizens
+=EN= 3. Eight years. — 8. A half kilo.
+=EN= 4. A hundred trees. - — 9. Many tons
+=EN= 5. A lot of money. — 10. 0.25 kilometres.
+=EN= ----
+=EN= Exercise Number Two
+=EN= Make both singular and plural partitive form of these nouns.
+=EN= An example:
+=EN= talo ->
+=EN= taloa(singular), taloja(plural)
+=EN= kissa
+=FI= kenkä
+=EN= kirja
+=EN= ovi
+=EN= kello
+=FI= työ
+=EN= raha
+=EN= ihminen
+=EN= kone
+=EN= Nieminen
+=EN= Translate then these sentences into Finnish.
+=EN= I mean the book.
+=EN= I mean the doors.
+undefined I am using a machine.
+undefined I wear a hat.
+=EN= ----
+=EN= Exercise Number Three
+=EN= Inflect the following nouns in every personal pronoun in partitive both in singular and plural. An example with a word "talo":
+=EN= Talo
+=EN= (minun) taloani, (minun) talojani
+=EN= (sinun) taloasi, (sinun) talojasi
+=FI= (hänen) taloansa, (hänen) talojansa
+=FI= (meidän) taloamme, (meidän) talojamme
+=FI= (teidän) taloanne, (teidän) talojanne
+=FI= (heidän) taloansa, (heidän) talojansa
+=EN= katto
+=EN= takki
+=EN= lehti
+=FI= kenkä
+=EN= ----
+=EN= Exercise Number Four
+=EN= Many verbs put the following noun in partitive form. Please make grammatically correct sentences by using the given words (a verb, a possessive pronoun, and a noun) and translate into English. An example:
+=EN= Tarkoitan - sinun, koti -> Tarkoitan kotiasi (I mean your home)
+=FI= 1. Tarkoitan - sinun, työ
+=EN= 2. Katson - sinun, hattu
+=EN= 3. Tarvitsen - sinun, apu
+=FI= 4. Tarkoitan - minun, elämä
+=FI= 5. Käytän - minun, tietokone
+=EN= 6. Tarkoitan - minun, osoite
+=FI= 7. Tarvitsen - hänen, apu
+=FI= 8. Käytän - hänen, avain
+=FI= 9. Kuuntelen - hänen, puhe
+=FI= 10. Tarkoitan - meidän, tehdas
+=FI= 11. Korjaan - meidän, tietokone
+=FI= 12. Katselen - teidän, kokoelma
+=FI= 13. Ihailen - teidän, alus
+=FI= 14. Käytän - heidän, tuuletin
+=FI= 15. Rakastan - heidän, tytär
+=EN= ----
+=EN= Exercise Number Five
+=EN= Translate these simple Finnish sentences into English and pay attention to words in partitive case.
+=FI= Se maksaa 99 euroa ja 50 senttiä.
+=EN= Minulla ei ole kissaa.
+=EN= Katso kelloa!
+=FI= Käytän kenkiä.
+=EN= Teen kakkua.
+=EN= Luen kirjaa
+=EN= Luen kirjoja.
+=FI= Luemme sanomalehtiä.
+=EN= Tarkoitatko Mattia?
+=EN= Ajoitko autoa?
+=EN= Onko sinulla autoa?
+=EN= En sulkenut ovea.
+=FI= Osaan käyttää tätä konetta.
+=FI= Käytän joskus farkkuja. (farkut = jeans)
+=EN= ----
+=EN= Exercise Number Six
+=EN= Translate these simple sentences into Finnish.
+=EN= I mean the house.
+=EN= I mean the houses.
+=EN= I often play the violin.
+=EN= He is using a computer.
+=EN= He has got many computers.
+=EN= They always use the backdoor. (backdoor = takaovi)
+=EN= ----
+=EN= Exercise Number Seven
+=EN= Translate these Finnish sentences into English. To make things more complicated, this time almost all the nouns in partitive have personal pronoun suffixes. Note that some nouns are in plural.
+=FI= Juon kahvia, syön kakkuasi ja luen kirjojasi.
+=EN= Tarkoitan kaikkia kaupunkimme rakennuksia, en vain tuota rakennusta.
+=FI= Tarkoitan omaa taloani enkä sinun taloasi.
+=FI= Kävelimme pihaltamme puutarhaanne ja katsoimme hänen autojansa.
+=FI= Näimme siellä ruotsalaisia, italialaisia ja amerikkalaisen.
+=EN= Vihaan naapuriasi, uraasi ja koiriasi!
+=EN= Kotiimme saa tulla!
+=FI= Jalkaani koskee ja silmiini särkee.
+=EN= ----
+=EN= Exercise Number Eight
+=EN= Some nouns in partitive in the following sentences have errors. Try to spot and correct them as fast as possible!
+=FI= Luin yhtä elektroniikkalehtiä ja joitakin aikakauslehteä.
+=FI= Hän joi oluttaa ja söi kahta pihveä.
+=EN= Rakastan sinoa ja kauniitasi kasvotasi.
+=FI= Katsoin kääretä ja sen koristellisiä kuvioita.
+=FI= En voi sietää hänen virheitän ja kummallisuuksinan.
+=EN= Essive case
+=EN= The essive or case carries the meaning of a temporary state of being, often equivalent to the English "as a...".
+=FI= In the Finnish language, this case is marked by adding "-na/-nä" to the stem of the noun.
+=EN= Example:
+=EN= "lapsi" -> "child"
+=EN= "lapsena" -> "as a child", "when (I/he/you) was a child".
+=EN= "lapsina" -> "as children", "when (we/you'all/they) were children"
+=EN= In Finnish, it is also used for specifying times, days and dates when something happens. For example:
+=EN= "maanantaina" -> "on Monday"
+=EN= "kuudentena joulukuuta" -> "on the 6th of December".
+=EN= ----
+=EN= Exercise Number One
+=EN= Translate these simple words and phrases into English.
+=EN= sinuna
+=FI= mökkinä
+=FI= insinöörinä
+=EN= opettajana
+=EN= soittimena
+=FI= lehtenä
+=FI= veljenä
+=EN= tiistaina
+=FI= miellyttävänä ihmisenä
+=EN= taitavina asiantuntijoina
+=FI= Hän on parempi tutkijana kuin insinöörinä.
+=FI= Hän on parempi näyttelijänä kuin sihteerinä.
+=EN= Answers - Accusative case
+=EN= Exercise Number One
+=EN= lehden, lehdet (The first one is a singular form and the second one is a plural form.)
+=FI= mökin, mökit
+=EN= ranskalaisen, ranskalaiset
+=EN= tuulettimen, tuulettimet
+=EN= aluksen, alukset
+=EN= vaa'an, vaa'at
+=EN= ----
+=EN= Exercise Number Two
+=EN= 1.
+=FI= Näin mökin.
+=FI= Näin mökit.
+=EN= 2.
+=EN= Huomasin nimen.
+=EN= Huomasin nimet.
+=EN= 3.
+=EN= Toin avaimen.
+=EN= Toin avaimet.
+=EN= 4.
+=EN= Kuulin uutisen.
+=EN= Kuulin uutiset.
+=EN= 5.
+=EN= Luin sanomalehden kokonaan.
+=EN= Luin sanomalehdet kokonaan.
+=EN= 6.
+=FI= Näin ranskalaisen ja ruotsalaisen.
+=FI= Näin ranskalaiset ja ruotsalaiset.
+=EN= 7.
+=EN= Ostin tietokoneen ja maton.
+=EN= Ostin tietokoneet ja matot.
+=EN= 8.
+=FI= Näin rakennuksen ja patsaan.
+=FI= Näin rakennukset ja patsaat.
+=EN= ----
+=EN= Exercise Number Three
+=EN= There are some explanatory comments in brackets after translations.
+undefined 1. I shot a/the bird dead (accusative)
+undefined 2. I shot at a/the bird (It didn't necessarily die) (partitive)
+=EN= 3. I was watching a movie (It is not known if I watched the whole movie) (partitive)
+=EN= 4. We watched a/the (whole) movie (accusative)
+=EN= 5. Were you reading a newspaper? (partitive)
+=EN= 6. I read a/the (whole) newspaper (accusative)
+undefined 7. We listened to a/the long speech (completely). (accusative)
+=EN= 8. We were listening to a long speech. (Not necessarily the whole of speech) (partitive)
+=EN= 9. Do you'all have the money? (It is question of the specific money) (accusative)
+=EN= 10. Does he/she have (some) money? (partitive)
+=EN= 11. I need (some) paper. (partitive)
+=EN= 12. I need the papers. (It is question of the specific papers) (accusative)
+=EN= 13. I fixed the new computers. (The new computers got fixed) (accusative)
+=EN= 14. I was fixing -/the new computers. (It is not known if the new computers got repaired) (partitive)
+=EN= ----
+=EN= Exercise Number Four
+=EN= I bought the one-kilo-weighing apples. OR I bought the apples which weighed one kilo.
+undefined I bought a kilo of apples.
+=EN= The houses and the fences have been painted.
+=EN= Houses and roads have been mended in this region.
+=EN= I took the items. Then I took the liner and some tools with me.
+=EN= I saw the Swedes and the Norwegians about whom you told in my workplace. I also saw real Spaniards there.
+=EN= Answers - Partitive case
+=EN= Exercise Number One
+=FI= 1. Kolme kirjaa — 6. Neljä litraa.
+=EN= 2. Viisi euroa — 7. 500 asukasta
+=EN= 3. Kahdeksan vuotta — 8. Puoli kiloa
+=EN= 4. Sata puuta — 9. Monta tonnia
+=FI= 5. Paljon rahaa — 10. 0.25 kilometriä
+=EN= ----
+=EN= Exercise Number Two
+=EN= kissaa(singular), kissoja(plural)
+=FI= kenkää, kenkiä
+=EN= kirjaa, kirjoja
+=EN= ovea, ovia
+=EN= kelloa, kelloja
+=FI= työtä, töitä
+=EN= rahaa, rahoja
+=FI= ihmistä, ihmisiä
+=EN= konetta, koneita
+=FI= Niemistä, Niemisiä
+=EN= Tarkoitan kirjaa (Not: "tarkoitan kirja")
+=EN= Tarkoitan ovia.
+=FI= Käytän konetta.
+=FI= Käytän hattua.
+=EN= ----
+=EN= Exercise Number Three
+=EN= 1. 2.
+=EN= kattoani, kattojani takkiani, takkejani
+=EN= kattoasi, kattojasi takkiasi, takkejasi
+=EN= kattoansa, kattojansa takkiansa, takkejansa
+=EN= kattoamme, kattojamme takkiamme, takkejamme
+=EN= kattoanne, kattojanne takkianne, takkejanne
+=EN= kattoansa, kattojansa takkiansa, takkejansa
+=EN= 3. 4.
+=FI= lehteäni, lehtiäni kenkääni, kenkiäni
+=FI= lehteäsi, lehtiäsi kenkääsi, kenkiäsi
+=FI= lehteänsä, lehtiänsä kenkäänsä, kenkiänsä
+=FI= lehteämme, lehtiämme kenkäämme, kenkiämme
+=FI= lehteänne, lehtiänne kenkäänne, kenkiänne
+=FI= lehteänsä, lehtiänsä kenkäänsä, kenkiänsä
+=EN= ----
+=EN= Exercise Number Four
+=FI= 1. Tarkoitan työtäsi (I mean your job)
+undefined 2. Katson hattuasi (I am looking at your hat)
+=EN= 3. Tarvitsen apuasi (I need your help)
+=FI= 4. Tarkoitan elämääni (I mean my life)
+=FI= 5. Käytän tietokonettani (I am using my computer)
+undefined 6. Tarkoitan osoitettani (I mean my address)
+=FI= 7. Tarvitsen hänen apuansa/apuaan (I need his/her help)
+=FI= 8. Käytän hänen avaintansa/avaintaan (I use his/her key)
+=FI= 9. Kuuntelen hänen puhettaan (I am listening his/her speech)
+=EN= 10. Tarkoitan tehdastamme (I mean our factory)
+=EN= 11. Korjaan tietokonettamme (I am fixing our computer)
+=EN= 12. Katselen kokoelmaanne (I am looking at your (y'alls) collection)
+=EN= 13. Ihailen alustanne (I admire your (y'alls) ship)
+=FI= 14.Käytän heidän tuuletintaan (I am using their fan)
+=FI= 15.Rakastan heidän tytärtään (I love their daughter)
+=EN= ----
+=EN= Exercise Number Five
+=EN= It costs 99 euros and 50 cents.
+undefined I don't have a cat.
+=EN= Look at the clock!
+=EN= I wear shoes.
+undefined I am making a cake.
+undefined I'm reading a book. OR I read a book.
+undefined I'm reading books. OR I read books.
+=EN= We are reading newspapers.
+=EN= Do you mean Matti?
+=EN= Did you drive a car?
+=EN= Have you got a car?
+=EN= I did not close the door.
+=EN= I can use this machine.
+=EN= I wear jeans sometimes.
+=EN= ----
+=EN= Exercise Number Six
+=FI= (Minä) tarkoitan taloa.
+=FI= (Minä) tarkoitan taloja.
+=FI= (Minä) soitan usein viulua.
+=FI= Hän käyttää (parhaillaan/tällä hetkellä) tietokonetta.
+=FI= Hänellä on useita tietokoneita.
+=FI= He käyttävät aina takaovea.
+=EN= ----
+=EN= Exercise Number Seven
+=EN= I am drinking coffee, eating your cake and reading your books.
+=EN= I mean all the buildings of our town not just that building.
+=EN= I mean my own house and not your house.
+=EN= We walked from our yard to your garden and we looked at his/her cars.
+=EN= We saw there Swedes, Italians, and an American.
+=EN= I hate your neighbour, your career, and your dogs!
+=EN= You are allowed to come to our home! (Very literal translation would be: To our home (one) may come.)
+undefined My foot hurts and my eyes hurt.
+=EN= ----
+=EN= Exercise Number Eight
+=FI= Luin yhtä elektroniikkalehteä ja joitakin aikakauslehtiä.
+=FI= Hän joi olutta ja söi kahta pihviä.
+=EN= Rakastan sinua ja kauniita kasvojasi.
+=FI= Katsoin käärettä ja sen koristeellisia kuvioita.
+=FI= En voi sietää hänen virheitänsä ja kummallisuuksiansa.
+=EN= Answers - Essive case
+=EN= Exercise Number One
+=EN= as you
+undefined as a cottage
+=EN= as an engineer
+undefined as a teacher
+=EN= as an instrument
+undefined as a magazine
+undefined as a brother
+=EN= on Tuesday
+undefined as a pleasant person
+=EN= as capable/good experts
+undefined He is better as a scientist than as an engineer.
+undefined He is better as an actor than as a secretary.
+
+
+=EN= Grammar-Verbs
+
+=EN= Tenses
+=EN= Finnish verbs have present, imperfect, perfect and pluperfect tenses.
+=EN= Present
+=EN= Present: corresponds to English present and future tenses. For the latter, a time qualifier may need to be used to avoid ambiguity.
+=EN= Verb type 1
+=EN= asua - to live, reside
+undefined align="right" bgcolor="#f6f9f7" width="87" |asu — align="left" bgcolor="#dfe0e0" width="33" |a — align="center" bgcolor="#edfded" width="134" |to live
+=EN= align="right" bgcolor="#f6f9f7" width="87" |...... — align="left" bgcolor="#dfe0e0" width="33" |.... — align="center" bgcolor="#edfded" width="134" |.......
+=FI= align="right" bgcolor="#f6f9f7" width="87" | minä asu — align="left" bgcolor="#dfe0e0" width="33" | n — align="center" bgcolor="#edfded" width="134" | I live
+=FI= align="right" bgcolor="#f6f9f7" width="87" | sinä asu — align="left" bgcolor="#dfe0e0" width="33" | t — align="center" bgcolor="#edfded" width="134" | you live
+=FI= align="right" bgcolor="#f6f9f7" width="87" | hän asu — align="left" bgcolor="#dfe0e0" width="33" | u — align="center" bgcolor="#edfded" width="134" | he/she lives
+=EN= align="right" bgcolor="#f6f9f7" width="87" | me asu — align="left" bgcolor="#dfe0e0" width="33" | mme — align="center" bgcolor="#edfded" width="134" | we live
+=EN= align="right" bgcolor="#f6f9f7" width="87" | te asu — align="left" bgcolor="#dfe0e0" width="33" | tte — align="center" bgcolor="#edfded" width="134" | you live
+=EN= align="right" bgcolor="#f6f9f7" width="87" | he asu — align="left" bgcolor="#dfe0e0" width="33" | vat — align="center" bgcolor="#edfded" width="134" | they live
+=EN= ----
+=EN= Exercise Number One
+=EN= In each case use the personal pronoun with the correct present tense form of the verb.
+=FI= Minä, sanon Sinä, sanot
+=FI= Minä, kävelen Sinä, kävelet
+=FI= Minä, puhun Sinä, isket
+=FI= Minä, aloitan Sinä, kirjoitat
+=FI= Hän, sanoo Me, sanomme
+=FI= Hän, kävelee Me, kävelemme
+=FI= Hän, kirjoittaa Me, puhumme
+=FI= Hän, katsoo Me, yrittämme
+=EN= Te, sanotte He, sanovat
+=FI= Te, kävelette He, kävelevät
+=FI= Te, korjatte He, yrittävät
+=EN= Te, puhutte He, katsovat
+=EN= ----
+=EN= Exercise Number Two
+=EN= Translate the following simple Finnish sentences into English. Think if you should use future or present tense in your translations.
+=FI= Teen töitä juuri nyt.
+=EN= Puhut ja kerrot aivan liikaa.
+=FI= Ymmärrän sitä hyvin, mutta he eivät ymmärrä.
+=EN= Mietimme ja arvioimme eri ratkaisuja
+=FI= Tiedämme, että ajat sinne huomenna
+=FI= Tiedän, että te rakennatte sen ja sinä suunnittelet sen.
+=FI= Haluan, että menet sinne ja teet niin kuin sanon.
+=FI= Arvostamme sitä, että hän kirjoittaa paljon.
+=EN= ----
+=EN= Exercise Number Three
+=EN= Following is a short dialogue between Asko and Niina set in railway station. Fill in Finnish verbs to the gaps according to the hints given in brackets.
+=FI= Asko: (It is) kylmä. Onneksi (you will get) junan lämpöön kohta.
+=FI= Niina: Toivon että (you have time to get) perille ajoissa.
+=FI= Asko: Valitettavasti minä en (get) mukaan.
+=FI= Niina: Minä (will leave) nyt, koska juna (arrives). (I will call) sinulle myöhemmin.
+=FI= Asko: Odota, sinun (must) sanoa minä päivänä sinä (will return) takaisin.
+=FI= Niina: Minä (will come) takaisin seuraavalla viikolla. Näkemiin sitten! (I am going to) lähteä nyt.
+=EN= ----
+=EN= Exercise Number Four
+=EN= Almost all the verbs have errors. Try to spot and correct them as fast as you can.
+=FI= Tämä kuulua tänne.
+=FI= He tavaavat minut tänään.
+=FI= Sinä vain hajoitat kaiken!
+=FI= Minä terotan ja korjatan veitsiä.
+=FI= Me tietämme että sinä soittat ja kirjoitat joka päivä minulle.
+=FI= He soittaavat kännykällä minulle ja yritävät kertoa kaiken.
+=FI= Minä aion ryhtyä töihin ja he aiovat myös. Hänkin aikoa.
+=FI= Me kieltäytymme ehdotuksestasi, koska se vain haitataa meitä.
+=EN= Answers
+=EN= Present
+=EN= Exercise Number One
+=FI= Minä sanon Sinä sanot
+=FI= Minä kävelen Sinä kävelet
+=FI= Minä puhun Sinä isket
+=FI= Minä aloitan Sinä kirjoitat
+=FI= Hän sanoo Me sanomme
+=FI= Hän kävelee Me kävelemme
+=FI= Hän kirjoittaa Me puhumme
+=FI= Hän katsoo Me yritämme
+=EN= Te sanotte He sanovat
+=FI= Te kävelette He kävelevät
+=FI= Te korjaatte He yrittävät
+=EN= Te puhutte He katsovat
+=EN= ----
+=EN= Exercise Number Two
+=EN= I am working just now.
+=EN= You talk and tell (people) far too much.
+=EN= I understand it well but they don't understand.
+=EN= We are thinking and estimating different results. (Or: We think and estimate differ...)
+=EN= We know that you will drive there tomorrow.
+=EN= I know that you'all will build it and you will plan it.
+=EN= I want you to go there and act as I say.
+=EN= We appreciate the fact that he writes a lot.
+=EN= ----
+=EN= Exercise Number Four
+=FI= Tämä kuuluu tänne.
+=FI= He tapaavat minut tänään.
+=FI= Sinä vain hajotat kaiken!
+=FI= Minä teroitan ja korjaan veitsiä.
+=FI= Me tiedämme, että sinä luet ja kirjoitat joka päivä minulle.
+=FI= He soittavat kännykällä minulle ja yrittävät kertoa kaiken.
+=FI= Minä aion ryhtyä töihin ja he aikovat myös. Hänkin aikoo.
+=FI= Me kieltäydymme ehdotuksestasi, koska se vain haittaa meitä.
+
+
+=EN= Grammar-Suffixes
+
+=EN= ^^Contents^^ <<Grammar-Vowel harmony | Grammar-Suffixes |
+=EN= ----
+=EN= Now the big part! In Finnish, like all Finno-Ugric languages, there are a huge series of suffixes to represent plurals, positions, postpositions (prepositions), pronouns and descriptions. They are grouped in to 4 groups of which there is a strict order, Group 1 which are plurals, Group 2 which are positions (2a) and postpositions (2b), Group 3 which are accusative pronouns, and Group 4 which are descriptions (i.e. also, too). To describe the suffixes easily the word auto (car) is used.
+=EN= Group 1: Plurals
+=EN= The first group of suffixes are plurals, of which there are 3 different ways.
+=EN= -t
+=EN= You can pluralize many words by simply putting a "t" after the word:
+=EN= auto → autot ; car → cars
+=EN= kirja → kirjat ; book → books
+=EN= If there are "kk", "pp", or "tt" in a word in a similar way like those below, pluralize it in the following way:
+=EN= kukka → kukat ; flower → flowers
+=EN= hattu → hatut ; hat → hats
+=EN= If a word has "nk" in a similar way like those below, pluralize in the following way:
+=FI= kenkä → kengät ; shoe → shoes
+=EN= sanko → sangot ; bucket → buckets
+=EN= henki → henget ; spirit → spirits
+=EN= If a word ends with a letter "s" like those below, pluralize it in the following way:
+=EN= varis → varikset ; crow → crows
+=EN= tulos → tulokset ; result → results
+=EN= If a word ends with "nen" like those below, pluralize it in the following way:
+=EN= kukkanen → kukkaset ; small flower → small flowers
+=EN= Virtanen → Virtaset ;
+=EN= -i (-j)
+=EN= To pluralise a word with another suffix you put an i in between the word and the suffix(es). If there is a cluster of more than 2 vowels, then the i becomes a j
+undefined autossani → autoissani in my car → in my cars
+=EN= autoa → autoja car → cars (partitive)
+=EN= -a
+=EN= When there is a number before the word to indicate an amount, you put an a after the word (in fact this is not a plural at all, but partitive: it is the number that takes the formal role of auto in the sentence, more about that later)
+=EN= auto → kaksi autoa car → two cars
+undefined autoni → kaksi autoani my car → my two cars
+=EN= Exercises
+=EN= Answer to these exercises are at the end of the page.
+=EN= Exercise Number One
+=EN= Pluralize these Finnish words. Translations in English are beside some words.
+=EN= talo (house)
+=EN= koira (dog)
+=EN= kirja (book)
+=EN= lappu (note)
+=FI= näppäimistö (keyboard)
+=EN= takki (coat)
+=FI= mökki (cottage)
+=EN= koti (home)
+=EN= katu (street)
+=EN= jalas (runner)
+=EN= Leinonen
+=EN= kello (clock/bell)
+=EN= mato (worm)
+=FI= sänky (bed)
+=EN= piste (dot/point)
+=EN= Exercise number two
+=EN= Pluralize the following words. These are a bit harder than the previous ones.
+=EN= teko (act)
+=EN= lumihanki
+=EN= laite (gadget)
+=EN= pilvi
+=EN= haapa
+=EN= tuuletin
+=EN= tiede
+=EN= kanne
+=EN= kansi
+=EN= vaaka
+=EN= Exercise number three
+=EN= Pluralize these words which have another suffixes. There are rough translations in English.
+=EN= autossa (in a car)
+undefined autona (as a car)
+=EN= kellossani (in my clock)
+=EN= kelloa (clock(partitive))
+=FI= kynällä (with a pen)
+=EN= koneessa (in a machine)
+=EN= korissa (in a basket)
+=EN= kirjasta (from a book)
+=EN= Answers
+=EN= Exercise Number One
+=EN= talot (houses)
+=EN= koirat (dogs)
+=EN= kirjat (books)
+=EN= laput (notes)
+=FI= näppäimistöt (keyboards)
+=EN= takit
+=FI= mökit
+=EN= kodit
+=EN= kadut (streets)
+=EN= jalakset
+=EN= Leinoset
+=EN= kellot
+=EN= madot
+=FI= sängyt
+=EN= pisteet
+=EN= Exercise number two
+=EN= teot (acts)
+=EN= lumihanget
+=EN= laitteet (gadgets)
+=EN= pilvet
+=EN= haavat
+=EN= tuulettimet
+=EN= tieteet
+=EN= kanteet
+=EN= kannet
+=EN= vaa'at
+=EN= Exercise number three
+=EN= autoissa (in cars)
+=EN= autoina (as cars)
+=EN= kelloissani (in my clocks)
+=EN= kelloja ((clocks)partitive)
+=FI= kynillä (with pens)
+=EN= koneissa (in machines)
+=EN= koreissa (in baskets)
+=EN= kirjoista (from books)
+
+
+=EN= Grammar-Conditional
+
+=EN= Grammar
+=EN= The conditional mood expresses the idea that the action or state expressed by the verb may or may not actually happen. As in English, the Finnish conditional is used in conditional sentences e.g.:
+=FI= "Minä kertoisin sinulle jos minä tietäisin" ("I would tell you if I knew")
+=FI= "Minä tulisin jos minä voisin" ("I would come if I could")
+undefined and in polite requests e.g.:
+=FI= "Haluaisin vähän kahvia" ("I would like some coffee")
+=FI= "Haluaisin kuulla lisää" (I would like to hear more")
+=EN= In the former case, and unlike in English, the conditional must be used in both halves of the Finnish sentence:
+=FI= "ymmärtäisin jos puhuisit hitaammin" = *"I would understand if you would speak more slowly".
+=EN= The characteristic morphology of the Finnish conditional is 'isi' inserted between the verb stem and the personal ending. This can result in a 'closed' syllable becoming 'open' and so trigger consonant gradation:
+=FI= tiedän = 'I know', tietäisin = 'I would know'.
+=EN= cf. haluan = 'I want', haluaisin = 'I would like'.
+=EN= Conditional forms exists for both definite and indefinite voices, and for present and perfect tenses.
+=EN= Exercises
+=EN= Exercise Number 1
+=EN= Put the following sentences in conditional.
+=FI= Example: Minä kävelen -> Minä kävelisin
+=EN= -------------------------------- — ---------------------------------
+=FI= 1. Minä ostan — 7. Sinä katsot.
+=FI= 2. Minä yritän. — 8. Sinä kirjoitat
+=FI= 3. Minä soitan. — 9. Sinä juokset.
+=FI= 4. Minä kysyn. — 10. Sinä ajat.
+=FI= 5. Minä ammun. — 11. Sinä luet.
+=FI= 6. Minä luistelen. — 12. Sinä tiedät.
+=FI= 1. Hän soittaa — 7. Me laitamme
+=FI= 2. Hän menee. — 8. Me yritämme
+=FI= 3. Hän yrittää. — 9. Me tulemme
+=FI= 4. Hän katsoo. — 10. Me kirjoitamme
+=FI= 5. Hän ymmärtää. — 11. Me luemme
+=FI= 6. Hän hiihtää — 12. Me luistelemme
+=EN= --------------------------------- — --------------------------------
+=EN= ----
+=EN= Exercise Number 2
+=EN= Form sentences like in the example:
+=FI= osata ruotsia - puhua hänelle ->
+=FI= Jos osaisin ruotsia, (niin) puhuisin hänelle.
+=EN= asua norjassa - olla norjalainen
+undefined puhua saksaa - muuttaa Saksaan
+=FI= osata ranskaa - puhua hänelle
+=FI= puhua kiinaa - lähteä Kiinaan lomalle
+=FI= pitää mämmistä - syödä sitä
+=EN= tulla rikkaaksi - muuttaa Lappiin
+=FI= elää Keniassa - olla köyhä
+=EN= voittaa lotossa - matkustaa Japaniin.
+=FI= saada paljon rahaa - mennä risteilylle
+=EN= ----
+=EN= Exercise Number 3
+=EN= Make conditional sentences in Finnish according to the hints given in every line. Start every sentence with the word "jos". An example:
+=FI= sinä, johtaja - he, iloisia -> Jos sinä olisit johtaja, (niin) he olisivat iloisia.
+=FI= minä, presidentti - minä, mahtava
+=FI= minä, köyhä - hän, surullinen
+=FI= sinä, hullu - minä, huolestunut
+=FI= hän, rikas - me, iloisia
+=FI= sinä, nopeampi - hän, iloinen
+=FI= me, insinöörejä - he, tyytyväisiä
+=FI= me, miljonääri - me, rikkaita
+=EN= te, laiskoja - he, raivostuneita
+=EN= ----
+=EN= Exercise Number 4
+=EN= In this exercise remove all redundant words you can find, like in the example:
+=FI= Me hiihtäisimme, jos me jaksaisimme. -> Hiihtäisimme, jos jaksaisimme.
+=FI= Minä laulaisin, jos minä osaisin laulaa.
+=FI= Jos minä osaisin uida, niin minä uisin.
+=FI= Jos sinä olisit kuningas, niin sinä olisit mahtava.
+=FI= Hän tulisi tänne, jos minä pyytäisin
+=FI= Jos te selittäisitte, niin hän ymmärtäisi.
+=FI= Jos me olisimme yrittäneet uida sinne, niin me olisimme hukkuneet.
+=EN= Answers
+=EN= Exercise Number 1
+=EN= The translations are shown in brackets.
+=FI= 1. Minä ostaisin. (I would buy) — 7. Sinä katsoisit. (You would look/watch)
+=FI= 2. Minä yrittäisin. (I would try) — 8. Sinä kirjoittaisit. (You would write)
+=FI= 3. Minä soittaisin. (I would play) — 9. Sinä juoksisit. (You would run)
+=FI= 4. Minä kysyisin. (I would ask) — 10. Sinä ajaisit. (You would drive)
+=FI= 5. Minä ampuisin. (I would shoot) — 11. Sinä lukisit. (you would read)
+=FI= 6. Minä luistelisin. (I would skate) — 12. Sinä tietäisit. (You would know)
+=FI= 1. Hän soittaisi. (He/she would call) — 7. Me laittaisimme. (We would put/place)
+=FI= 2. Hän menisi. (He would go) — 8. Me yrittäisimme. (We would try)
+=FI= 3. Hän yrittäisi. (He would try) — 9. Me tulisimme. (We would come)
+=FI= 4. Hän katsoisi. (He would see/watch) — 10. Me kirjoittaisimme. (We would write)
+=FI= 5. Hän ymmärtäisi. (He would understand) — 11. Me lukisimme. (We would read)
+=FI= 6. Hän hiihtäisi. (He would ski) — 12. Me luistelisimme. (We would skate)
+=EN= ----
+=EN= Exercise Number 2
+=EN= As you may know the word "niin" is optional. There are also translations on the right for your convenience.
+undefined Jos asuisin Norjassa, (niin) olisin norjalainen. (If I lived in Norway, I would be a Norwegian)
+undefined Jos puhuisin saksaa, (niin) muuttaisin Saksaan. (If I spoke German, I would move to Germany.)
+=FI= Jos osaisin ranskaa, (niin) puhuisin hänelle. (If I knew French, I would talk to him/her.)
+=FI= Jos puhuisin kiinaa, (niin) lähtisin matkalle Kiinaan. (If I spoke Chinese, I would take a trip to China)
+=FI= Jos pitäisin mämmistä, (niin) söisin sitä. (If I liked mämmi, I would eat it)
+=EN= Jos tulisin rikkaaksi, (niin) muuttaisin Lappiin.
+=FI= Jos eläisin Keniassa, (niin) olisin köyhä.
+=EN= Jos voittaisin lotossa, (niin) matkustaisin Japaniin.
+=EN= Jos saisin paljon rahaa, (niin) menisin risteilylle.
+=EN= ----
+=EN= Exercise Number 3
+=FI= Jos minä olisin presidentti, (niin) minä olisin mahtava.
+=FI= Jos minä olisin köyhä, hän olisi surullinen.
+=FI= Jos sinä olisit hullu, minä olisin huolestunut.
+=FI= Jos hän olisi rikas, me olisimme iloisia.
+=FI= Jos sinä olisit nopeampi, hän olisi iloinen.
+=FI= Jos me olisimme insinöörejä, he olisivat tyytyväisiä.
+=FI= Jos me olisimme miljonäärejä, me olisimme rikkaita.
+=EN= Jos te olisitte laiskoja, he olisivat raivostuneita.
+=EN= ----
+=EN= Exercise Number 4
+=EN= Laulaisin, jos osaisin laulaa.
+=EN= Jos osaisin uida, uisin.
+=EN= Jos olisit kuningas, olisit mahtava.
+=FI= Hän tulisi tänne, jos pyytäisin.
+=FI= Jos selittäisitte, hän ymmärtäisi.
+=FI= Jos olisimme yrittäneet uida sinne, olisimme hukkuneet.
+
+
+=EN= Appendix A
+
+=EN= Finnish (Finno-Ugric)
+=EN= align=left | Translation — align=left | Phrase — align=left | IPA — align=left | Pronunciation — align=left | Sound
+=EN= Finnish — suomi — (SUE-o-mi) — )
+=FI= hello — hyvää päivää — (hoo-vah pay-vaah) — )
+=FI= päivää — (pay-vaah) — )
+=FI= good-bye — näkemiin — (NACK-eh-MEAN) — )
+=FI= please — ole hyvä — (ole hoo-vah) — )
+=EN= kiitos — (key-tose) — )
+=EN= thank you — kiitos — (key-tose) — )
+=EN= that one — tuo — (to-oh) — )
+=EN= how much? — kuinka paljon — (queen-ka pal-yone) — )
+=EN= English — englanti — (ENG-lan-TEH)
+=FI= yes — kyllä — (kul-lah) — )
+=EN= joo (informal) — (yo) — )
+=EN= no — ei — (ey) — )
+undefined sorry — anteeksi — (on-tak-see) — )
+=FI= I don’t understand — en ymmärrä — (en oom-mar-ra) — )
+=FI= where is the toilet? — missä on vessa? — (MIS-sah own VEHS-sah) — )
+=EN= generic toast — kippis — ( KIP-pis) — )
+undefined Do you speak English? — puhutteko englantia? — (poo-hoot-teh-koh eng-lawn-ti-a) — )
+undefined I don’t speak Finnish. — en puhu suomea — (EN POO-hoo SUO-me-a) — )
+=FI= I don’t know — en tiedä — (en tee-eh-dah) — )
+
+=EN= End of book. Generated by HELIPAD. Let your braille take off straight up!

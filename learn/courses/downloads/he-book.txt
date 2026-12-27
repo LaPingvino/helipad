@@ -1,0 +1,1245 @@
+=EN= Hebrew in braille
+=EN= A braille book from HELIPAD, for learning on the road.
+=HE= שלום! ברוכים הבאים לברייל עברי.
+
+=EN= Preface
+=EN= This is the openly licensed Wikibooks Hebrew aleph-bet and basic lessons, set in braille. Hebrew is in Israeli Hebrew braille grade 1 (he-IL table, six dots, vowel points encoded where the source gives them). Hebrew braille reads left to right like all braille, even though print Hebrew reads right to left; the cells here are in reading order. English explanations are in English braille, UEB grade 1. Switch markers: =HE= for Hebrew, =EN= for English. Honest scope: an aleph-bet primer plus basic lessons, not an ulpan course. Ulpan Aleph to Dalet are level names; the textbooks used there are commercial and cannot be included without permission.
+=EN= Attribution and licence: Source: Wikibooks Hebrew contributors, https://en.wikibooks.org/wiki/Hebrew , CC BY-SA 4.0 (dual GFDL). This braille edition is CC BY-SA 4.0.
+
+=EN= Contents
+=EN= page 3: Introduction
+=EN= page 6: 1
+=EN= page 14: 2
+=EN= page 21: 3
+=EN= page 25: 4
+=EN= page 31: 5
+=EN= page 36: 6
+=EN= page 41: 7
+=EN= page 44: 8
+=EN= page 48: 9
+=EN= page 53: 10
+=EN= page 58: 11
+=EN= page 74: 1
+=EN= page 79: 2
+=EN= page 86: 3
+=EN= page 93: 4
+=EN= page 99: 5
+=EN= page 104: 6
+=EN= page 113: Common phrases
+
+
+=EN= Introduction
+
+=EN= Welcome to the Aleph-Bet level of Learning Hebrew!
+=EN= This level is aimed at junior-high students and older, and can be used by anyone with firm foundations in the English language who wants to begin to learn the Hebrew language or any language that uses the Hebrew alphabet (Yiddish, Ladino, Aramaic etc.).
+=EN= The goal of this level is to make you capable of reading Hebrew. Any vocabulary or grammar information you may learn in any of the lesson is given to you to enhance your reading and interpreting skills. You will re-learn them anyway in the next lessons. This is also true for the vocabulary exercises.
+=EN= The lessons are cumulative, which means that they are based on the presumption that you know the material learned in the former lesson.
+=EN= Lesson Layout
+=EN= Every lesson is structured in the following way:
+=EN= Centred title in which you are given the chronological position of the lesson and the letters you will learn in it.
+=EN= A brief introduction that states what letters and niqqud symbols you will learn.
+=EN= Each letter will be written using the Hebrew-Huge template.
+=EN= Under the letter will be the letter's name and position in the alphabet, its pronunciation, IPA equivalent and example from the English or closely-related languages.
+=EN= Some further notes will be given about the letter's final and "soft" form (if it has any).
+=EN= Niqqud symbols would be placed under either Ħet, Vav, Shin or Bet, though the standard is on Bet.
+=EN= Under the niqqud symbol would be the symbol's name and sound, as well as some extra notes if there is need of any.
+=EN= Grammar notes if any.
+=EN= Vocabulary that can be put together from the letters and/or vowels you've learned. Again, any vocabulary or grammar information you may learn in any of the lesson is given to you to enhance your reading and interpreting skills. It is of no importance in regards to your knowledge of the Hebrew language, and you will re-learn it anyway.
+=EN= Summary of what you have learned in the lesson.
+=EN= Link to the corresponding exercise page. Each exercises page would include letters and niqqud exercises, vocabulary exercises and reading-without-vowels exercises, at the end of which you would be directed to either the corresponding lesson or to the next lesson.
+=EN= Link to the next lessons.
+=EN= Every five lessons there would be a review of what you've learned in the past five lessons.
+=EN= ----
+=EN= Good luck!
+=EN= Lesson: Aleph-Bet 1 >>>
+
+
+=EN= 1
+
+=EN= Aleph-Bet Lesson 1 —
+=EN= Welcome to the first lesson in the Hebrew alphabet! In this lesson you will learn the first two and most basic Hebrew letters - and the last letter, , and the first two niqqud symbols - pataħ and shva.
+=EN= Important note: Hebrew words and sentences, unlike English words and sentences, are read from right to left.
+=EN= Letters
+=EN= The Hebrew alphabet has no vowel letters. The letters only mark consonants, which means that when you look at a word you would have no idea how it is pronounced. Such alphabets are known as "abjads". The vowels would be explained immediately after this section. But we will begin with the two, first consonants.
+=EN= Aleph
+=EN= The first letter in the Hebrew alphabet is Aleph. It has 3 uses:
+=EN= It makes a consonant called "glottal stop", as in "co’operate" or "re’enact".
+=EN= {|
+=EN= &nbsp;&nbsp;
+=EN= 2. When at the beginning of a word, it means the word starts with a vowel.
+=EN= 3. When preceded by any "a" vowel, when at the end of a word (there are exceptions) and in foreign words (because in most texts there are no marked vowels) it makes the "a" sound (IPA: /a/, "a" as in "spa").
+=EN= Bet
+=EN= The second letter in the Hebrew alphabet is Bet. It makes the "b" sound (IPA: /b/, "b" as in "ball"). When there is no dot in the middle, the letter makes a different sound, "v", so make sure to remember the dot.
+=EN= Tav
+=EN= The last letter in the Hebrew alphabet and the third you will learn is Tav. It makes the "t" sound if there is a dot in it. (IPA: /t/, "t" as in "tomato"). Sometimes if it does not have a dot in it, it is pronounced "s", but most of the time it is pronounced "t".
+=EN= Now you've learned the first three letters! But all you have is consonants. In order to be actually able to pronounce words, you need vowels.
+=EN= Vowels
+=EN= In Hebrew, vowels appear as dots and bars above, beneath or to the left of letters. This system of dots and lines is known as niqqud, a Hebrew word which means "applying dots". It was devised by a group of early Medieval Jewish scribes and Bible scholars known as the Masoretes (masoret means "tradition" in Hebrew). They invented the niqqud to make sure that the "correct" pronunciation of the Bible would not be lost.
+=EN= You would eventually have to learn to read without niqqud. It might seem daunting, but with a little exercise you would learn to recognize words and know how to pronounce them. But until then, you must learn the niqqud symbols first. Now you learn the first two:
+=EN= Pataħ
+=EN= The pataħ is the
+=EN= line under the Bet.
+=EN= The pataħ produces the "a" sound (IPA: /a/, "a" as in "spa").
+=EN= Shva
+=EN= The shva is the
+=EN= two vertical dots
+=EN= under the Bet.
+=EN= Shva does two things:
+=EN= Shva naħ (resting Shva): placed under a consonant to mark the end of a syllable.
+=EN= Shva na‘ (moving Shva): when shva is at the beginning of a syllable, it produces the "ə" sound (IPA: /ə/, "a" as in "about"). Many Israelis pronounce it as "e".
+=EN= Words
+=EN= Now that we have three consonants and two vowels, we can produce words!
+=EN= Vocabulary:
+=EN= When Tav is at the end of a word it loses the dot but does not change its pronunciation. In order to avoid confusion with the Bet/Vet pronunciation, in this lesson only there will be a dot in the Tav in the end of the word bat.
+=EN= This word or bat is pronounced closer to the second syllable in the English word robot (American pronunciation) than the English word bat (the animal, or the thing you use to hit a baseball or cricket ball). Similarly, the word or at, is pronounced as in the word attraction. (notice - it is not pronounced like the English word that is spelled as at.)
+=EN= Try to read these words out loud. Remember that Hebrew is read from right to left!
+=EN= Notes about these letters
+=EN= A common phrase that English speakers may know is Bat Mitzvah. This phrase is usually translated as Daughter of the Commandments and is used to refer to a young, Jewish woman, who is old enough to be morally responsible for her actions. This would be at age 12 or 13 depending on the Jewish denomination.
+=EN= A very simple sentence is
+=EN= which means "you are a daughter" or "you are a girl". (We'll explain in later lessons about the "to be" verbs like are and the article a.)
+=EN= The English word for our letters, alphabet, comes from aleph-bet, the first two letters in the Hebrew language.
+=EN= Each Hebrew letter also has a numeric value. Those are explained separately. The letter Aleph () has the value of 1. The letter Bet () has the value of 2. The letter Tav () is the 22nd and last letter of the Hebrew Aleph-Bet; it has the value of 400.
+=EN= Exercises
+=EN= Remember the letters you have learned: Aleph (), Bet () and Tav ().
+=EN= Also remember the vowels you have learned: Pataħ () and Shva ().
+=EN= With this knowledge, you can make six possible combinations:
+=EN= Assign each letter to the sound it makes:
+=EN= {{Question-answer
+=EN= question =
+=EN= answer =
+=EN= Ta
+=EN= B
+=EN= ’
+=EN= A
+=EN= Ba
+=EN= T
+=EN= }}
+=EN= Now do the opposite. Assign each sound to the equivalent Hebrew letter:
+=EN= {{Question-answer
+=EN= question =
+=EN= T
+=EN= A
+=EN= Ba
+=EN= B
+=EN= Ta
+=EN= ’
+=EN= answer =
+=EN= }}
+=EN= How do you spell each of the following words (most of which are fictional)?
+=EN= Example: Aleph-pataħ Bet-shva
+=EN= How do you pronounce each of the following words?
+=EN= Example: Ab
+=EN= ----
+=EN= Next lesson: Aleph-Bet 2 >>>
+=EN= Notes
+
+
+=EN= 2
+
+=EN= Aleph-Bet Lesson 2 —
+=EN= Welcome to the second lesson of the Hebrew alphabet! In this lesson you will learn three new Hebrew letters - and , two new niqqud symbols - qamats and tsere, as well as the definite article in Hebrew.
+=EN= Letters
+=EN= So far we have learned 3 letters: , and . Now we will learn two new letters:
+=EN= Vet
+=EN= Remember the previous lesson we learned that the dot in the Bet is important? Well, here is why. When Bet loses the dot it becomes Vet and stands for the "v" sound (IPA: /v/, "v" as in "violin"). Note that normally it isn't considered a separate letter from Bet.
+=EN= He
+=EN= The fifth letter in the Hebrew alphabet is He. It makes the "h" sound (IPA: /h/, "h" as in "heart"). When at the end of a word it is silent.
+=EN= Nun
+=EN= The fourteenth letter in the Hebrew alphabet is Nun. It makes the "n" sound (IPA: /n/, "n" as in "name"). When at the end of a word, it changes form. This final form is known as Nun Sofit - ("Sofit" is Hebrew for "final"). A few letters in the Hebrew have this property, and Nun is one of them.
+=EN= Vowels
+=EN= The following vowels resemble in pronunciation Pataħ and Shva, but they are different depending on the accent. Many Israelis pronounce them (Pataħ and Qamats, Shva and Tsere) the same.
+=EN= Qamats
+=EN= The qamats is the horizontal line with the smaller vertical line under the Bet.
+=EN= Like pataħ, qamats produces the "a" sound (IPA: /a/, "a" as in "spa").
+=EN= Tsere
+=EN= The tsere is the two horizontal dots under the Bet.
+=EN= Tsere produces the "e" sound (IPA: /e/, "e" as in "bet").
+=EN= Definite He - He Hayedi‘ah
+=EN= In English there are two different types of articles: definite ("the") and indefinite ("a"/"an"). In Hebrew, while there is a separation between the definite and indefinite, there exists an article only for the definite; that is, there is no "a" or "an" in Hebrew, just "the". If the noun or adjective doesn't have the definite article, it simply means it is indefinite.
+=EN= Unlike English, where the definite/indefinite article exists as free form (a separate word), in Hebrew the definite article appears as an affix. By simply adding the letter He to the beginning of any noun or adjective, regardless of its gender and number, the word becomes definite. The definite He is known as He Hayedi‘ah (lit. "knowledge He").
+=EN= Why don't we implement it on the noun we know?
+=EN= bat (singular, feminine, indefinite) "daughter"
+=EN= We add the letter and the result:
+=EN= habat (singular, feminine, definite) "the daughter"
+=EN= Words
+=EN= In Hebrew there are two genders: masculine and feminine. Learning the gender of every word is important, because in Hebrew, almost everything has a gender, even numbers. Finding a gender just by looking at a word is harder than the Romance languages, especially Spanish, but somewhat easier than say German. In most cases, words ending with Tav or He are feminine. There are numerous exceptions.
+=EN= With two new letters and two new niqqud signs we can put together even more words! First let's look at the vocabulary we have so far:
+=EN= at you (singular, feminine)
+=EN= bat daughter, girl (singular, feminine)
+=EN= Now we'll add some more words. We have the singular feminine form of "you". What about the masculine form?
+=EN= atah you (singular, masculine) In the word atah the "h" is not spoken, it is simply an indicator that the word ends with a He. This does not change the pronunciation of the word (which should be ata).
+=EN= And we have a "girl", what about a boy?
+=EN= ben son, boy (masculine, singular)
+=EN= Other new words:
+=EN= ta cell, cab (truck), cabin, locker, cubicle, group (people) (masculine, singular)
+=EN= av father (masculine, singular)
+=EN= aba dad (masculine, singular, informal)
+=EN= banana banana (feminine, singular) The proper Hebrew word is moz, banana is a popular loanword from European languages.
+=EN= Summary
+=EN= In the past 2 lessons, you have learned:
+=EN= The Hebrew letters and forms Aleph , Bet , Vet , He , Nun , Nun Sofit and Tav .
+=EN= The niqqud symbols Qamats (), Pataħ (), Tsere () and Shva ().
+=EN= The words , , , , , , and .
+=EN= The definite article in Hebrew - He Hayedi‘ah.
+=EN= Practice what you've learned in the exercises.
+=EN= ----
+=EN= Next lesson: Aleph-Bet 3 >>>
+=EN= Notes
+
+
+=EN= 3
+
+=EN= Aleph-Bet Lesson 3 —
+=EN= Welcome to the third lesson of the Hebrew alphabet! In this lesson you will learn the two most common Hebrew letters - and , and two new niqqud symbols - segol and ħiriq.
+=EN= Letters
+=EN= The two letters (and four forms) you will learn now are the most common in the Hebrew language:
+=EN= Mem
+=EN= The thirteenth letter in the Hebrew alphabet is Mem. It makes the "m" sound (IPA: /m/, "m" as in "mother"). Like Nun, when it is at the end of a word, it changes form. This final form is known as Mem Sofit - .
+=EN= Shin
+=EN= The penultimate letter in the Hebrew alphabet is Shin. It has two forms:
+=EN= When the dot above the letter is on the right - it's called Shin and it makes the "sh" sound (IPA: //, "sh" as in "ship"). This is more common.
+=EN= When the dot above the letter is on the left - it's called Sin and it makes the "s" sound (IPA: /s/, "s" as in "safe").
+=EN= Vowels
+=EN= You will now learn another way to express the "e" sound as well as the exclusive vowel for the "i" sound:
+=EN= Segol
+=EN= The segol is the three dots under the Bet.
+=EN= Like Tsere, it produces the "e" sound (IPA: /e/, "e" as in "bet").
+=EN= Ħiriq
+=EN= The ħiriq is the dot under the Bet.
+=EN= It produces the "i" sound (IPA: /i/, "i" as in "ski").
+=EN= Words
+=EN= Thanks to the letter Mem and the symbol Segol, we can complete our collection of 2nd person pronouns (all appearing as "you" in English)!
+=EN= atah you (masculine, singular)
+=EN= at you (feminine, singular)
+=EN= atem you (masculine, plural)
+=EN= aten you (feminine, plural) When addressing a group of people from both genders use atem.
+=EN= You might notice that all of them begin with at Usually when a consonant is at the end of a syllable it loses the dagesh (dot in the middle). The words for "you" have a dot in the Tav because in ancient times the they were ant or antah and when the Nun was lost the Tav received the dagesh. .
+=EN= Some more pronouns:
+=EN= hem they (masculine)
+=EN= hen they (feminine)
+=EN= So we have daughter, son, and father. Now we need the mother.
+=EN= em mother (feminine, singular)
+=EN= ima mom (feminine, singular, informal) The difference between em and ima, like av and aba, is historical. The proper Hebrew words are av and em, and aba and ima are loanwords from Aramaic. Eventually aba and ima became the standard form for speaking to your mom or dad, and av and em are considered even more formal than "father" and "mother".
+=EN= Other new words:
+=EN= mah what
+=EN= shem name (masculine, singular)
+=EN= shabbat sabbath, Saturday (feminine, singular) As you might have guessed (or already know), "sabbath" is a loanword from Hebrew.
+=EN= Summary
+=EN= In this lesson, you have learned:
+=EN= The Hebrew letters and forms Mem , Mem Sofit , Shin and Sin .
+=EN= The niqqud symbols Segol ( =HE= ֶ =EN= ) and Ħiriq ( =HE= ִ =EN= ).
+=EN= The 2nd person pronouns in Hebrew.
+=EN= The words and .
+=EN= Practice what you've learned in the exercises.
+=EN= ----
+=EN= Next lesson: Aleph-Bet 4 >>>
+=EN= Notes
+
+
+=EN= 4
+
+=EN= Aleph-Bet Lesson 4 —
+=EN= Welcome to the fourth lesson of the Hebrew alphabet! In this lesson you will learn the two new Hebrew letters - and , and two new niqqud symbols - ħolam and shuruq.
+=EN= Letters
+=EN= This lesson we will learn two letters, each has only one form:
+=EN= Lamed
+=EN= The twelfth letter in the Hebrew alphabet is Lamed. It makes the "l" sound (IPA: /l/, "l" as in "lamb"). It is the only letter in the print Hebrew alphabet There are two forms of the Hebrew alphabet: a print form for printing and reading, and a handwritten form for reading. Since the purpose of this level is to learn how to read Hebrew, the print version is taught. In the handwritten alphabet some other letters rise above the line. that rises above the line.
+=EN= Vav
+=EN= The sixth letter in the Hebrew alphabet is Vav. It makes three sounds:
+=EN= The "v" sound (IPA: /v/, "v" as in "violin").
+=EN= The "o" sound (IPA: /o/, "o" as in "gore").
+=EN= The "u" sound (IPA: /u/, "u" as in "flu").
+=EN= Also
+=EN= When doubled () it makes the "w" semivowel (IPA: /w/, "w" as in "well"), but only in foreign words.
+=EN= You might remember that we learned that the letter Aleph has three purposes: 1) It makes the glottal stop 2) When at the beginning of a word it means the word starts with a vowel and 3) When preceded by any "a" vowel, when at the end of a word (there are exceptions) and in foreign words (because in most texts there are no marked vowels) it makes the "a" sound (IPA: /a/, "a" as in "spa").
+=EN= Vav plays the same roles as Aleph (except for 2., that's reserved for Aleph): it makes the "v" sound and when charged with an "o" or "u" vowel or in foreign words (because in most texts there are no marked vowels) it makes the "o" or "u" sound. More about that in the next section.
+=EN= Vowels
+=EN= How do we know if Vav makes the "v", "o" or "u" sound?
+=EN= Two niqqud signs are there to help us:
+=EN= Ħolam
+=EN= The ħolam is the dot above the Vav.
+=EN= It produces the "o" sound (IPA: /o/, "o" as in "gore"). It can appear as a dot in the top of the space between two letters (xx) and then it's called Ħolam Ħaser ("empty ħolam") or on a Vav (), and then it is called Ħolam Malei ("full ħolam"). In modern Israeli Hebrew there is no distinction between the two save spelling.
+=EN= Shuruq
+=EN= The shuruq is the dot to the left of the Vav. In some browsers, the dot may appear in the wrong place. It should show up on the left of the vav about vertically midway.
+=EN= It produces the "u" sound (IPA: /u/, "u" as in "flu").
+=EN= When charged by any other vowel Vav is pronounced as a "v".
+=EN= Connection Vav - Vav Haħibur
+=EN= You remember the Definite He? We learned then that while in English the definite article exists as a separate word ("the"), in Hebrew it exists as an affix, namely the letter He. So if bat means "a daughter", habat means "the daughter".
+=EN= The same is true for the conjunction "and". While, in English, "and" is a separate word, in Hebrew it appears as an affix, a letter that you add to the beginning of any word and functions as a separate word. For example:
+=EN= av father
+=EN= em mother
+=EN= av va’em father and mother
+=EN= Words
+=EN= shalom peace (masculine, singular), hello, goodbye
+=EN= bul postal stamp (masculine, singular), bull's-eye, spot on!
+=EN= shen tooth (feminine, singular)
+=EN= matanah gift, present (feminine, singular)
+=EN= malon hotel (masculine, singular)
+=EN= milah word, circumcision (feminine, singular)
+=EN= ot letter (alphabet), sign (feminine, singular)
+=EN= Summary
+=EN= In this lesson, you have learned:
+=EN= The letters Lamed and Vav .
+=EN= The niqqud symbols Ħolam ( =HE= ֹ =EN= ) and Shuruq ( =HE= ּ =EN= ).
+=EN= The words and .
+=EN= The conjunction "and" in Hebrew - Vav Haħibur.
+=EN= Practice what you've learned in the exercises.
+=EN= ----
+=EN= Next lesson: Aleph-Bet 5 >>>
+=EN= Notes
+=EN= At this point you know the letters necessary for most of the vocabulary in the first lesson on family in Hebrew.
+
+
+=EN= 5
+
+=EN= Aleph-Bet Lesson 5 — {{small| }}
+=EN= Welcome to the fifth lesson of the Hebrew alphabet! In this lesson we will do some reviewing, and you will learn three important letters: , and .
+=EN= Review
+=EN= We've been through 4 lessons and we've learned quite a bit since we started. Let's look at the letters we learned:
+=EN= Letters
+=EN= Aleph: makes the "a" sound, makes the glottal stop (’) or simply indicates the word starts with a vowel.
+=EN= Bet: makes the "b" sound. When there is no dot, it makes the "v" sound.
+=EN= He: makes the "h" sound. When at the end of a word it makes the "a" sound.
+=EN= Vav(Waw): makes the "v", "o" and "u" sounds.
+=EN= Lamed: makes the "l" sound.
+=EN= Mem: makes the "m" sound. Changes form when at the end of a word.
+=EN= Nun: makes the "n" sound. Changes form when at the end of a word.
+=EN= Shin: makes the "sh" sound when the dot is on the right; when it's on the left, it makes the "s" sound.
+=EN= Tav: makes the "t" sound.
+=EN= Vowels
+=EN= But we have also learned the [optional] vowel markers that go with them:
+=EN= Shva: marks the end of a syllable or makes the "ə" sound.
+=EN= Pataħ: makes the "a" sound.
+=EN= Qamats: makes the "a" sound.
+=EN= Tsere: makes the "e" sound.
+=EN= Segol: makes the "e" sound.
+=EN= Ħiriq: makes the "i" sound.
+=EN= Ħolam: makes the "o" sound.
+=EN= Shuruq: makes the "u" sound.
+=EN= Now we have all the sounds, but not all the symbols. All vowels (except for "i") are marked by more than one symbol, with the most being "a" with 4 different ways to represent it (so far we've learned two). Don't be intimidated by this, though, because the rest of the symbols are based on the ones we've already learned (save the one we are going to learn this lesson).
+=EN= New Letters
+=EN= Dalet
+=EN= The fourth letter in the Hebrew alphabet is Dalet. It makes the "d" sound (IPA: /d/, "d" as in "dog").
+=EN= Resh
+=EN= The twentieth letter in the Hebrew alphabet is Resh. Pronunciation varies, but the standard Israeli pronunciation is a sound called "voiced uvular fricative" (IPA: //, "r" as in German "Frau", in French "français").
+=EN= Yod
+=EN= The tenth letter in the Hebrew alphabet is Yod. It makes the "y" sound (IPA: /j/, "y" as in "yard"). Like Aleph and Vav, when preceded by a consonant marked with the "i" vowel, it makes the "i" sound. It is the only letter in the Hebrew alphabet that does not reach the bottom border of the letters (it "floats").
+=EN= New Vowels
+=EN= As you might have noticed in the previous lesson and in the exercises, the shuruq can only be placed on a Vav, otherwise it would be the same dot that distinguishes Bet from Vet (it's called dagesh, "emphasis"). So what if there is an "u" sound but no Vav? There is a symbol for that purpose.
+=EN= Qubuts
+=EN= The qubuts is the three diagonal dots under the Bet.
+=EN= It produces the "u" sound (IPA: /u/, "u" as in "flu").
+=EN= Words
+=EN= This time vocabulary more related to the culture that comes with Hebrew:
+=EN= todah thank you (feminine, singular)
+=EN= mayim water (masculine, plural [no sing.])
+=EN= dod uncle, friend, beloved, one of the names of God (masculine, singular)
+=EN= yisra’el Israel
+=EN= yerushalayim Jerusalem
+=EN= yehudi Jew (masculine, singular)
+=EN= bayit house, home (masculine, singular)
+=EN= dam blood (masculine, singular)
+=EN= Have you noticed that in Jerusalem and Jew, the letter is pronounced as "ye"? This is an example where Shva is pronounced as "ə". That's because the Yod is in the beginning of a syllable.
+=EN= Summary
+=EN= In this lesson, you have learned:
+=EN= The letters and .
+=EN= The niqqud symbol qubuts ().
+=EN= The words and .
+=EN= Practice what you've learned in the exercises.
+=EN= ----
+=EN= Next lesson: Aleph-Bet 6 >>>
+
+
+=EN= 6
+
+=EN= Aleph-Bet Lesson 6 —
+=EN= Welcome to the sixth lesson of the Hebrew alphabet! In this lesson you will learn three new Hebrew letters - , and and two new niqqud symbols - ħataf-pataħ and ħataf-qamats.
+=EN= Letters
+=EN= After reviewing the first nine letters and learning another three, you've already learned more than half the alphabet! Just 10 letters to go.
+=EN= Now the next three letters:
+=EN= Gimmel
+=EN= The third letter in the Hebrew alphabet is Gimmel. It makes the "g" sound (IPA: /g/, "g" as in "give").
+=EN= Zayin
+=EN= The seventh letter in the Hebrew alphabet is Zayin. It makes the "z" sound (IPA: /z/, "z" as in "zoo").
+=EN= Ħet
+=EN= The eighth letter in the Hebrew alphabet is Ħet.
+=EN= You must have seen the names of vowels like ħiriq, pataħ and ħolam, and have been thinking: "What is that strange letter?". Well, that letter is called Ħet, and is transliterated in the WikiBook as Ħħ. This is to distinguish between it and Khaf, a letter you will later learn. The traditional sound this letter makes is marked in the International Phonetic Alphabet (IPA) and the Maltese language as well as many Semitic transliterations as ħ, which is the phoneme we used. Most Israelis, however, pronounce it the same as Khaf.
+=EN= Now what is that sound? This sound is called voiceless uvular fricative - same as Resh only that you don't use your vocal cords (IPA: /χ/, "ch" as in German "Bach", in Dutch "acht"). A similar sound is perhaps more familiar to English speakers, the voiceless velar fricative (IPA: /x/, e.g. Spanish "j" as in "rojo").
+=EN= Vowels
+=EN= We have learned that Shva can either mean the end of a syllable or stand for the "ə" sound. However, the Shva Na‘ (ə) can't be put in guttural letters. What if one wants to make the "ħə" sound? The "hə" sound? The "ə" sound? For that purpose, three special reduced vowels, known as ħataf ("interrupted") have been devised. In this lesson we're going to learn the first two:
+=EN= Ħataf-Pataħ
+=EN= The Shva and Pataħ under the Ħet Ħataf forms can appear only on the guttural letters and (a letter you haven't learned). The standard form for showing these is Ħet. are the ħataf-pataħ.
+=EN= It produces the "a" sound (IPA: /a/, "a" as in "spa").
+=EN= Ħataf-Qamats
+=EN= The Shva and Qamats under the Ħet are the ħataf-qamats.
+=EN= It produces the "o" sound (IPA: /o/, "o" as in "gore").
+=EN= Words
+=EN= ani I
+=EN= anaħnu we
+=EN= oniyyah ship (feminine, singular)
+=EN= ħag holiday (masculine, singular)
+=EN= ħaver friend (masculine, singular)
+=EN= zaħal caterpillar (masculine, singular)
+=EN= ħalah chalah, traditional Jewish bread made on the Sabbath and other festivities (feminine, singular)
+=EN= gezer carrot (masculine, singular)
+=EN= Summary
+=EN= In this lesson, you've learned:
+=EN= The letters Gimmel , Zayin and Ħet .
+=EN= The niqqud symbols ħataf-pataħ () and ħataf-qamats ().
+=EN= The words and .
+=EN= Practice what you've learned in the exercises.
+=EN= ----
+=EN= Next lesson: Aleph-Bet 7 >>>
+=EN= Notes
+
+
+=EN= 7
+
+=EN= Aleph-Bet Lesson 7 —
+=EN= Welcome to the seventh lesson of the Hebrew alphabet! In this lesson you will learn two new Hebrew letters - and - and the niqqud symbol ħataf-segol.
+=EN= Letters
+=EN= Tet
+=EN= The ninth letter in the Hebrew alphabet is Tet. Like Tav, it makes the "t" sound (IPA: /t/, "t" as in "tomato").
+=EN= Kaf
+=EN= The eleventh letter in the Hebrew alphabet is Kaf. It has three forms:
+=EN= When the dot is inside , it makes the "k" sound (IPA: /k/, "k" as in "kitten").
+=EN= When there is no dot inside , it makes the same sound as Ħet. For spelling distinction purposes, Ħet (Het, Chet) is transliterated as "ħ" whilst Khaf is transliterated as "kh".
+=EN= At the end of a word, it changes form . This form is known as Khaf Sofit. There is a hard K final form (), but it is rarely used.
+=EN= It is about time for the dot to be explained. This dot, appearing in the letters Bet , Gimmel , Dalet , Kaf , a letter we haven't learned yet and Tav , is known as dagesh ("emphasis"). What it does is to make sounds "harder": "v" to "b", "kh" to "k", and in ancient times "th" to "t", "dh" to "d" etc. Do not confuse the dagesh with mappiq (which indicates that He needs to be pronounced at the end of a word) or dagesh ħazaq (which indicates that a consonant must be emphasized, as in ).
+=EN= Vowels
+=EN= One more and we're done!
+=EN= Ħataf-Segol
+=EN= The shva and segol under the Bet are the Ħataf-Segol.
+=EN= It produces the "e" sound (IPA: /e/, "e" as in "bet").
+=EN= Words
+=EN= tov good, well (masculine, singular)
+=EN= elohim God
+=EN= mitah bed (feminine, singular) Ktiv malei ("full writing", with Aleph, Vav and Yod): .
+=EN= kakh like this, like so
+=EN= kelev dog, hound (masculine, singular)
+=EN= ħatul cat (masculine, singular)
+=EN= ken yes
+=EN= lo no The Aleph is not pronounced. It is an orthographic irregularity.
+=EN= Summary
+=EN= In this lesson, you've learned:
+=EN= The letters and forms Tet , Kaf , Khaf and Khaf Sofit .
+=EN= The niqqud symbol ħataf-segol ().
+=EN= The words and .
+=EN= Practice what you've learned in the exercises.
+=EN= ----
+=EN= Next lesson: Aleph-Bet 8 >>>
+=EN= Notes
+
+
+=EN= 8
+
+=EN= Aleph-Bet Lesson 8 —
+=EN= Welcome to the eighth lesson of the Hebrew alphabet! In this relatively short lesson you will learn two new Hebrew letters - and .
+=EN= Letters
+=EN= Samekh
+=EN= The fifteenth letter in the Hebrew alphabet is Samekh. Like Sin, it makes the "s" sound (IPA: /s/, "s" as in "safe").
+=EN= Qof
+=EN= The nineteenth letter in the Hebrew alphabet is Qof (many Israelis pronounce the letter's name as "Quf"). Like Kaf, it makes the "k" sound (IPA: /k/, "k" as in "kitten").
+=EN= In order to make the distinction between Qof and Kaf (something which will assist you in spelling), Qof is transliterated as a Q. Traditionally, Qof is pronounced as IPA: /q/, same as Kaf only that you make the sound deeper in your throat. The International Phonetic Alphabet symbol for this sound, as well as the common transliteration of it in Semitic languages, is Q - which is why this letter was chosen for that purpose.
+=EN= Full Writing - Ktiv Malei
+=EN= As we have already learned, in most texts niqqud aren't written. But there are some letters - Aleph, Vav and Yod - that also produce the "a", "o", "u" and "i" sounds respectively. How can these be expressed when there are no vowels?
+=EN= These letters are used to assist the reader in distinguishing between words. For instance:
+=EN= Ktiv ħasser ("empty writing, with niqqud, without vowel letters):
+=EN= mitah bed
+=EN= Ktiv malei ("full writing", without niqqud, with vowel letters):
+=EN= mitah bed
+=EN= This form - without niqqud, but with vowel letters for support - is known as ktiv malei "full writing" - because it incorporates the "full" form of the word, with the most letters.
+=EN= Note: There is no vowel letter for the "e" sound, though it's supposed to be Yod. Also, Aleph is rarely used in Hebrew as a vowel letter, mostly in foreign words (as in varshah Warsaw).
+=EN= Words
+=EN= sliħah excuse me, pardon, sorry, forgiveness (feminine, singular)
+=EN= daqqah minute, thin (feminine, singular)
+=EN= sukkot Sukkot, Feast of Booths, Feast of Tabernacles (Jewish holiday) (feminine, plural) (full writing: )
+=EN= siman sign, symbol, mark Ancient loanword from Greek
+=EN= (σημανσις semansis). ‏ (masculine, singular)
+=EN= sagol purple (masculine, singular) (FW: )
+=EN= qof monkey, ape (masculine, singular)
+=EN= qemaħ flour (masculine, singular)
+=EN= mas tax (masculine, singular)
+=EN= Summary
+=EN= In this lesson, you've learned:
+=EN= The letters Samekh and Qof .
+=EN= The words and .
+=EN= "Full writing" - writing with vowel letters replacing niqqud symbols.
+=EN= Practice what you've learned in the exercises.
+=EN= ----
+=EN= Next lesson: Aleph-Bet 9 >>>
+=EN= Notes
+
+
+=EN= 9
+
+=EN= Aleph-Bet Lesson 9 —
+=EN= Welcome to the ninth lesson of the Hebrew alphabet! In this lesson we will do some reviewing, and you will learn two new Hebrew letters - and onto its many forms.
+=EN= Review
+=EN= We've been through 8 lessons and we've learned a lot. Let's look at the letters we've learned:
+=EN= Letters
+=EN= Aleph: makes the "a" sound, makes the glottal stop (’) or simply indicates the word starts with a vowel.
+=EN= Bet: makes the "b" sound. When there is no dot, it makes the "v" sound.
+=EN= Gimmel: makes the "g" sound.
+=EN= Dalet: makes the "d" sound.
+=EN= He: makes the "h" sound. When at the end of a word it makes the "a" sound.
+=EN= Vav: makes the "v", "o" and "u" sounds.
+=EN= Zayin: makes the "z" sound.
+=EN= Ħet: makes the "kh" sound.
+=EN= Tet: makes the "t" sound.
+=EN= Yod: makes the "y" and "i" sounds.
+=EN= Kaf: makes the "k" sound. When there is no dot, it makes the "kh" sound. Changes form when at the end of a word.
+=EN= Lamed: makes the "l" sound.
+=EN= Mem: makes the "m" sound. Changes form when at the end of a word.
+=EN= Nun: makes the "n" sound. Changes form when at the end of a word.
+=EN= Samekh: makes the "s" sound.
+=EN= Qof: makes the "k" sound.
+=EN= Resh: makes the "r" sound.
+=EN= Shin: makes the "sh" sound when the dot is on the right; when it's on the left, it makes the "s" sound.
+=EN= Tav: makes the "t" sound.
+=EN= Vowels
+=EN= And we've covered all the vowels:
+=EN= Shva: marks the end of a syllable or makes the "ə" sound.
+=EN= Pataħ: makes the "a" sound.
+=EN= Qamats: makes the "a" sound.
+=EN= Tsere: makes the "e" sound.
+=EN= Segol: makes the "e" sound.
+=EN= Ħiriq: makes the "i" sound.
+=EN= Qubbuts: makes the "u" sound.
+=EN= Ħolam: makes the "o" sound.
+=EN= Shuruq: makes the "u" sound.
+=EN= Ħataf-Qamats: makes the "o" sound.
+=EN= Ħataf-Pataħ: makes the "a" sound.
+=EN= Ħataf-Segol: makes the "e" sound.
+=EN= New Letters
+=EN= Three to go!
+=EN= ‘Ayin
+=EN= The sixteenth letter in the Hebrew alphabet is ‘Ayin. Like Aleph, it stands for the glottal stop (co’operate) or silent if it is at the end of a syllable.
+=EN= Pe
+=EN= Words
+=EN= ‘ivrit the Hebrew language
+=EN= ‘af‘af eyelid (masculine, singular)
+=EN= peh mouth (masculine, singular)
+=EN= safah language, lip, edge (feminine, singular)
+=EN= sefer book (masculine, singular)
+=EN= mispar number (masculine, singular)
+=EN= ‘of fowl, chicken meat (masculine, singular)
+=EN= pas line, strip (masculine, singular)
+=EN= Summary
+=EN= In this lesson, you've learned:
+=EN= The letters and forms ‘Ayin , Pe , Fe and Fe Sofit .
+=EN= The words and .
+=EN= Practice what you've learned in the exercises.
+=EN= ----
+=EN= Next lesson: Aleph-Bet 10 >>>
+
+
+=EN= 10
+
+=EN= Aleph-Bet Lesson 10 — + Numbers
+=EN= Welcome to the tenth and last lesson in the Hebrew alphabet! In this lesson we'll learn and traditional numbers in Hebrew.
+=EN= Tsadi =HE= צ
+=EN= The eighteenth letter in the Hebrew alphabet is Tsadi. It makes the "ts" sound (IPA: //, "zz" as in "pizza", or "ts" as in "Tsar"). Many times you will see it transliterated as "tz", "z" or even "s". Because the traditional sound of this letter was a pharyngealised s (same as "s" only that the sound is emitted from deeper in the throat) and the current pronunciation is "tz", a neutral transliteration - "ts" - is used in this WikiBook.
+=EN= When it is at the end of a word, it changes form. This final form is known as Tsadi Sofit ().
+=EN= That's it, you've learned them all!
+=EN= Words
+=EN= mitsrayim Egypt
+=EN= ‘ets tree (masculine, singular)
+=EN= tsahov yellow (masculine, singular) (FW: )
+=EN= tseva‘ color (masculine, singular)
+=EN= ‘etsem bone (feminine, singular), object (masculine, singular)
+=EN= tsorfat Sometimes Qamats is pronounced as "o". This is known as Qamats Qatan ("little Qamats"). However, many Israelis mispronounce as tsarfat. France
+=EN= bots mud (masculine, singular [no pl.]) (FW: )
+=EN= tsayid hunt (masculine, singular [no pl.]
+=EN= Numbers
+=EN= In traditional Jewish texts (in any Orthodox text, really) a numeric system, based on the letters of the alphabet is used. This system is known as gematria. In everyday secular life, the Arabic numerical system (1, 2, 3) is used.
+=EN= Numeric value — Letter
+=HE= 1 — א
+=HE= 2 — ב
+=HE= 3 — ג
+=HE= 4 — ד
+=HE= 5 — ה
+=HE= 6 — ו
+=HE= 7 — ז
+=HE= 8 — ח
+=HE= 9 — ט
+=HE= 10 — י
+=HE= 11 — י"א
+=HE= 12 — י"ב
+=HE= 13 — י"ג
+=HE= 14 — י"ד
+=EN= 15 — =HE= ט =EN= " =HE= ו =EN= &lrm; Because the letter  (which has the numeric value of 10) and   (which is 5) make together the beginning of the Tetragrammaton, 9 + 6 are used instead.
+=HE= 16 — ט"ז
+=HE= 17 — י"ז
+=HE= 18 — י"ח
+=HE= 19 — י"ט
+=HE= 20 — כ
+=HE= 21 — כ"א
+=HE= 25 — כ"ה
+=HE= 30 — ל
+=HE= 35 — ל"ו
+=HE= 40 — מ
+=HE= 50 — נ
+=HE= 60 — ס
+=HE= 70 — ע
+=HE= 80 — פ
+=HE= 90 — צ
+=HE= 100 — ק
+=HE= 105 — ק"ה
+=HE= 150 — ק"נ
+=HE= 155 — קנ"ה
+=HE= 200 — ר
+=HE= 300 — ש
+=HE= 400 — ת
+=EN= Rarely used:
+=HE= 500 — ך
+=HE= 600 — ם
+=HE= 700 — ן
+=HE= 800 — ף
+=HE= 900 — ץ
+=EN= Summary
+=EN= In this lesson, you've learned:
+=EN= The forms of the letter Tsadi , Tsadi Sofit .
+=EN= The words and .
+=EN= The Hebrew nummerical system - gematria.
+=EN= Practice what you've learned in the exercises.
+=EN= ----
+=EN= Review: Aleph-Bet 11 >>>
+=EN= Notes
+
+
+=EN= 11
+
+=EN= Aleph-Bet Lesson 11 — Review
+=EN= Aleph-Bet Test >>>
+=EN= We have finally completed the Hebrew alphabet course! Let's review what you learned in this level:
+=EN= Letters
+=EN= Here, each consonant is shown in its own box. Each line contains the name of the letter in English, the actual letter, the transliteration used throughout the book and the IPA equivalent.
+=EN= Name — Letter — Transliteration — IPA — Pronunciation
+=EN= Aleph — ’ — | — The glottal stop as in "co’operate". When it appears at the beginning of a word it indicates that the word starts with a vowel. Also makes the "a" sound (as in "apple", "park", or "Dallas" or the "u" sound as in "run").
+=EN= Bet — b — b — "B" as in "ball".
+=EN= Vet — v — v — "V" as in "violin".
+=EN= Gimmel — g — g — "G" as in "give".
+=EN= Jimmel — j — dʒ — "J" as in "jump".
+=EN= Dalet — d — d — "D" as in "dog".
+=EN= Dhalet — th — ð — "Th" as in "that".
+=EN= He — h — h — "H" as in "heart". When at the end of a word, makes the "a" sound.
+=EN= Vav — v — v — "V" as in "violin". Also makes the "o", "u", and "w" sounds.
+=EN= Vav-Vav — w — w — "W" as in "weep. Also makes the "v" sound in the middle of words.
+=EN= Zayin — z — z — "Z" as in "zoo".
+=EN= Zhayin — zh — ʒ — as in "vision".
+=EN= Ħet — ħ — χ — "Ch" as in German "Bach", in Dutch "acht".
+=EN= Tet — t — t — "T" as in "tomato".
+=EN= Yod — y — j — "Y" as in "yard". Also makes the short "i" sound as in "kid" and the long "e" sound as in "green".
+=EN= Yod-Yod — i — i — Used for the long "a" as in "gate" and the long "i" as in "child".
+=EN= Kaf — k — k — "K" as in "kitten".
+=EN= Kaf Sofit (final) — k — k — Rarely used (almost no words end with Kaf).
+=EN= Khaf — kh — χ — "Ch" as in German "Bach", in Dutch "acht".
+=EN= Khaf Sofit (final) — kh — χ — When Khaf is used in the end of a word, it looks like this.
+=EN= Lamed — l — l — "L" as in "lamb".
+=EN= Mem — m — m — "M" as in "mother".
+=EN= Mem Sofit (final) — m — m — When Mem is used in the end of a word, it looks like this.
+=EN= Nun — n — n — "N" as in "name".
+=EN= Nun Sofit (final) — n — n — When Nun is used in the end of a word, it looks like this.
+=EN= Samekh — s — s — "S" as in "safe".
+=EN= ‘Ayin — ‘ — The glottal stop as in "co’operate". When it appears at the beginning of a word it indicates that the word starts with a vowel.
+=EN= Pe — p — p — "P" as in "port".
+=EN= Fe — f — f — "F" as in "fame".
+=EN= Fe Sofit (final) — f — f — When Fe is used in the end of a word, it looks like this.
+=EN= Tsadi — ts — "Zz" as in "pizza".
+=EN= Tsadi Sofit (final) — ts — When Tsadi is used in the end of a word, it looks like this.
+=EN= Chadi — ch — "Ch" as in "chair".
+=EN= Chadi Sofit (final) — ch — When Chadi is used in the end of a word, it looks like this.
+=EN= Qof — q — k — "K" as in "kitten".
+=EN= Resh — r — "R" as in German "Frau", in French "français".
+=EN= Shin — sh — "Sh" as in "ship".
+=EN= Sin — s — s — "S" as in "safe".
+=EN= Tav — t — t — "T" as in "tomato".
+=EN= Thav — th — θ — "Th" as in "thing".
+=EN= Niqqud
+=EN= The symbols are arranged by pronunciation.
+=EN= Name — Diacritic — Transliteration — IPA — Pronunciation
+=EN= Qamats — a — a — "A" as in "spa". Also "a" as in "what".
+=EN= Qamats malei (qamats + Aleph/He) — / — a — a — "-"
+=EN= Pataħ — a — a — "-". Also "a" as in "apple".
+=EN= Pataħ malei (pataħ + Aleph/He) — / — a — a — "-"
+=EN= Ħataf-pataħ — a — a — "-"
+=EN= Tsere — e — e — "E" as in "bet" or long "a" as "gate".
+=EN= Tsere malei (tsere + Yod) — e — e — "-"
+=EN= Segol — e — e — "-"
+=EN= Segol malei (segol + Yod) — e — e — "-"
+=EN= Ħataf-segol — e — e — "-"
+=EN= Ħolam ħasser — o — o — "O" as in "stone" or "o" as in "hot".
+=EN= Ħolam malei — o — o — "-"
+=EN= Qamats qatan — o — o — "-"
+=EN= Ħataf-qamats — o — o — "-"
+=EN= Ħiriq — i — i — "I" as in "ski".
+=EN= Ħiriq malei (ħiriq + Yod) — i — i — "-"
+=EN= Qubbuts — u — u — "U" as in "flu" or "u" as in "put".
+=EN= Shuruq — u — u — "-"
+=EN= Shva — . or e — . or — "A" as in "about" when at the beginning of syllable, or indicates the end of a syllable when it's there
+=EN= Numbers
+=EN= Numeric value — Letter
+=HE= 1 — א
+=HE= 2 — ב
+=HE= 3 — ג
+=HE= 4 — ד
+=HE= 5 — ה
+=HE= 6 — ו
+=HE= 7 — ז
+=HE= 8 — ח
+=HE= 9 — ט
+=HE= 10 — י
+=HE= 11 — י"א
+=HE= 12 — י"ב
+=HE= 13 — י"ג
+=HE= 14 — י"ד
+=HE= 15 — ט"ו
+=HE= 16 — ט"ז
+=HE= 17 — י"ז
+=HE= 18 — י"ח
+=HE= 19 — י"ט
+=HE= 20 — כ
+=HE= 21 — כ"א
+=HE= 25 — כ"ה
+=HE= 30 — ל
+=HE= 35 — ל"ו
+=HE= 40 — מ
+=HE= 50 — נ
+=HE= 60 — ס
+=HE= 70 — ע
+=HE= 80 — פ
+=HE= 90 — צ
+=HE= 100 — ק
+=HE= 105 — ק"ה
+=HE= 150 — ק"נ
+=HE= 155 — קנ"ה
+=HE= 200 — ר
+=HE= 300 — ש
+=HE= 400 — ת
+=EN= Rarely used:
+=HE= 500 — ך
+=HE= 600 — ם
+=HE= 700 — ן
+=HE= 800 — ף
+=HE= 900 — ץ
+=EN= Letters that sound the same
+=EN= Traditional Hebrew had many phonemes that don't exist today. Most of these sounds are called by linguists "pharyngealised", that is, to produce them you need to "voice" (use your vocal cords) while sticking the root of your tongue to the pharynx. Many European Jews found it impossible to make such sounds, so they replaced them with regular consonants, all of which were already existent in Hebrew. For instance:
+=EN= Kaf used to be a regular "k" sound (k).
+=EN= Qof used to be a pharyngealised "k" sound (q).
+=EN= Eventually Qof was pronounced the same as the regular "k".
+=EN= As a result of this merging, many sounds have two letters to represent them. To prevent confusion, here are all the common sounds:
+=EN= Aleph and ‘Ayn both make the glottal stop (’).
+=EN= Vet and Vav both make the "v" sound (v).
+=EN= At the end of a word, Aleph and He both make the "a" sound (a).
+=EN= Ħet and Khaf both make the "kh" sound (χ).
+=EN= Tet and Tav both make the "t" sound (t).
+=EN= Kaf and Qof both make the "k" sound (k).
+=EN= Samekh and Sin both make the "s" sound (s).
+=EN= Letters that look the same
+=EN= Many letters in Hebrew are based on other letters. One could almost call them diacritics. For example:
+=EN= Resh
+=EN= Yod
+=EN= Vav
+=EN= Many inexperienced readers tend to confuse these letters.
+=EN= Zayin
+=EN= Vav
+=EN= Nun Sofit
+=EN= Mem Sofit
+=EN= Samekh
+=EN= He
+=EN= Ħet
+=EN= Tav
+=EN= Kaf
+=EN= Bet
+=EN= Gimmel
+=EN= Nun
+=EN= Dalet
+=EN= Resh
+=EN= Kaf Sofit
+=EN= Foreign transliteration
+=EN= The fact that there are multiple letters for the same sounds, creates a problem. What letters would you use for foreign words, using the Hebrew alphabet? Can you use any of them?
+=EN= The answer is no. While Tet and Tav, for instance, sound the same, and supposedly we could use both of them, only Tet can be used for the "t" sound. This is because in foreign transliterations Tav might represent the "th" sound ( plimuth Plymouth).
+=EN= European Languages
+=EN= A &mdash; Aleph
+=EN= V &mdash; Vav in the beginning of syllables; Vet anywhere else
+=EN= Ch, kh, h &mdash; Khaf in German and Greek; Ħet anywhere else
+=EN= T &mdash; Tet
+=EN= Th &mdash; Tav , Thav
+=EN= S &mdash; Samekh
+=EN= Sh &mdash; Shin
+=EN= Ts, tz, z &mdash; Tsadi
+=EN= K &mdash; Qof
+=EN= Any form of R &mdash; Resh
+=EN= Tch (as in "chair") &mdash; Tchadi
+=EN= Zh, j, s (as in "pleasure") &mdash; Zhayin
+=EN= J, dzh (as in "jam") &mdash; Jimmel
+=EN= Arabic
+=EN= These transliterations apply only to words of Arabic origin:
+=EN= T &mdash; Tav
+=EN= Th &mdash; Thav
+=EN= Dj &mdash; Jimmel
+=EN= Ħ &mdash; Ħet
+=EN= Kh &mdash; Khet
+=EN= Dh &mdash; Dhal
+=EN= S' &mdash; Tsadi
+=EN= D' &mdash; Dadi
+=EN= T' &mdash; Tet
+=EN= Dh' &mdash; Dhet
+=EN= Gh &mdash; Ghayin
+=EN= Q &mdash; Qof
+=EN= K &mdash; Kaf
+=EN= Niqqud
+=EN= When writing foreign words, always use the vowel letters Aleph , Vav and .
+=EN= There are many exceptions regarding Aleph, but don't take the risk.
+=EN= For example: based on the former table, Tokaj (a town in Hungary famous for its wine) would never be written with Kaf and Tav (then it would be Thokhaj), but rather with Qof and Tet, respectively. But what niqqud would be used?
+=EN= There are some rules:
+=EN= Never use ħataf forms.
+=EN= "O" is always written with ħolam malei ().
+=EN= "U" is always shuruq (), never qubbuts ().
+=EN= As stated before, always use vowel letters, or in other words, malei forms (). It doesn't matter whether the word is written with niqqud or without.
+=EN= Write the "e" without using any vowel letter (this might cause confusion between "e" and " =HE= ְ =EN= " but this is something you'd have to guess).
+=EN= You can use either Qamats or Pataħ for "a", Segol or Tsere for "e".
+=EN= Then the word Tokaj would be written .
+=EN= ----
+=EN= Aleph-Bet Test >>>
+
+
+=EN= 1
+
+=EN= Basic Lesson 1 —
+=EN= Welcome to the first basic lesson of Hebrew! In this lesson we're going to learn some basic greetings and basic grammatical features of Hebrew. First read the following dialogue and do the exercise related to it.
+=EN= Dialogue
+=EN= Two strangers, Sarah () and David (), meet each other in one of the many cafés of Tel Aviv. The following conversation takes place:
+=EN= Greetings
+=EN= English — =HE= עִבְרִית
+=EN= Hello! — m
+=EN= Goodbye!
+=EN= Hi!
+=EN= Bye!
+=EN= See you later!
+=EN= Thank you — f
+=EN= OK/Fine
+=EN= Good/Well
+=EN= Words marked with ° have their accent falling on their penultimate syllable, as in bóqer. In all other cases, the accent will fall on the last syllable.
+=EN= Asking for Names
+=EN= and both mean “what's your name?” (lit. “how [do] they-call to-you?”). One is directed to a male () and one to a female (). Therefore, when asking a male for his name, say the former, and when asking female for her name, use the latter.
+=EN= You may respond by saying your name, or, if you want to introduce yourself, saying (lit. “they-call to-me...”) In the dialogue Sarah switched the (qor'im) and (li) (she said (Li qor'im Sarah). She said it in this fashion to contrast between David's question and her response. In other words, it was as if she was saying: “Your name is David? Well, my name is Sarah”. Note the emphasis on the “my”. . It doesn't matter if you are a male or a female here.
+=EN= Examples
+=EN= Someone (to Boy):
+=EN= Someone (to Girl):
+=EN= Someone:
+=EN= How are You?
+=EN= Just like asking for names, and (lit. “what [is] your-peace?”) alter whether asking a male or a female. As before, the former is used when asking males, and the latter females.
+=EN= (lit. “what [was] heard?”) means the same, but it is slightly less formal. It does not declend in gender.
+=EN= Examples
+=EN= Someone (to Boy):
+=EN= Someone (to Girl):
+=EN= Someone (to Someone):
+=EN= Grammar: Genders
+=EN= Hebrew has two grammatical genders: masculine and feminine. Each noun has an inherit gender, and that affects the adjectives that describe it and the verbs it does.
+=EN= Unfortunately, Hebrew's choice of genders may defy common sense, as ancient languages sometimes do, and the gender of a noun usually can't be learned by just looking at the word. However, a good rule of thumb is that words ending in or are mostly feminine, and words ending in other letters are mostly masculine.
+=EN= The genders are marked by m and f for nouns.
+=EN= Vocabulary
+=EN= Transliterate and translate the following Hebrew expressions to English.
+=EN= width=33% valign="top"|
+=EN= width=33% valign="top"|
+=EN= Translate the dialogue from the beginning of this lesson.
+=EN= Summary
+=EN= In this lesson, you have learned:
+=EN= How to greet people ().
+=EN= How to say and ask for names ().
+=EN= How to ask and say how you are ().
+=EN= Genders.
+=EN= Practice what you've learned in the exercises.
+=EN= ----
+=EN= Next lesson: Basic 2 >>>
+=EN= Notes
+
+
+=EN= 2
+
+=EN= Basic Lesson 2 —
+=EN= Welcome to the second basic lesson of Hebrew! In this lesson we're going to learn age-related basic phrases, the definite article and important vocabulary &mdash; the numbers and the personal pronouns.
+=EN= Dialogue
+=EN= The next day David and Sarah meet again in the same café. This time they talk about each other's ages. Words that aren't dotted with vowels are vocabulary you are supposed to know, read and translate once you see it even without vowels. If you don't, go to the previous lesson and study the “vocabulary” section.
+=EN= The Numbers
+=EN= The first thing we are going to learn is the numbers in Hebrew. Numbers in Hebrew is a complicated subject and therefore this is only an introduction.
+=EN= When on their own, the numbers are in the feminine form. Examples of isolated numbers in English are “sample no. 3”, “5:00 p.m.”, “10 Downing St”.
+=EN= English — =HE= עִבְרִית =EN= f
+=EN= Number — m
+=EN= 0 — °
+=EN= 1
+=EN= 2 — °
+=EN= 3
+=EN= 4
+=EN= 5
+=EN= 6
+=EN= 7 — °
+=EN= 8
+=EN= 9 — °
+=EN= 10 — °
+=EN= 11
+=EN= 12
+=EN= 13
+=EN= 14
+=EN= 15
+=EN= 16
+=EN= 17
+=EN= 18
+=EN= 19
+=EN= 20
+=EN= 25 — *
+=EN= 30 — **
+=EN= 40
+=EN= 50
+=EN= 60
+=EN= 70
+=EN= 80
+=EN= 90
+=EN= 100 — °
+=EN= Notes
+=EN= In 25 there is an additional Vav . You will learn about that in the coming lessons.
+=EN= The numbers 20, 30, 40... as well as hundreds 100, 200, 300... do not declend in gender.
+=EN= Asking for Age
+=EN= and both mean “how old are you?” (lit. “son/daughter-of how-much are-you?”). Again, this changes with the addressee's sex, being male or female.
+=EN= You may answer by saying (lit. “I-am son/daughter-of...”), but in this case, it also changes with the gender of the speaker: (I'm son of...) is used by males, whereas (I'm daughter of...) is used by females.
+=EN= Examples
+=EN= Someone (to Boy):
+=EN= Someone (to Girl):
+=EN= Boy:
+=EN= Girl:
+=EN= This is followed by your age in the feminine form . You can also replace the , or with names or other personal pronouns which you will learn next.
+=EN= Personal Pronouns
+=EN= Hebrew lacks the personal pronoun “it” and has no masculine/feminine counterparts for the 1st person.
+=EN= Singular — Plural
+=EN= 1
+=EN= 2 m
+=EN= 2 f — **
+=EN= 3 m — *
+=EN= 3 f — * — **
+=EN= Notes
+=EN= The Aleph is silent (pronounced hu and hi, respectively).
+=EN= The plural feminine pronouns ( and ) are quickly falling out of use, particularly by young people, replaced by the masculine pronouns. When talking to/about a mixed group of people from both genders use and .
+=EN= Grammar: Definite Article
+=EN= Hebrew lacks the indefinite articles “a” and “an”, so if a word doesn't have a definite article it simply means it's indefinite. The definite article, on the other hand, does exist in Hebrew, and it is a one-letter prefix, that can be added to the beginning of any noun or adjective and represents definiteness.
+=EN= The definite article is He with pataħ .
+=EN= Examples
+=EN= A number
+=EN= The number
+=EN= Under some circumstances, the vowel immediately following the He changes. However, Israelis ignore these rules and always pronounce the He with pataħ, and you are expected to do the same.
+=EN= When you see the definite He with a different vowel, such as , pronounce it always as if it were a .
+=EN= Vocabulary
+=EN= Transliterate and translate the following Hebrew expressions to English.
+=EN= width=33% valign="top"|
+=EN= width=33% valign="top"|
+=EN= width=33% valign="top"|
+=EN= Translate the dialogue from the beginning of this lesson.
+=EN= Summary
+=EN= In this lesson, you have learned:
+=EN= The standalone numbers 1-100.
+=EN= How to say and ask for age ().
+=EN= The personal pronouns.
+=EN= The Definite article ().
+=EN= Practice what you've learned in the exercises.
+=EN= ----
+=EN= Next lesson: Basic 3 >>>
+
+
+=EN= 3
+
+=EN= Basic Lesson 3 —
+=EN= Before moving on, we must be introduced to some basic structures at the heart of Hebrew grammar, without which we cannot proceed. This lesson is quite theoretic, so pay attention.
+=EN= Roots
+=EN= All nouns and verbs in Hebrew stem from sequences of consonants or radicals, known as roots. Adding letters before, after and between the consonants form the words. The roots would almost always have 3 consonants, although roots of 4 and 2 exist as well.
+=EN= All the letters of the Hebrew alphabet can be radicals, even the vowels letters and .
+=EN= Hebrew has set “moulds” in which the roots may be inserted. One noun we learned, , is stemmed from the root and is in the miqttal mould. The word , while also formed in the miqttal mould, is stemmed from the root .
+=EN= The more ancient and traditional nouns do not follow any structured mould. For instance, the word , while also formed from the root , has no noun mould it fits.
+=EN= Roots have general meaning related to the words they form. For instance, the root has the general meaning of “writing”, so means “handwriting”, means “[news] article” and means “[postal] letter”. Some roots have more than one meaning; the root could mean “count”, “tell” and “haircut”.
+=EN= It is also important to maintain the correct sequence of the consonants, as these change the meaning altogether. The root means “grow”, means “skip”, means “heal [wounds]” and means “supporting [an idea]/raising a banner”.
+=EN= Prefixes
+=EN= In the previous lesson we learned the definite article, , and that it is attached directly to a word. In modern Hebrew there are 8 prefixes, of which only 6 are used. We have learned one already, the definite article. For all of them there are grammatical rules as to which vowel following the prefix should be used, but they are ignored by Israelis.
+=EN= The sixth prefix, , will be discussed in future lessons.
+=EN= Conjunctions
+=EN= Vav
+=EN= The conjunction “and” appears in Hebrew as Vav with shva na‘ .
+=EN= Examples
+=EN= A number
+=EN= Peace (shalom) and a number
+=EN= Prepositions
+=EN= Bet
+=EN= The preposition “in” appears in Hebrew as Bet with shva na‘ .
+=EN= Examples
+=EN= A number
+=EN= In a number
+=EN= Lamed
+=EN= The preposition “to” is denoted as Lamed with shva na‘ , just as “in”.
+=EN= Examples
+=EN= A number
+=EN= To a number
+=EN= Mem
+=EN= The preposition “from” is formed by the prefix Mem with tsere or ħiriq .
+=EN= Examples
+=EN= A number
+=EN= From a number
+=EN= Prefixes + Definite Article
+=EN= The prefixes and are contracted with the definite article to form and , respectively. The other prefixes are added normally.
+=EN= Examples
+=EN= In a number
+=EN= In the number
+=EN= And the number
+=EN= Introduction to Plurals
+=EN= You've already learned Hebrew has two genders: masculine and feminine. But so far you have only learned singular nouns.
+=EN= Generally, the plurals are formed by adding to masculine nouns, and to feminine nouns.
+=EN= Examples
+=EN= A number
+=EN= m
+=EN= Number s
+=EN= There are some irregulars, however:
+=EN= English — =HE= עִבְרִית =EN= sg. — =HE= עִבְרִית =EN= pl.
+=EN= Day
+=EN= Girl
+=EN= Woman
+=EN= We will learn how to make complex pluralizations in future lessons, and the irregular nouns.
+=EN= Summary
+=EN= In this lesson, you have learned:
+=EN= Roots.
+=EN= Prefixes in Hebrew ().
+=EN= Basic pluralization.
+=EN= Practice what you've learned in the exercises.
+=EN= ----
+=EN= Next lesson: Basic 4 >>>
+
+
+=EN= 4
+
+=EN= Basic Lesson 4 —
+=EN= Welcome to the fourth basic lesson of Hebrew! In this lesson we will begin to learn how to conjugate Hebrew verbs and form questions.
+=EN= Dialogue
+=EN= Sarah and David meet again on the street. This time they are in a hurry so they speak briefly before moving on.
+=EN= Asking for Residence
+=EN= and both mean “where do you live?” (lit. “where [do] you reside?”). This question is replied by the preposition + your residence, or the statement + your residence, but the latter also declends with gender.
+=EN= Examples
+=EN= Someone (to Boy):
+=EN= Someone (to Girl):
+=EN= Boy:
+=EN= Girl:
+=EN= Introduction to Verbs
+=EN= In the previous lesson, we learned that roots of radicals fall into “moulds” to form verbs and nouns. There are 7 “moulds” used for verbs, and these are called .
+=EN= In this lesson we will start learning the first and most basic , qal. But before beginning with regular verbs with 3 radicals in their roots, we shall start with 2. This is because the most archaic and basic verbs (“to live”, “to come”, “to reside”, etc.) have just two letters.
+=EN= In Hebrew, verbs conjugate in gender, number, and, in the past and future tenses, person. Unlike English, which has many progressive and perfect tenses, Hebrew has just 3: past, present, and future, as well as the imperative mood.
+=EN= The verb (to reside), which has two radicals (root: ), conjugates in the present tense as follows:
+=EN= Singular — Plural
+=EN= m
+=EN= f — °
+=EN= Notes
+=EN= The declension of adjectives and the pluralization of nouns is identical. This is because verbs in the present tense can also be nouns and adjectives.
+=EN= Other verbs that conjugate the same:
+=EN= English — =HE= עִבְרִית
+=EN= Sing
+=EN= Come
+=EN= Live
+=EN= Sense
+=EN= Put
+=EN= Grammar: Questions
+=EN= In English, when we would like to form a question out of a statement with no auxiliary verbs, we add the verb “to do”:
+=EN= You like chocolate.
+=EN= Do you like chocolate?
+=EN= When we do have a statement with auxiliary verbs, we switch the location of the subject and the verb:
+=EN= She can read a book.
+=EN= Can she read a book?
+=EN= In addition, we can add an interrogative pronoun at the start of the sentence:
+=EN= She reads a book.
+=EN= What does she read?
+=EN= In Hebrew, the auxiliary verb “to do” is nonexistent. Because of this, the verb in question does not change its conjugation:
+=EN= She reads a book.
+=EN= What she reads?
+=EN= To sum it up, when we want to form a question out of a statement in Hebrew, we need not change the sentence at all, all we have to do is raise the voice at the end of question (higher intonation) and add the interrogative pronoun at the beginning of a sentence if needed. The auxiliary verb retains its location. In the question the interrogative pronoun is at the middle of the sentence. This is because it is in construct with word , something we shall learn later.
+=EN= English — =HE= עִבְרִית
+=EN= What?
+=EN= Why? — °
+=EN= Who?
+=EN= Which? — °
+=EN= Where? — °
+=EN= When?
+=EN= How?
+=EN= How much/many? — °
+=EN= Vocabulary
+=EN= Transliterate and translate the following Hebrew expressions to English:
+=EN= width=33% valign="top"|
+=EN= width=33% valign="top"|
+=EN= width=33% valign="top"|
+=EN= Translate the dialogue from the beginning of this lesson.
+=EN= Summary
+=EN= In this lesson, you have learned:
+=EN= How to say and ask where you live ().
+=EN= How conjugate biconsonantal (two radicals) verbs in the present tense, binyan qal.
+=EN= How to form questions.
+=EN= Practice what you've learned in the exercises.
+=EN= ----
+=EN= Next lesson: Basic 5 >>>
+=EN= Notes
+
+
+=EN= 5
+
+=EN= Basic Lesson 5 —
+=EN= Welcome to the fifth basic lesson of Hebrew! In this lesson we're going to learn journey-related vocabulary and how to conjugate qal verbs in the present tense.
+=EN= Dialogue
+=EN= Sarah and David now both have ended their visit in Tel Aviv. They bid each other farewell.
+=EN= On Voyage
+=EN= If we want to ask where someone is going, we need to be introduced to a new interrogative pronoun, namely (meaning “where to?”). It is composed of the preposition “to” and a question word obsolete in modern Hebrew meaning “where”.
+=EN= When we want to add a preposition to an interrogative pronoun in Hebrew, we simply attach the preposition directly to the question word: “from where do you come?” (remember, no auxiliary verb “to do” in Hebrew).
+=EN= So, how are you going to get there? We add the preposition “in” before any mode of transport ().
+=EN= Here are some modes of transport:
+=EN= f — ° f — m — m — f
+=EN= Notes
+=EN= is a phonological irregularity, since the accent here falls on the first syllable (ótobus).
+=EN= The mode of transportation can be put anywhere in a sentence. The choice of where should you place it depends on what you want to emphasize.
+=EN= Examples
+=EN= He comes by train.
+=EN= They (f) come by ship?
+=EN= Qal Present Tense
+=EN= If thus far we have only learned verbs with two radicals in their roots (), now we shall tackle verbs with 3 radicals, since the overwhelming majority of verbs have them.
+=EN= Let us take the verb (meaning “to write”, root: ):
+=EN= Singular — Plural
+=EN= m
+=EN= f — °
+=EN= Other verbs that conjugate the same:
+=EN= English — =HE= עִבְרִית
+=EN= Think
+=EN= Eat
+=EN= Say
+=EN= Walk/Go
+=EN= Love
+=EN= Irregularities
+=EN= When at the end of a root, some consonants change the conjugations of the verbs. These are known as weak radicals, .
+=EN= When a root ends with , the said letter is omitted of all the conjugations except for the singulars. The masculine is regular, and the feminine replaces the with .
+=EN= When a root ends with or , in the masculine singular a is added to the final letter and in the feminine all of the are replaced with .
+=EN= Confusing? Here are examples for clarification.
+=EN= Examples
+=EN= (“to see”, ends with )
+=EN= (“to travel, ride”, ends with )
+=EN= (“to open”, ends with )
+=EN= Notes
+=EN= Roots ending with or form an orthographic irregularity &mdash; and are pronounced nosea‘ and poteaħ, respectively.
+=EN= Vocabulary
+=EN= Transliterate and translate the following Hebrew expressions to English:
+=EN= width=33% valign="top"|
+=EN= width=33% valign="top"|
+=EN= width=33% valign="top"|
+=EN= Translate the dialogue from the beginning of this lesson.
+=EN= Summary
+=EN= In this lesson, you have learned:
+=EN= How to say and ask where you are going ().
+=EN= How to say which mode of transport you are using ().
+=EN= How to conjugate verbs from binyan qal in the present tense.
+=EN= How to conjugate verbs with weak radicals.
+=EN= Practice what you've learned in the exercises.
+=EN= ----
+=EN= Review: Unit 1 >>>
+
+
+=EN= 6
+
+=EN= Basic Lesson 6 &mdash;
+=EN= Welcome to the sixth basic lesson of Hebrew! In this lesson we're going to learn the demonstrative and possessive pronouns, as well as basic syntax.
+=EN= Demonstrative Pronouns
+=EN= Look at the following examples.
+=EN= The words highlighted are the demonstrative pronouns. In English the demonstrative pronouns are “this”, “that”, “these” and “those”.
+=EN= Here are the demonstrative pronouns in Hebrew:
+=EN= Singular — Plural
+=EN= m — rowspan = "2" | °
+=EN= f
+=EN= Notes
+=EN= The in is not pronounced.
+=EN= Usually, Hebrew makes no distinction between “this” and “that”.
+=EN= In English, when we want to demonstrate something, we add the demonstrative pronoun before it: “this house”, “that thing”, “I want these shoes”.
+=EN= In Hebrew, when there are demonstrations such as these, the pronoun is after the demonstrated object and both are definite.
+=EN= Too much information? Let's look at the examples.
+=EN= Examples
+=EN= This street. The word for “street” is , masculine, singular. We find the corresponding pronoun and add it after the . Then, we add the definite article to both.
+=EN= Those houses. The word for “houses” is , masculine, plural (it is pluralized irregularly; the singular form is ).
+=EN= As for the other positions, we'll get to these in the third section of this lesson.
+=EN= Possessive Pronouns
+=EN= Here are some more examples.
+=EN= The words highlighted are the possessive pronouns. In English the possessive pronouns are “my”, “your”, “his”, “her”, “its”, “our” and “their”.
+=EN= Here are the possessive pronouns in Hebrew:
+=EN= Singular — Plural
+=EN= 1
+=EN= 2 m
+=EN= 2 f — *
+=EN= 3 m
+=EN= 3 f — *
+=EN= Notes
+=EN= The plural feminine pronouns ( and ) are quickly falling out of use, particularly by young people, replaced by the masculine pronouns. When talking to/about a mixed group of people from both genders use and .
+=EN= In English, when we want to indicate that something belongs to someone, we add the correct possessive pronoun before it: “my house”, “his place”, “it's our world”.
+=EN= In Hebrew, we put that possessive pronoun after the object, and add the definite article only to the object.
+=EN= Let's look at the examples for clarification.
+=EN= Examples
+=EN= Your (m s.) house. The correct equivalent possessive pronoun is . We put it after the word for “house” and add the definite article.
+=EN= Their (f) cities. The word for “cities” is (despite its plural form, it is feminine. The singular is ).
+=EN= Grammar: Syntax
+=EN= Hebrew lacks the verb “to be” in the present tense. This includes its forms “am”, “are” and “is”.
+=EN= The boy is playing.
+=EN= I am bored.
+=EN= They are pretty.
+=EN= This is a book.
+=EN= It does, however, have alternatives:
+=EN= If what the object it is a noun, the verb “to be” is replaced by the personal pronoun in the 3rd person. This is not true for pronouns.
+=EN= If what the object it is an adjective, the verb “to be” is omitted and the definite article is added to the object.
+=EN= Examples
+=EN= Jerusalem is a city. No indefinite articles in Hebrew ( a ) as well as the verb “to be” in the present tense. “City” is a noun. “Jerusalem” is feminine, singular &mdash; .
+=EN= The house is good. No verb “to be” in the present tense. “Good” is an adjective.
+=EN= That is a street. No indefinite articles in Hebrew ( a ) as well as the verb “to be” in the present tense. “Street” is a noun, however, “that” is a pronoun.
+=EN= Vocabulary
+=EN= Transliterate and translate the following Hebrew expressions to English:
+=EN= width=33% valign="top"|
+=EN= width=33% valign="top"|
+=EN= width=33% valign="top"|
+=EN= Summary
+=EN= In this lesson, you have learned:
+=EN= How to demonstrate something ().
+=EN= How to say something belongs to someone ().
+=EN= How to substitute the verb “to be” ().
+=EN= Practice what you've learned in the exercises.
+=EN= ----
+=EN= Next lesson: Basic 7 >>>
+
+
+=EN= Common phrases
+
+=EN= Hebrew
+=EN= align=left | Translation — align=left | Phrase — align=left | Transliteration — align=left | IPA
+=EN= Hebrew — dir="rtl" — |ivrit
+=EN= hello/peace — dir="rtl" — |shalom
+=EN= good-bye — dir="rtl" — |lehitra’ot
+=EN= nice to meet you — dir="rtl" — |na’im me’od
+=EN= please/you're welcome — dir="rtl" — |bevakasha
+=EN= thank you — dir="rtl" — |todah
+=EN= thank you very much — dir="rtl" — |todah rabah
+=EN= excuse me/sorry — dir="rtl" — |slicha
+=EN= that one — dir="rtl" — |et zeh
+=EN= how much? — dir="rtl" — |kama
+=EN= how much does it cost? — dir="rtl" — |kama zeh oleh?
+=EN= English — dir="rtl" — |anglit
+=EN= yes — dir="rtl" — |ken
+=EN= no/not — dir="rtl" — |lo
+=EN= generic toast (literally, “to life”) — dir="rtl" — |le-chaim
+=EN= good morning — dir="rtl" — |boker tov
+=EN= good evening — dir="rtl" — |erev tov
+=EN= good night — dir="rtl" — |laíla tov
+=EN= what's happening? / what's up? — dir="rtl" — |ma koreh?
+=EN= what's happened? — dir="rtl" — |ma karah?
+=EN= one moment! — dir="rtl" — |rega!
+=EN= what's up? — dir="rtl" — |ma nishma?
+=EN= what's up?/what's interesting? — dir="rtl" — |ma ha'inyanim?
+=EN= good — dir="rtl" — |tov
+=EN= where is the restroom? — dir="rtl" — |eifo ha-sherutim?
+=EN= I don’t understand (masculine form) — dir="rtl" — |ani lo mevin
+=EN= I don’t understand (feminine form) — dir="rtl" — |ani lo mevina
+=EN= bon appetit — dir="rtl" — |bete'avon
+=EN= Do you speak English (masculine form) — dir="rtl" — |atah medaber anglit?
+=EN= Do you speak English (feminine form) — dir="rtl" — |at medaberet anglit?
+
+=EN= End of book. Generated by HELIPAD. Let your braille take off straight up!

@@ -253,6 +253,13 @@ the generator. Favorites are curated in `tools/generate.mjs`.
   (realityczech.org; site CC BY 4.0, COERLL listing CC BY-SA),
   see `licenses/reality-czech-NOTICE.md`. The book files are
   CC BY-SA 4.0 (ShareAlike); HELIPAD code remains MIT.
+- Wishlist course books (`el/hu/fi/is/he-book.*` downloads):
+  Greek/Hungarian/Finnish/Hebrew from Wikibooks (CC BY-SA; de 3.0,
+  en 4.0), Icelandic from Ylhýra (CC0, pinned commit). Named
+  commercial courses (Klik sta Ellinika, MagyarOK, Suomen mestari,
+  Íslenska fyrir alla, ulpan books) are not openly licensed and are
+  not included. See `licenses/wishlist-books-NOTICE.md`; shelf page
+  `learn/courses/books.html`.
 - Device test kit (`device-test.*` downloads): HELIPAD's own
   256-byte identity-table test pair + checklist, MIT like the code.
 

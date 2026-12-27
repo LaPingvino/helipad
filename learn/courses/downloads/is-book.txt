@@ -1,0 +1,587 @@
+=EN= Icelandic in braille
+=EN= A braille book from HELIPAD, for learning on the road.
+=IS= Halló! Velkomin í íslenskt blindraletur.
+
+=EN= Preface
+=EN= This is the Ylhyra introductory Icelandic course (seven A1 units), set in braille. Icelandic is in Icelandic braille grade 1 (is table; thorn is dots 1-2-4-6, eth is dots 1-5-6, accented vowels and ae and o-umlaut have their own cells). English explanations are in English braille, UEB grade 1. Switch markers: =IS= for Icelandic, =EN= for English. Honest scope: a starter covering the first part of A1, not a full course. Islenska fyrir alla is CC BY-NC-ND, which bars sharing a braille adaptation, and Icelandic Online has no reuse licence; both are permission requests.
+=EN= Attribution and licence: Source: Ylhyra course, https://www.ylhyra.is/course , content repository github.com/ylhyra/ylhyra_content pinned commit 9749e34e774ee9e1e1c43ac760fe4fc755968bd6, CC0 for Ylhyra own course articles and vocabulary. This braille edition is CC0.
+
+=EN= Contents
+=EN= page 4: Unit 01 01 How are you
+=EN= page 11: Unit 01 02 This that
+=EN= page 15: Unit 01 03 Good
+=EN= page 20: Unit 01 04 Ætla 1
+=EN= page 24: Unit 01 05 Greetings
+=EN= page 29: Unit 02 01 Ætla 2
+=EN= page 33: Unit 02 02 Yes
+=EN= page 37: Unit 02 03 Vita
+=EN= page 39: Unit 02 04 Kunna
+=EN= page 39: Unit 02 05 Hérna
+=EN= page 41: Unit 02 06 Búa
+=EN= page 42: Unit 03 01 Ordering food
+=EN= page 47: Unit 03 02 Difficult
+=EN= page 48: Unit 03 03 Langar
+=EN= page 50: Unit 03 04 Why?
+=EN= page 51: Unit 04 01 Introduction kona
+=EN= page 55: Unit 04 02 To own
+=EN= page 57: Unit 04 03 Future
+=EN= page 58: Unit 04 04 In an hour
+=EN= page 60: Unit 04 05 Mig
+=EN= page 61: Unit 05 01 The
+=EN= page 64: Unit 05 02 My 1
+=EN= page 64: Unit 05 03 My 2
+=EN= page 66: Unit 05 04 Was
+=EN= page 66: Unit 06 01 The neuter
+=EN= page 67: Unit 06 02 The feminine
+=EN= page 68: Unit 06 03 My feminine neuter
+=EN= page 70: Unit 07 01 Second case of the definite article
+
+
+=EN= Unit 01 01 How are you
+
+=IS= Vocabulary: hæ, hvað, þú, þú segir, hún, hún segir, allt, gott, en, Hvað segirðu gott?, En þú?, mamma, mamma mín, mamma þín, það, það er, líka
+=EN= Hi
+undefined A simple greeting in Icelandic is:
+=IS= Hæ. — Hi.
+=IS= "Hæ" is pronounced the same as the English "hi". The letter Æ/æ is pronounced like "eye", it is written as a blend of the letters "A" and "E". If you don't have an Icelandic keyboard you can write "Hae" instead of "Hæ".
+=EN= How are you?
+=EN= After greeting someone, you then ask them how they are:
+=IS= „Hvað segir þú gott?“ — How are you?
+=EN= The phrase literally means "What do you say that is good?".
+=EN= You can see several new things regarding pronunciation in this phrase:
+=IS= hv is always pronounced kv, meaning "hvað" is pronounced (kvað). The K sound in Icelandic has a slightly stronger outgoing breath of air (exhalation) than in English, if you place your hand in front of your mouth you should feel a short gust of wind coming out of your mouth after the K sound in "hvað", making a (k.
+=IS= The letter Ð/ð is a D with a line through it, and it makes the sound of the English word " th en". It's a very soft letter, it's often so soft that it disappears completely. Indeed, in the word "hvað" it is so soft that it just disappears. We now see that "hvað" is pronounced (k. If you don't have an Icelandic keyboard you can write "d" instead of "ð".
+=EN= G is sometimes a soft letter in Icelandic, in the word "segir" it makes the sound of “yes”. The word "segir" is therefore pronounced (seyir).
+=IS= Þ is a letter you've not seen before, it is unrelated to the letter P and only exists in Icelandic. It makes the same sound as in the English “thick”. If you don't have an Icelandic keyboard you can write "th" instead of "þ".
+=EN= Before a tt, you have to exhale a little bit. You can imagine a small h-sound having been added before the tt, and so "gott" is pronounced (go. If you place your hand in front of your mouth you should feel a short gust of wind coming out of your mouth. This short outgoing breath is extremely important, it can be impossible to understand you without it. For that reason, it is far better to exaggerate this sound significantly rather than not doing it enough.
+=IS= One thing you will often see in questions is that the verb and the word "you" are joined together, similar to if the words "are you" were merged to form "areyou". In Icelandic the words "segir þú" are merged together to form "segirðu". The reason Þ became a Ð here is that in certain situations Þ sounds like a Ð.
+=EN= We can then take our original phrase:
+=IS= „Hvað segir þú gott?“ — How are you?
+=EN= and turn it into:
+=IS= „Hvað segirðu gott?“ — How are you?
+=IS= Both mean the exact same thing, but it's far more common to write it as "segirðu".
+=IS= As mentioned above, the letter Ð is extremely soft, so soft that it often disappears, and in this phrase, both of the Ð's completely disappear. And so, the sentence "Hvað segirðu gott?" is pronounced (k{{h)va seyiru gott}}.
+=EN= I'm fine.
+=IS= There is only one possible response to the question "Hvað segirðu gott?" ("How are you?"), and that is a positive response:
+=EN= Allt gott. — All good; Everything good.
+=IS= Since "Hvað segirðu gott?" literally means "What do you say that is good?", the response "Allt gott" means that "Everything that I have to say is good".
+=EN= The pronunciation of the word "allt" is quite difficult. The double L here represents a breathy L sound, which is a whispery sort of L sound pronounced without using the voice. To pronounce it, you have to create turbulent airflow behind your premolar teeth (the teeth that are next to your canine teeth). To do so you should make the tip of your tongue touch the roof of your mouth. Lift your tongue slightly so it comes close to touching your premolar teeth as well. Now blow air out of your mouth, directing it around your premolar teeth.
+=EN= As before, the word "gott" is pronounced with a short outgoing breath before the tt: (go.
+=EN= After you've said how you're feeling, you throw the question back to the other person:
+=IS= En þú? — But you?; But what about you?
+=EN= The other person can now reply in the same manner as you, "Allt gott", or they can just reply with a shorter "Gott."
+=EN= Putting it all together, this is the conversation you will have a few thousand times in your life:
+=IS= you: Hæ.
+=IS= you: Hvað segirðu gott?
+=EN= me: Allt gott.
+=IS= me: En þú?
+=EN= you: Gott.
+=EN= And how is your mother doing?
+=IS= The way to say "your mom" is "mamma þín" ("mom your"):
+=IS= Hvað segir mamma þín gott? — How is your mother doing? ("What does your mom say that is good?")
+=EN= This is a friendly question asking about the well-being of your mother. The response is:
+=IS= Mamma mín segir allt gott. — My mother is doing well. ("My mom says everything good.")
+=IS= Notice that "þín" (your) and "mín" (my) look the same except for the first letter. You can alternatively respond:
+=IS= Hún segir allt gott. — She's doing well. ("She says everything good.")
+=IS= you: Hæ.
+=IS= you: Hvað segirðu gott?
+=EN= me: Allt gott.
+=IS= me: En þú?
+=EN= you: Gott.
+=IS= you: Hvað segir mamma þín gott?
+=IS= me: Hún segir allt gott.
+=IS= you: Það er gott.
+=IS= me: Já. En hvað segir mamma þín gott?
+=IS= you: Mamma mín segir líka allt gott.
+=IS= me: Það er gott.
+=EN= Recommendations
+=EN= Practice saying "How are you?" and responding to yourself until you can do so without hesitating.
+=EN= Have a look at the explanatory page about the Icelandic alphabet.
+
+
+=EN= Unit 01 02 This that
+
+=IS= Vocabulary: Hvað er þetta?, það, þetta, Þetta er gott., Það er gott., mjög, líka, mjög gott, Það er líka gott., Þetta er mjög gott., Það er gott veður., Það er gott að heyra., Þetta kaffi er gott., Er þetta kaffi gott?
+=EN= This & that
+=EN= When describing things and events, the most common words you'll use are:
+=IS= það (*it; that*)
+=IS= þetta (*this*)
+=EN= "This" points to things that are close to you and "that" points to things that are more distant.
+=IS= Það er gott. (*That's good.*) – Could be used to describe your opinion of some news you just heard.
+=IS= Þetta er gott. (*This is good.*) – Could be used to describe your opinion of the food you're eating.
+=EN= Pronunciation
+=EN= When these words are emphasized, their pronunciation follows the normal pronunciation rules:
+=IS= The letter Ð is a very soft letter and it often disappears. "Það" is pronounced as (þaa) with a very long A.
+=IS= Before a double T, you have to breathe out (exhale) a little bit before the T. "Þetta" is pronounced as {{p|þeta}}.
+=EN= However, if they *aren't* emphasized, their pronunciation becomes extremely slurred. This applies to most common words in Icelandic such as *here*, *she*, and *not*.
+=IS= When "það" isn't emphasized, it's pronounced as . The letter Þ has a tendency to become softer at the beginning of certain common words (in particular when they aren't emphasized), often turning into an Ð sound, an H sound, or completely disappearing. Þ and Ð are already very similar sounds, the difference is that Ð is pronounced with the voice.
+=IS= When "þetta" isn't emphasized, it's pronounced as . As above, the letter Þ has a tendency to become softer and in this case it has completely disappeared. But notice that the breathiness (exhalation) before the double T also disappeared. When a word is emphasized, the breathiness is absolutely vital — without it you won't be understood. But, when a word *isn't* emphasized, the breathiness isn't of any importance and it should be skipped when pronouncing the most common words.
+=EN= See how the pronunciation changes depending on which word you emphasize:
+=IS= Er **þetta** gott? {{p|er þeta got}} (*Is **this** good?*)
+=IS= Er þetta **gott**? {{p|er edda got}} (*Is this **good**?*)
+=EN= Native speakers are not aware that these words are pronounced differently, instead they simply perceive them as the same word. They will however not understand you particularly well if you use the wrong pronunciation.
+=IS= Both "það" and "þetta" are in the neuter form. When pointing to things and the pronoun you're using is not directly next to the word it describes, the neuter form is used even though the word being described isn't neuter.
+
+
+=EN= Unit 01 03 Good
+
+=IS= Vocabulary: ég, þú, ég er, þú ert, hann er, Hann er góður., Hann er góður í íslensku., hún er, Hún er góð., Er hún góð í íslensku?, það er, Það er gott., íslenska, í, Hann er ekki góður í íslensku., Mamma mín er mjög góð í íslensku.
+=EN= I
+=IS= "Ég" means "I".
+=IS= The letter É is pronounced . It is not a single sound but two, being pronounced like "yeah" in English.
+=IS= The letter G in the word "ég" is a soft G sound. The soft G sound is often so soft that it completely disappears, and that is the case for the word "ég". You do not pronounce the "g" in "ég" at all, you just pronounce it as (é).
+=EN= I am
+=IS= "Ég er" means "I am". The letter R is pronounced by tapping the roof of your mouth once quickly with the tongue, like the American pronunciation of autumn or better.
+=IS= Remember that "ég" is just pronounced (é).
+=EN= Good
+=EN= Like all other adjectives, the word "good" changes its form depending on the gender of the person or word it's describing. There are three grammatical genders in Icelandic: he (masculine), she (feminine), and it (neuter).
+=IS= Hann er góður. = He is good.
+=IS= Hún er góð. = She is good.
+=IS= Það er gott. = It is good.
+=IS= The letter Ó is pronounced , like in the English "goal". Ó is pronounced as a sequence of two sounds: "oú". In both "góð" and "góður" it's a long sound, and it's better to exaggerate the length of long sounds rather than making them too short.
+=EN= If you're male, you use the masculine form and say:
+=IS= Ég er góður í íslensku. = I am good at Icelandic ("I am good in Icelandic"); I know Icelandic well.
+=EN= If you're female, you use the feminine form and say:
+=IS= Ég er góð í íslensku.
+=IS= Remember that "ég" is just pronounced (é). "Ég er góð" is therefore pronounced (é er goooúð).
+=IS= In the last chapter, you saw the phrase "Hvað segirðu gott?". The word "good" doesn't refer to a particular person or a particular word, so by default we use the neuter form "gott" to refer to a vague "it/that".
+=EN= Notice which form of the word "good" is used in the following conversation:
+=IS= you: Hvað segirðu gott?
+=IS= me: Allt gott. En þú?
+=EN= you: Allt gott.
+=IS= you: Ert þú góður í íslensku?
+=IS= me: Já. Ég er mjög góður í íslensku.
+=IS= you: Það er gott.
+=IS= you: Er mamma þín líka góð í íslensku?
+=IS= me: Já, hún er líka mjög góð í íslensku.
+=EN= You are
+=IS= Þú ert góður í íslensku. = You are good at Icelandic. ("You are good in Icelandic.")
+=EN= Do note:
+=IS= Þ is pronounced like "thick".
+=IS= Ú is pronounced like "food".
+=EN= The R in "ert" is pronounced differently from the R in "er". The R in "ert" is a breathy R . It may sound more similar to an S than an R at first, but it is an R sound. To pronounce it, do the following: Start with the r sound in the American red. Keep your tongue in that position. Then blow air over the tip of your tongue.
+=EN= Notice how the form of the word "is" changes:
+=IS= ég er = I am
+=IS= þú ert = you are
+=IS= hún er = she is
+=EN= Very
+=IS= "Mjög" means "very". Like with the word "ég", the letter G in "mjög" is a soft G that isn't pronounced at all.
+=IS= The letter Ö is pronounced similarly to the English bird or nurse, but you do have to make your mouth circle-shaped and you have to pronounce it in the front of your mouth. In the word "mjög" it's a very long sound, and you should exaggerate its length. Since the G is silent, you can imagine it being written (mjööö).
+=IS= Practice pronouncing the following by exaggerating the length of "mjög" and "góð":
+=IS= Ég er mjög góð í íslensku. (é er mjuööö goooúð í íslensku)
+=IS= you: Er þetta gott?
+=IS= me: Já, þetta er mjög gott.
+=IS= you: Ert þú góður í íslensku?
+=IS= me: Já, ég er mjög góður í íslensku.
+=EN= Recommendations
+=IS= Listen to the song Það er gott að elska ("It is good to love") by Bubbi, see the lyrics here. Focus only on the words used in the chorus.
+
+
+=EN= Unit 01 04 Ætla 1
+
+=IS= Vocabulary: mikið, mjög mikið, að drekka, Ég ætla ekki að læra í dag., að koma, Ég ætla að koma til Íslands í apríl., Hljómar vel.
+undefined I am going to do it
+=IS= "Ég ætla" means "I intend to, I am going to, I plan to". This is a particularly useful word since in most interactions with other people you discuss what you're going to do today, this evening, or this week.
+=IS= You may remember that in the pronunciation of the word "gott" (good) you have to exhale a little bit before the tt so that the word sounds like (go. That doesn't only happen before a tt, it also happens before a tl, meaning that the word "ætla" is pronounced (æ. If you place your hand in front of your mouth you should feel a short gust of wind coming out of your mouth. This short outgoing breath is extremely important, it can be impossible to understand you without it. For that reason, it is far better to exaggerate this sound significantly rather than not doing it enough.
+=IS= The verb that comes after "ætla" is in the basic default state (infinitive), including the infinitive marker "að" (*to*), same as in English:
+=IS= Ég ætla að borða hamborgara. = I plan to eat a hamburger, I intend to eat a hamburger.
+=IS= Ég ætla að læra íslensku. = I plan to learn Icelandic, I intend to learn Icelandic.
+=EN= Today
+=IS= "Í dag" means "today". The G in "dag" is a soft G, it's so soft that you should just skip it entirely like with the "g" in "ég". It can however appear as a soft throaty G if it's at the end of a sentence.
+=IS= you: Hæ.
+=IS= you: Hvað ætlar þú að gera í dag?
+=IS= me: Ég ætla bara að læra í dag.
+=IS= you: Hvað ætlar þú að læra?
+=IS= me: Íslensku.
+=IS= you: Ókei.
+=IS= you: Ætlar þú að borða í dag?
+=IS= me: Já, ég ætla að borða í dag.
+=IS= you: Hvað ætlar þú að borða?
+=IS= me: Ég ætla að borða hamborgara.
+=IS= you: Hvað ætlar mamma þín að borða í dag?
+=IS= me: Hún ætlar líka að borða hamborgara.
+=IS= you: Ah, ókei.
+=IS= you: Hvað segir hún gott?
+=IS= me: Hún segir allt gott.
+=IS= you: Er hún góð í íslensku?
+=IS= me: Já, hún er mjög góð í íslensku.
+=IS= me: Ert þú góður í íslensku?
+=IS= you: Nei, ég er ekki góður í íslensku.
+=IS= me: Ætlar þú að læra íslensku?
+=IS= you: Já, en ekki í dag.
+=EN= Sounds good
+=IS= When someone tells you their plans, a good way to answer is with "Hljómar vel" ("Sounds good"). Notice that the phrase is literally "sounds well" (using "vel") but not "sounds good" (which would use "gott").
+=IS= The letters "hl" in "hljómar" represent only a single sound: the breathy L. There's no "H" sound in this word. The breathy L is the sound you recognize from the word "allt". The word "hljómar" starts with that sound and the word "vel" ends with that sound (because L sounds become breathy L sounds at the end of a sentence).
+=IS= you: Hvað ætlar þú að gera í dag?
+=IS= me: Ég ætla bara að læra.
+=IS= you: Hljómar vel.
+=IS= me: En þú?
+=IS= you: Ég ætla bara að borða.
+=IS= me: Hljómar mjög vel.
+
+
+=EN= Unit 01 05 Greetings
+
+=IS= Vocabulary: sæll, sæl, hæ, halló, góðan daginn, Hvað segirðu gott?
+=EN= Greetings
+=IS= Hæ
+=IS= "Hæ" (hi) is a common, casual greeting. Saying it twice ("hæ hæ") is also quite popular, it means the same thing but shows that you are cheerful.
+=IS= Halló
+=IS= "Halló" (hello) is used in the same situations as the English "hello", including when answering the telephone. The double L is pronounced like a normal L since it's borrowed from a foreign language. It's a loan word from Danish.
+=IS= Góðan daginn
+=IS= "Góðan daginn" means "Good day to you". You use this greeting from morning until 6 PM (or 18:00), after that it's evening and you have to switch to "Good evening to you". You use this greeting when:
+=EN= you first meet your family member, friend, or coworker early in the morning
+=EN= when you meet a stranger on the street (from morning until 6 PM)
+=IS= when greeting or addressing employees when you're a client (such as at the store, the café, the bank), including when calling a company on the phone
+=IS= "Góðan" is the word "góður", just in a different case. At this point in time you should not think about why this particular phrase uses a different word form, The reason why this phrase uses unexpected grammatical forms ("góður" uses the accusative case (the second case) and "dagur" has a definite article) is that the phrase is short for "I hope that you have the day good". you should just memorize it as a phrase.
+=EN= Notes on pronunciation:
+=IS= The Ð in "góðan" is so soft you can just skip it.
+=EN= The G in "daginn" makes the sound of J.
+=IS= The phrase is pronounced (góan dayin).
+=IS= Sæll
+=IS= " Sæll " is one of the most common ways to greet someone. The word itself means "happy" or "content", the implied meaning is "I wish you happiness / good fortune". Although it is a relatively formal greeting, it's used both between good friends and in a professional setting. You should use it when meeting your friend, when writing an email, and when addressing the prime minister. This greeting only works if you're in a situation where you already know something about the other person, if you don't know anything about them (such as when greeting a customer, or when writing an email to an organization) you should use "Góðan daginn".
+=IS= "Sæll" is an adjective, and therefore it changes its form depending on who it's describing. If you're greeting a man you say "Sæll" and if you're greeting a woman you say "Sæl". There's yet another form you need to use when addressing a group of people, but that's a topic for another time.
+=EN= Notes on pronunciation:
+=IS= "Sæll" is pronounced quickly (the æ is short because it's followed by two consonant letters). The double L is a clicky double L, meaning that you first pronounce a D sound and then a breathy L sound.
+=IS= The æ in "sæl" is long (it's only followed by one consonant). Although the L in "sæl" is a normal L, several sounds lose their voice at the ends of sentences, so "Sæl!" is pronounced with a breathy L.
+=EN= When to use which greeting
+=EN= To summarize the above:
+=IS= If you're seeing a good friend, use "Hæ" or "Sæll".
+=IS= If you're seeing a good friend early in the morning, use "Góðan daginn".
+=IS= If you're writing an email to someone you know something about, use "Sæll".
+=IS= If you're writing an email to someone you know nothing about, use "Góðan daginn".
+=IS= If you're speaking to a waiter at the coffee shop, use "Góðan daginn".
+=IS= If you see a random person on the street, use "Góðan daginn".
+=IS= If you see someone you personally know on the street, use "Hæ" or "Sæll".
+=IS= If you're answering the phone, use "Halló".
+
+
+=EN= Unit 02 01 Ætla 2
+
+=IS= Vocabulary: hvenær, hvar, hvað, þú ætlar, hann ætlar, Ætlar hann að koma?, Hvað ætlar að gera í dag?, Ætlar að koma til Íslands?, Ætlar að læra íslensku?, Hvenær ætlar að koma?, Ætlar að vera á hóteli?, Hvar ætlar að vera?, Hvað ætlar að borða?, Hvenær ætlar að borða?, Hvenær ætlar að koma?, Hvað ætlar að gera á Íslandi?
+=EN= You are going to
+=EN= When?
+=IS= "Hvenær" means "when?". Remember that "hv" is always pronounced "kv". There is one additional exception that only applies to the word "hvenær" that is fairly annoying for students: The letter "æ" in the word isn't fully pronounced, instead it is pronounced as an "a". "Hvenær" is pronounced (k.
+=IS= you: Hæ. Hvað segirðu gott?
+=EN= me: Allt gott.
+=IS= you: Ert þú á Íslandi?
+=IS= me: Nei, ég er ekki á Íslandi, ég er í Ameríku.
+=IS= you: Hvenær ætlarðu að koma til Íslands?
+=IS= me: Ég ætla að koma til Íslands í janúar.
+=IS= you: Frábært!
+=IS= "Ísland" means "Iceland", but in the above text we used "Íslandi" and "Íslands". The reason is that Icelandic words change their form depending on what is happening to them, like how the English word "he" changes to "him" depending on the word's purpose in the sentence. These forms are known as cases and there are four of them in Icelandic. You can click here to see all the forms the word "Ísland" can have. You should not study the cases for now, you just need to be aware of the reason why the words change their form.
+=IS= The prepositions "í" (in) and "á" (on) are used to say you're in a place. You are on Iceland and on Spain, but you're in America and in France (see the article í vs. á for a longer list). There is no rule behind which one you should use, the only thing that matters is whether native speakers feel like they're in or on something. Therefore, you as a language learner just need to remember each one individually.
+=EN= Disappearing sounds
+=IS= The sentence "Ætlarðu að koma?" is pronounced {{p|ætlar a koma}}. The "-ðu" part (which is just the word "þú" which has become affixed to the verb) is still a part of the sentence even though it isn't pronounced here. Native speakers do not notice that there's anything missing as the brain fills in the gaps. There are two things that have happened here:
+=IS= Ð is such a soft letter that it has a tendency to disappear. When "-ðu" is suffixed to a verb, the ð is never pronounced. Note that in cases like *farð + þú = farðu*, where the suffix is only "-u", the ð is pronounced. "Ætlarðu" is pronounced {{p|ætlaru}}.
+=IS= When a word ends in a vowel that doesn't have an accent mark (a, e, i, o, u, ö) and the next word starts in a vowel, the first vowel disappears (read further here). In "Ætlarðu að koma?", the "a" completely overshadows the "u" and the "u" isn't pronounced at all. After removing the ð's (which are too soft) and the "u", we're left with {{p|ætlar a koma}}.
+
+
+=EN= Unit 02 02 Yes
+
+=IS= Vocabulary: já, jú, nei, já já, nei nei, Ha?, á eftir, „Er þetta kaffi gott?“ „Já.“, „Er þetta kaffi ekki gott?“ „Jú.“, „Ætlar að koma?“ „Já, ég ætla að koma.“, „Ætlar ekki að koma?“ „Jú, ég ætla að koma.“, „Ætlar ekki að koma?“ „Nei, ég ætla ekki að koma.“, „Þetta er gott, er það ekki?“ „Jú.”, Já, takk., Nei, takk.
+=EN= Yes
+=EN= There are two ways to say "yes" in Icelandic:
+=IS= When answering "yes" to a question, you use `já`.
+=IS= When answering "yes" to a negative question, you use `jú`.
+=IS= "Jú" is used any time a question includes the word "ekki". This is comparable to the English "Yea it is!" or "Yuh huh!" which are used when someone expresses doubt.
+=EN= Example:
+=IS= Er þetta góður hamborgari? Já.
+=IS= Er þetta ekki góður hamborgari? Jú.
+=EN= There's only one "no":
+=IS= Er þetta góður hamborgari? Nei.
+=IS= Er þetta ekki góður hamborgari? Nei.
+=EN= Yeah sure
+=IS= You can duplicate the words to be more casual. "Já já" means "yeah sure" like you're less committed to the answer. This lack of commitment can be used to show politeness, like you're saying "sure no problem".
+=IS= já já = yeah sure (more casual than just "já")
+=IS= jú jú = yeah sure (responding to a negative question, more casual than just "jú")
+=EN= nei nei = nah (more casual than just "nei")
+=IS= 1|Er þetta gott?
+=IS= 2|Já já, þetta er ágætt.
+=IS= 1|Er þetta ekki gott?
+=IS= 2|Jú jú, þetta er ágætt.
+=IS= 1|Ætlar þú að koma á eftir?
+=IS= 2|Nei, ég ætla ekki að koma á eftir.
+=EN= What did you just say?
+=EN= Ha? is equivalent to the English "Huh?" or "Hm?" but is used way more than in English. It means “What did you just say?”, but it's not rude at all. You say "`ha?`" when:
+=EN= You didn’t hear what the other person said
+=EN= You just can’t believe what the other person said
+=EN= The manner in which it is said is a bit harsh, and therefore many students feel that it sounds aggressive or rude. That's not the case at all, "ha?" is a very normal word and is not rude at all. It is used both between friends and in professional settings.
+=EN= Remember that you don't say "Could you repeat that?" or "Would you mind talking a bit slower?", you just say "Ha?".
+=EN= Recommendations
+=IS= Listen to the 1992 Eurovision song Nei eða já (lyrics). The only parts of the lyrics you should focus on are "Nei eða já" (No or yes).
+
+
+=EN= Unit 02 03 Vita
+
+=IS= Vocabulary: ég veit, hann veit, Ég veit það ekki., Já∆ ég veit., Ég veit ekki hvar hann er., Hvernig veit hann það?, Ég veit ekki hvað þetta er., Veit mamma þín það?, Hún veit hvar ég er., ekki alveg, Ég veit það ekki alveg.
+=IS= Ég veit
+=IS= "Ég veit" means "I know", but it refers only to knowing facts. It is important to remember not to use this word when saying that you know a person or that you know a language.
+=EN= ---
+=EN= The way to say "I don't know" is:
+=IS= Ég veit það ekki. — I don't know.
+=IS= The literal meaning is "I don't know that". Be careful not to forget the word "það" in "Ég veit það ekki".
+=IS= A note regarding the pronunciation of "Ég veit það ekki":
+=IS= The letter é is pronounced "je".
+=IS= The g in "ég" is not pronounced. "Ég" is just pronounced "é".
+=IS= The letter cluster ei is always pronounced "eí". It's good to overexaggerate your í sound in "veit".
+=EN= The "ei" in "veit" is a very long sound. It's better to overexaggerate the length of long sounds.
+=IS= The ð in "það" disappears.
+=EN= Before a double k, you have to breathe out a little bit. "Ekki" is pronounced (e.
+
+
+=EN= Unit 02 04 Kunna
+
+=IS= Vocabulary: ég kann, Ég kann ensku., Bara smá., Ég kann s*má* íslensku., Ég kann ekki íslensku., Ég kann að gera það., Hann er ekki góður í ensku., Kann hann að elda?, Ég kann ekki að syngja., Ekki ennþá.
+=IS= Ég kann
+=IS= While "ég veit" refers only to knowing facts, "ég kann" refers to knowing how to do something. That includes knowing how to cook, knowing a language, and knowing guitar.
+=IS= Ég kann ekki ensku. — I don't know English.
+=IS= Ég kann að elda. — I know how to cook.
+
+
+=EN= Unit 02 05 Hérna
+
+=EN= Vocabulary:
+=EN= Here
+=IS= There are two almost identical words that mean "here", they are "hérna" and "hér". "Hérna" and "hér" are synonymous, but "hérna" is more commonly used.
+=IS= The H in "hérna" is not a normal H sound, instead it has a sound similar to the English "hue". This sound is created not in the throat but with a constriction in the back of the roof of your mouth. This sound appears when H is followed by a J or É.
+=IS= Remember that "rn" is pronounced "dn", so "hérna" is pronounced (hédna).
+=IS= Hvað ert þú að gera hérna? = What are you doing here?
+=EN= Uhm...
+=IS= "Hérna" is not only used to mean "here" – it also serves as a filler word like the English "uhh", "uhm", "like...". It shows that you're pausing to think while speaking. It is an extremely common filler word, if you listen to radio talk shows you may hear it in every single sentence. It is so common that Icelanders barely even notice the word. For that reason, you should try to switch from saying "uhh" when you hesitate speaking, to saying "hérna". It can appear almost anywhere you hesitate in a sentence while your brain is looking for words.
+=IS= Hvað ætlar þú, hérna, að gera í dag? = What are you, uhh, going to do today?
+=IS= Hérna, hvað ætlar þú að gera í dag? = Uhh so, what are you going to do today?
+=IS= Ég, hérna, ætla að borða, hérna, hamborgara. = I am, uhh, going to eat a, uhh, hamburger.
+
+
+=EN= Unit 02 06 Búa
+
+=IS= Vocabulary: hérna, að búa, ég bý, Ég bý á Íslandi., Ég bý í Reykjavík., Það er gott að búa á Íslandi., Er gott að búa í Reykjavík?, Hvar ætlarðu að búa?, Ég bý einn., Ég bý hérna., Ég bý ekki hérna., Ég ætla ekki að vera lengi., Ætlar þú að vera lengi á Íslandi?
+=EN= I live here
+=IS= "Að búa" means "to live somewhere, to reside". As is common with many verbs, the main vowel changes to something else in other verb forms. Here, the "ú" has turned into an "ý".
+=IS= að búa = to live somewhere, to reside
+=IS= ég bý = I live somewhere, I reside
+=IS= The letter ý makes the exact same sound as the letter í. Similarly, the letter y makes the exact same sound as the letter i. Y and Ý are only retained for historical reasons.
+
+
+=EN= Unit 03 01 Ordering food
+
+=IS= Vocabulary: Takk., Takk fyrir., Nei takk., Já takk., að fá, ég hef fengið, ég get, ég get fengið, Get ég fengið hamborgara?, Get ég fengið kaffi?, meira, fleira, aðeins meira, Get ég fengið að*eins meira kaffi*?, Eitthvað fleira?, þúsund krónur, gjörðu svo vel
+=EN= Ordering food
+=EN= Thanks
+=EN= When interacting with anyone in the service industry, or when your friend has invited you over for dinner, you should add in as many tiny "thanks" as you can. The phrases that matter are:
+=IS= Já takk. — Yes please. ("Yes thanks.")
+=EN= Nei takk. — No thank you.
+=EN= Takk fyrir. — Thank you. ("Thanks for [...]")
+=IS= You should *never* reply with just "Já" when you are offered something, as it comes off as rude. You must always use "Já takk".
+=EN= While using "takk" (*thanks*) by itself is fine, it's much better to say "takk fyrir" (*thank you*) Literally "thanks for [...]" as it is more sincere.
+=EN= Asking for coffee
+=EN= To ask for coffee, you say:
+=IS= Get ég fengið kaffi? — Can I get coffee?
+=EN= A few important things:
+=IS= "Ég get" means "I can". The G makes the sound of a hard G in the roof of the mouth . It's not pronounced in the throat like a normal G, instead the most backwards part of your tongue has to touch the roof of your mouth. It is very similar to the English sound skew. It can be helpful to imagine a small English "Y" coming after the G: {{p|get}}
+=IS= "Ég hef *fengið*" means "I have *gotten*". It is the past participle of "að fá" (*to get*). It always appears after a "að hafa" (like in English) or "að geta". You do not need to know the details of this for now. The letter cluster "NG" causes the vowel that comes before it to change, changing "e" into an "ei" (which itself is pronounced ). The N in NG is pronounced (like in English) with the back of the tongue in the roof of the mouth but not with the tip of the tongue. Additionally, the G sound is pronounced in the roof of the mouth like above. The pronunciation is thus {{p|feíngið}}.
+=EN= Here you go
+=IS= "Gjörðu svo vel" is used to mean "here you go" (said when handing an item to somebody) and sometimes by store clerks to say "Next, please" ("Næsti, gjörðu svo vel"). You should study this as a phrase but you shouldn't try to learn the words in it, as it uses a word form that doesn't exist in modern Icelandic. "Gjörðu" is no longer used, modern Icelandic uses "gerðu". This is the imperative form of *to do*. The phrase means "Do so well".
+=IS= The pronunciation of this phrase is quite slurred, it's pronounced (gjössovel).
+=EN= How good do you have to be to order in Icelandic?
+=EN= It may seem like a great opportunity to practice your Icelandic skills when at a restaurant, but that's not the case. Ordering food requires considerable fluency and near-perfect listening skills.
+=EN= To temper your expectations: You should really not attempt to order in Icelandic until you've more or less reached a B2 level, which takes at least two years of study.
+=EN= This can be quite disappointing to learners, but you do have to limit your expectations when it comes to real-life interactions with strangers. Very few people have experience listening to people who are at an A1–A2 level. Even those who are trying their best to be patient will eventually choose the path of least resistance and switch to English if it's unclear how well you've understood them. Waiters are under significant pressure at work and simply don't have the time to be patient. If you hesitate for even a second or if your pronunciation isn't crystal clear, people will switch to English and will keep on responding to you in English even if you continue to speak Icelandic to them.
+
+
+=EN= Unit 03 02 Difficult
+
+=IS= Vocabulary: Það er erfitt., Hún er frekar góð í íslensku.
+=EN= Easy
+=EN= This chapter focuses on the terms *easy* and *difficult*.
+=IS= "Auðvelt" (*easy*) is pronounced like so:
+=IS= The letter cluster "au" always represents the sound (öí), you start with the Ö sound and end with the Í sound.
+=EN= The L is not a normal L, but instead a breathy L.
+=IS= In the word "erfitt" (*difficult*), the F is pronounced like a V. F is pronounced like a V when it appears in the middle of a (non-compound) word. Except when the term is a foreign loan word like "sófi" (*a sofa*).
+
+
+=EN= Unit 03 03 Langar
+
+=IS= Vocabulary: mig langar, þig langar, M*ig* l*angar* að koma., M*ig* l*angar* að fara til Íslands., Langar þig að koma?, Mig langar mjög mikið að fara., Hvað langar þig að gera í dag?, Mig langar að búa hérna., Mig langar að kunna íslensku.
+=EN= Desires
+=EN= "Mig langar" means "I want / I yearn for" and by itself most often describes what you want to do. It is a slightly sentimental way of describing your desires and is related to the English phrase "I long for".
+=IS= In the same way that the English word "she" turns into "her" depending on what's happening to it in the sentence, the word "ég" (*I*) turns into "mig" (*me*) depending on context. "Ég" is the nominative case (the first case) and "mig" is the accusative case (the second case).
+=IS= The grammar of "mig langar" is fairly confusing – it's "**me** wants" instead of "**I** want". The reason behind it The reason is that "að langa" is an impersonal verb. is not important right now.
+=IS= The accusative case (the second case) of "þú" (*you*) is "þig", so "you want" is "þig langar".
+
+
+=EN= Unit 03 04 Why?
+
+=IS= Vocabulary: Af hverju?, Af hverju ekki?, af því að, Af hverju langar þig ekki að fara?, Af því að það er gaman., svona, Af hverju er þetta svona erfitt?, Af því að það er kalt., Af því að það er of auðvelt.
+=EN= Why?
+=IS= "Af hverju?" means "why?". Word-by-word the translation is "Of what [reason]?" "Hverju" is the dative case (the third case) of "hvað" (*what*). It has an extremely slurred pronunciation and is in most cases pronounced {{p|akkuru}}.
+=IS= "Af því að" means "because". Word-by-word the translation is "Of that [reason] that". "Því" is the dative case (the third case) of "það". The letter V in "því" is usually not pronounced, This almost never happens in other words. and even the F and the Ð are quite soft in this phrase so they also disappear. Ð always has a tendency to disappear; F disappears only because the Þ next to it overshadows it. The pronunciation is therefore .
+
+
+=EN= Unit 04 01 Introduction kona
+
+=IS= Vocabulary: íslenska, enska, pítsa, Ég kann íslensku., hér er enska - um ensku, Ég kann ekki ensku., Ég ætla að borða pítsu í kvöld., Langar þig að læra ensku?, hér er súpa - um súpu, að panta, Ég ætla að panta pítsu., Ég ætla ekki að elda súpu.
+=EN= Introduction to cases
+=EN= Nouns, adjectives, and pronouns change their form depending on what's happening to them in a sentence. There are four such **cases** in Icelandic. In this chapter we'll have a look at the nominative and accusative cases of one common pattern – the "mamma" pattern.
+=EN= The **nominative case** (the first case) Known as *nefnifall*. is used when the word is the main word in the sentence It's the *subject* of the sentence – the word that is doing something. or when we're describing something as *being*.
+=IS= The **accusative case** (the second case) Known as *þolfall*. indicates that the word is having something done to it. As a general rule, you should use this case if there's a verb that describes what's happening to it. A major exception is that "to be" causes the nominative case.
+=EN= Comparing the above to English: In the sentence "*she* took *her*", both "she" and "her" are the same word but have different forms to indicate what is happening to it. "She" is the subject of the sentence and would therefore use the Icelandic nominative case, while "her" is the object of the sentence and would use the Icelandic accusative case in this context.
+=EN= This website uses the terms *first*, *second* and so on for simplicity's sake since the four cases are always shown in the same order. All other resources use the actual grammatical terms of the cases.
+=EN= The "mamma" pattern
+=EN= There are about basic declension patterns for nouns, out of which five patterns are the most important.
+=IS= When studying the cases you always have to use helper words to force the word into the correct case. "Hér er" (meaning *here is*) forces a word into the nominative case, and "um" (meaning *about*) forces a word into the accusative case.
+=EN= The nominative and accusative cases of "kona" (a woman) are: [Click here]( to see the full table for "kona".
+=IS= hér er kon**a**, um kon**u**
+=IS= All feminine nouns that end in "-a" (such as "mamma") However, mamma includes a sound change: hér er mamma, um m**ö**mmu. follow this pattern. Other examples are:
+=IS= hér er píts**a**, um píts**u**
+=IS= hér er íslensk**a**, um íslensk**u**
+=EN= Examples of usage:
+=IS= Pítsa er góð. (*Pizza is good*. ) – We use the nominative case since it's the main word of the sentence.
+=IS= Ég borða pítsu. (*I eat pizza.*) – The verb "að borða" describes what is happening to the pizza. The pizza is the object of the sentence.
+=IS= Íslenska er falleg. (*Icelandic is beautiful.*) – Nominative case since it's the main word.
+=IS= Ég kann íslensku. (*I know Icelandic.*) – It's the object of the sentence and the verb "að kunna" applies to it.
+=IS= Ég á konu. (*I have a wife.*) – Kona is the object of the sentence and the verb "að eiga" applies to it.
+
+
+=EN= Unit 04 02 To own
+
+=IS= Vocabulary: að eiga, ég á, Ég á fjölskyldu., Hann á fjölskyldu á Íslandi., Ég á konu., hér er sími - um síma, hér er hamborgari - um hamborgara, Ég á ekki síma., Það tekur tíma., kafli, Ég ætla bara að lesa einn kafla í dag., poki, fótbolti, Er hann góður í fótbolta?
+=EN= To own
+=IS= "Að eiga" means "to own". It is also used to mean "to have" as in "I have a family". It is an irregular verb that changes significantly, being "ég **á**" (*I own*) in the first person. Remember that "á" is also a preposition meaning "on; onto".
+=IS= Like most verbs, "að eiga" causes the accusative case (the second case).
+=EN= The "pabbi" declension pattern
+=EN= The nominative and accusative cases of "pabbi" (*dad*) are:
+=IS= hér er pabb**i**, um pabb**a**
+=IS= This is a common pattern for masculine nouns. Remember that "hér er" and "um" are helper words used to force the word into the correct case.
+=EN= Examples:
+=IS= Hann á pabb**a**. (*He has a dad.*) – Pabbi is the object of the verb "að eiga".
+=IS= Þetta er hamborgar**i**. (*This is a hamburger.*) – The nominative case is used with "to be".
+=IS= Ég ætla að borða hamborgar**a**. (*I'm going to eat a hamburger.*) – It is the object of the verb "að borða".
+
+
+=EN= Unit 04 03 Future
+
+=IS= Vocabulary: að koma, ég kem, Ég kem á morgun., Ég kem í kvöld., Ég geri það á morgun., Ég kem ekki á eftir., Ég veit ekki hvenær ég kem heim.
+=EN= Future
+=EN= To discuss future events, you just use the normal present tense. It will be obvious from context that you're talking about the future. Instead of saying "I **will** not come", you just say "I come not".
+=IS= "Að koma" means "to come" and "ég kem" means "I come". The K in *koma* is a normal K while the K in *kem* is a K in the roof of the mouth . The sound is pronounced by having the most backwards part of your tongue touch the roof of your mouth, and is close to the sound in the English word cute. This sound always appears if an E follows a K.
+
+
+=EN= Unit 04 04 In an hour
+
+=IS= Vocabulary: hér er einn tími - um einn tíma, Ég ætla að vera hérna í einn tíma., ég kem, Ég kem eftir einn tíma., hér er ein vika - um eina viku, í eina viku, eftir eina viku, Ég ætla á vera á Íslandi í eina viku., Ég kem til Íslands eftir eina viku., Það tekur eina viku.
+=EN= In an hour
+=IS= Discussing durations of time such as "in a week" and "for a week" is something that greatly confuses students since the prepositions used don't match up with the ones used in English. "Í eina viku" does not mean "in one week", it means "for one week".
+=IS= í einn tíma — for one hour
+=IS= eftir einn tíma — in one hour
+=EN= Both of these phrases use the accusative case (the second case).
+=IS= Be aware that the "einn" is pronounced and that the final "n" is not pronounced with the voice, instead you just place your tongue into the position of an "n" without making a sound. This sound only shows up when "nn" comes after an í or an ú sound (remember that ei is pronounced ); the tongue is so close to the roof of the mouth in those sounds that it's easier to make a sound than an "n" sound.
+=EN= The numbers from one to four all change their form depending on case and gender. The nominative and accusative cases for the masculine and feminine are:
+=IS= hér er **einn** tími, um **einn** tíma
+=IS= hér er **ein** vika, um **eina** viku
+=EN= The "ei" in "einn" is pronounced quickly because it is followed by two or more consonants. The "ei" in "ein" is a long sound because it is followed by one or fewer consonants.
+
+
+=EN= Unit 04 05 Mig
+
+=IS= Vocabulary: hér er ég - um mig, hér ert þú - um þig, að tala, Ég er ekki að tala um þig., að tala við einhvern, Ég tala við þig á eftir., Auðvitað langar mig að tala við þig., Ég veit næstum því allt um þig., Ég skil þig., Stundum skil ég þig ekki., hér er hún - um hana, hér er hann - um hann, hér er það - um það, að hitta, Ertu að tala um hann?, Ætlar að tala við hann?, Langar þig að hitta hana?, Hana langar að hitta þig.
+=EN= Accusative case of the personal pronouns
+=EN= The nominative and accusative cases of the personal pronouns are:
+=IS= hér er ég, um mig (*I*)
+=IS= hér ert þú, um þig (*you*)
+=IS= hér er hann, um hann (*he*)
+=IS= hér er hún, um hana (*she*)
+=IS= hér er það, um það (*it*)
+=IS= You already recognize the accusative case from "mig langar" and "þig langar", the only new form here is the form "um hana".
+
+
+=EN= Unit 05 01 The
+
+=IS= Vocabulary: dagur, dagurinn, maður, maðurinn, matur, maturinn, Maturinn er tilbúinn., köttur, kötturinn, hamborgari, hamborgarinn, skóli, skólinn, Skólinn byrjar á morgun., bíll, bíllinn, bjór, bjórinn, fiskur, fiskurinn, Hvernig er fiskurinn?, þáttur, þátturinn, Þátturinn er á ensku.
+=EN= In English, the word "**the**" is a separate word ("**the** day"), while in Icelandic it is attached to the end of the word ("dagur**inn**"). It is known as the definite article and its form changes depending on the word's gender, case, and plurality.
+=EN= Understanding how to create the various forms of the definite article is easier if we think of it as its own separate word (which it more or less originally was before it merged with the word before it). Those interested can see [
+=EN= Skrzypek (2010)] for further discussion of this etymology. Icelandic does indeed have a standalone word for "the", but it does not exist outside of extremely formal and official-sounding language. That is the word hinn. It's worth noting that "hinn" the standalone definite article and "hinn" the pronoun do not have the same form in the neuter. To make "the day" we add the word "hinn" behind it: "dagur inn". Remove the "h" and you're left with the correct form "dagur**inn**" (**the** day).
+=EN= "Hinn" is the form used for the nominative case (the first case) of masculine singular nouns. Taking two more examples:
+=IS= - Köttur is a masculine noun. To add a definite article to it, we create "köttur + inn". We don't care about the "h" and so we're left with "köttur**inn**" (**the** cat).
+=EN= - Hamborgari is also a masculine noun. To add a definite article to it, we create "hamborgari + inn". We don't care about the "h" and we're left with "hamborgari + inn". Here we have a little bit of a problem as now we have two vowels in competition, and we can't leave them both. The vowel in the noun is much more important than the vowel in the definite article, so we're left with "hamborgari + nn". The result is the correct form "hamborgari**nn**" (**the** hamburger).
+
+
+=EN= Unit 05 02 My 1
+
+=IS= Vocabulary: hamborgarinn minn, maðurinn minn, Hvar er bíllinn þinn?, Hundurinn þinn er mjög stór., Maðurinn minn er kennari., Er þetta kötturinn þinn?
+=EN= My
+=EN= The way to say "my cat" is "**the** cat (of) **mine**":
+=IS= kötturinn minn (my cat)
+=IS= "Minn" is a pronoun and therefore it changes depending on gender, case, and plurality of the word it describes. The word "your" always looks the same as "mine", just with the first letter changed to a Þ:
+=IS= kötturinn þinn (your cat)
+
+
+=EN= Unit 05 03 My 2
+
+=IS= Vocabulary: mamma mín, Vinkona mín býr hérna., Vinur minn kemur á morgun., pabbi minn, Hvar býr amma þín?, Kann afi þinn ensku?
+=EN= My family members
+=EN= When using "minn", you always have to use the definite article. There are two major exceptions to this rule, which are when talking about someone's:
+=EN= 1. Friend
+=EN= 2. Specific direct relatives using words such as a sister, brother, mother, father, son, daughter, grandma, grandpa, aunt, and uncle (but not words such as child, family, husband, wife, girlfriend, and boyfriend)
+=EN= Instead of saying "vinurinn minn", you say "vinur minn".
+=EN= The definite article is also sometimes omitted in formal written speech and in certain old phrases, but you do not need to worry about that.
+
+
+=EN= Unit 05 04 Was
+
+=IS= Vocabulary: ég var, þú varst, Var gaman?, Hann var upptekinn., Hvernig var dagurinn þinn?, Hvar varst?, Þetta var erfiður dagur., Þátturinn var frekar góður., Var vinkona þín ánægð?, Hvernig var?
+=EN= Was
+=EN= Here is a brief introduction to the past tense of "to be".
+
+
+=EN= Unit 06 01 The neuter
+
+=IS= Vocabulary: húsið, kaffið, árið, kjötið, fríið, borðið, flugið, fólkið, hárið, kvöldið, vínið, vatnið, eldhúsið, fjallið, barnið, grasið, landið, saltið
+=IS= "Hinn" is the form of the definite article (the "the") that you add to the end of masculine nouns, while "hið" is the form you add to neuter nouns. You cannot know for sure which gender a word belongs to just by looking at it, instead you slowly learn it by seeing how the word affects other words in the sentence and how its definite article changes.
+=EN= Let's take two examples:
+=IS= - "Hús" is a neuter noun. We add "hið" to the end of it and we get "hús + ið". We don't care about the "h" and we're left with "húsið" (the house).
+=IS= - "Kaffi" is also a neuter noun. To add a definite article to it, we create "kaffi + ið". We don't care about the "h" and so we're left with "kaffi + ið". The vowel in the noun is much more important than the vowel in the definite article, so we're left with "kaffi + ð". The result is "kaffi**ð**" (the coffee).
+
+
+=EN= Unit 06 02 The feminine
+
+=IS= Vocabulary: bókin, myndin, jörðin, konan, fjölskyldan, nóttin, mjólkin, klukkan, vikan, tölvan, flugvélin
+=EN= The feminine form of the definite article is "hin". Let's take two examples:
+=IS= - "Bók" is a feminine noun. We add "hin" to the end of it and we get "bók + in". We don't care about the "h" and we're left with "bókin" (the book).
+=EN= - "Kona" is also a feminine noun. To add a definite article to it, we create "kona + in". We don't care about the "h" and so we're left with "kona + in". The vowel in the noun is much more important than the vowel in the definite article, so we're left with "kona + n". The result is "kona**n**" (the woman).
+
+
+=EN= Unit 06 03 My feminine neuter
+
+=IS= Vocabulary: árið mitt, vikan mín, flugvélin mín, konan mín, barnið mitt, hárið þitt, eldhúsið þitt, bókin þín, tölvan mín, dagurinn minn, kaffið mitt, hundurinn þinn, garðurinn minn, maturinn minn, bjórinn minn, frænka mín
+=EN= My
+=EN= To say "my day" you say "dagurinn minn" (with the definite article).
+=IS= "Minn" is the masculine form, "mín" is the feminine form, and "mitt" is the neuter form:
+=EN= - `dagurinn minn` – "dagur" is a masculine word and therefore you use "minn"
+=IS= - `vikan mín` – "vika" is a feminine word and therefore you use "mín"
+=IS= - `árið mitt` – "ár" is a neuter word and therefore you use "mitt"
+=IS= "Your" has the exact same form, just with the first letter changed to "Þ":
+=IS= - `dagurinn þinn`
+=IS= - `vikan þín`
+=IS= - `árið þitt`
+
+
+=EN= Unit 07 01 Second case of the definite article
+
+=IS= Vocabulary: hér er fiskur - um fisk, hér er vinur - um vin, hér er hundur - um hund, hér er maður - um mann, hér er fiskurinn - um fiskinn, Borðarðu fisk?, hér er maðurinn - um manninn, hér er dagurinn - um daginn, hér er kötturinn minn - um köttinn minn, hér er þátturinn - um þáttinn, hér er hamborgarinn minn - um hamborgarann minn, Ég veit ekki hvar hundurinn minn er., Áttu hund?, Maðurinn minn á hund., Þessi bók er um vin minn., Þessi bók er eftir vin minn., Ég er að horfa á þátt., Hvað er þátturinn um?, Ég kann ekki að elda fisk., Ég ætla að hitta vin minn á eftir., Ég er að tala við vin minn., Langar vin þinn að koma með?
+=EN= Accusative case of the masculine definite article
+=EN= The definite article "hinn" has the same form in the nominative and accusative case for masculine singular nouns. As you know, you create the nominative case like so:
+=IS= hér er hamborgari + inn -> hér er hamborgari**nn** (here is **the** hamburger).
+=EN= The accusative case then follows the same pattern:
+=EN= um hamborgara + inn. We don't care about the "h" and so we're left with "um hamborgara + inn". The vowel in the word itself is more important than the vowel in the definite article, and so we get "um hamborgara + nn" -> "um hamborgara**nn**" (about **the** hamburger).
+=EN= The word "minn" also has the same form in the nominative and accusative case in masculine singular:
+=IS= hér er hamborgarinn minn – um hamborgarann minn
+=EN= The "fiskur" pattern
+=EN= "Hamborgari" follows the "pabbi" declension pattern.
+=EN= Another very common declension pattern is the "fiskur" pattern. It starts like this:
+=IS= hér er fiskur – um fisk
+=EN= With the definite article, we have:
+=IS= hér er fiskur**inn** – um fisk**inn**
+
+=EN= End of book. Generated by HELIPAD. Let your braille take off straight up!
