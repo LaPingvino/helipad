@@ -19,12 +19,11 @@ const page = (title, body) => `<!DOCTYPE html>
 <link rel="stylesheet" href="../../assets/css/style.css">
 </head>
 <body>
-<header><p><a href="../../index.html">HELIPAD</a> · <a href="../index.html">Learn / Leren</a> · <a href="index.html">🚁 Language courses in braille / Taalcursussen in braille</a></p></header>
+<header><p><a href="../../index.html">HELIPAD</a> · <a href="../index.html">Learn</a> · <a href="index.html">🚁 Language courses in braille</a></p></header>
 <main>
 ${body}
 </main>
-<footer><p>Braille generated from the helipad tables, never hand-typed.
-<span lang="nl">Braille gegenereerd uit de helipad-tabellen, nooit handgetypt.</span></p></footer>
+<footer><p>Braille generated from the helipad tables, never hand-typed.</p></footer>
 </body>
 </html>
 `;
@@ -32,27 +31,26 @@ ${body}
 async function phraseHtml(course, p) {
   const braille = await brailleFor(course, p);
   const audio = p.audio ? `<p><audio controls preload="none" src="${esc(p.audio)}" aria-label="Listen: ${esc(p.print)}"></audio></p>` : '';
-  const note = p.noteEn ? `<p>${esc(p.noteEn)} <span lang="nl">${esc(p.noteNl)}</span></p>` : '';
+  const note = p.noteEn ? `<p>${esc(p.noteEn)}</p>` : '';
   return `<li>
-<p lang="${course.lang}"><strong>${esc(p.print)}</strong>${p.translit ? ` (${esc(p.translit)})` : ''} — ${esc(p.en)} / <span lang="nl">${esc(p.nl)}</span></p>
+<p lang="${course.lang}"><strong>${esc(p.print)}</strong>${p.translit ? ` (${esc(p.translit)})` : ''} — ${esc(p.en)}</p>
 <p class="braille" data-braille="${esc(braille)}" data-print="${esc(p.brailleInput || p.print)}" aria-label="Braille: ${esc(p.translit || p.print)}">${esc(braille)}</p>
-<details><summary>Dot numbers / puntnummers</summary><p>${esc(dotsText(braille))}</p></details>
+<details><summary>Dot numbers</summary><p>${esc(dotsText(braille))}</p></details>
 ${audio}${note}</li>`;
 }
 
 for (const course of COURSES) {
   const brfLines = []; const txtLines = [];
-  let body = `<h1>${esc(course.titleEn)} <span lang="nl">/ ${esc(course.titleNl)}</span></h1>
+  let body = `<h1>${esc(course.titleEn)}</h1>
 <p>${esc(course.blurbEn)}</p>
-<p lang="nl">${esc(course.blurbNl)}</p>
 <p>Download the whole course: <a href="downloads/${course.id}.brf" download>BRF (40 cells)</a> ·
 <a href="downloads/${course.id}.txt" download>Unicode braille text</a></p>
 <nav aria-label="Lessons"><ol>${course.lessons.map((l) =>
     `<li><a href="#${l.id}">${esc(l.titleEn)}</a></li>`).join('')}</ol></nav>`;
 
   for (const lesson of course.lessons) {
-    body += `\n<section id="${lesson.id}"><h2>${esc(lesson.titleEn)} <span lang="nl">/ ${esc(lesson.titleNl)}</span></h2>
-<p>${esc(lesson.introEn)}</p><p lang="nl">${esc(lesson.introNl)}</p>` + (lesson.audioIntro ? `<p lang="eo">${esc(lesson.audioIntro.textEo)}</p><p>${esc(lesson.audioIntro.textEn)}</p><p><audio controls preload="none" src="${esc(lesson.audioIntro.file)}" aria-label="Listen: introduction to Esperanto braille"></audio></p><p>Voice: eo-gosia from <a href="https://lapingvino.github.io/esperanto-voice/">esperanto-voice</a> (Piper voice based on pl_PL-gosia, CC0 1.0). More voices and a generator there.</p>` : '');
+    body += `\n<section id="${lesson.id}"><h2>${esc(lesson.titleEn)}</h2>
+<p>${esc(lesson.introEn)}</p>` + (lesson.audioIntro ? `<p lang="eo">${esc(lesson.audioIntro.textEo)}</p><p>${esc(lesson.audioIntro.textEn)}</p><p><audio controls preload="none" src="${esc(lesson.audioIntro.file)}" aria-label="Listen: introduction to Esperanto braille"></audio></p><p>Voice: eo-gosia from <a href="https://lapingvino.github.io/esperanto-voice/">esperanto-voice</a> (Piper voice based on pl_PL-gosia, CC0 1.0). More voices and a generator there.</p>` : '');
     // New cells chart
     const chars = lessonChars(lesson);
     const rows = [];
@@ -60,11 +58,11 @@ for (const course of COURSES) {
       const cell = await cellFor(course, ch);
       rows.push(`<tr><th scope="row" lang="${course.lang}">${esc(ch)}</th><td class="braille">${esc(cell)}</td><td>${esc(dotsText(cell))}</td></tr>`);
     }
-    body += `<h3>New cells / nieuwe cellen</h3>
+    body += `<h3>New cells</h3>
 <table><caption>${esc(lesson.titleEn)}: character, braille, dot numbers</caption>
 <thead><tr><th scope="col">Character</th><th scope="col">Braille</th><th scope="col">Dots</th></tr></thead>
 <tbody>${rows.join('\n')}</tbody></table>
-<h3>Phrases / zinnen</h3><ol>`;
+<h3>Phrases</h3><ol>`;
     for (const p of lesson.phrases) {
       body += await phraseHtml(course, p);
       brfLines.push(await brailleFor(course, p));
@@ -73,7 +71,7 @@ for (const course of COURSES) {
     }
     body += '</ol>';
     if (lesson.dialogue) {
-      body += '<h3>Dialogue / gesprekje</h3><ol>';
+      body += '<h3>Dialogue</h3><ol>';
       for (const p of lesson.dialogue) {
         body += await phraseHtml(course, { ...p, print: `${p.speaker}: ${p.print}`,
           brailleInput: p.brailleInput || p.print });
@@ -86,11 +84,11 @@ for (const course of COURSES) {
       const ex = lesson.exercise;
       const answer = { print: ex.answerPrint, brailleInput: ex.answerBrailleInput };
       const braille = await brailleFor(course, answer);
-      body += `<h3>Exercise: read this / oefening: lees dit</h3>
-<p>${esc(ex.promptEn)} <span lang="nl">${esc(ex.promptNl)}</span></p>
+      body += `<h3>Exercise: read this</h3>
+<p>${esc(ex.promptEn)}</p>
 <p class="braille" data-braille="${esc(braille)}" data-print="${esc(ex.answerBrailleInput || ex.answerPrint)}">${esc(braille)}</p>
-<details><summary>Answer / antwoord</summary>
-<p lang="${course.lang}">${esc(ex.answerPrint)}</p><p>${esc(ex.answerEn)} / <span lang="nl">${esc(ex.answerNl)}</span></p></details>`;
+<details><summary>Answer</summary>
+<p lang="${course.lang}">${esc(ex.answerPrint)}</p><p>${esc(ex.answerEn)}</p></details>`;
     }
     body += '</section>';
     brfLines.push(''); txtLines.push('');
@@ -98,8 +96,8 @@ for (const course of COURSES) {
 
   if (course.id === 'ja') body += `<section><h2>Dare to try? Kantenji</h2>
 <p>Entirely optional, at the far end of this course: <a href="ja-kantenji.html">an introduction to kantenji</a>, the 8-dot kanji braille. Tenji stays fully supported; this is an invitation, not homework.</p></section>`;
-  body += `<section><h2>Going further / verder leren</h2><ul>${course.references.map((r) =>
-    `<li><a href="${esc(r.url)}">${esc(r.name)}</a> — ${esc(r.noteEn)} <span lang="nl">${esc(r.noteNl)}</span></li>`).join('')}</ul></section>`;
+  body += `<section><h2>Going further</h2><ul>${course.references.map((r) =>
+    `<li><a href="${esc(r.url)}">${esc(r.name)}</a> — ${esc(r.noteEn)}</li>`).join('')}</ul></section>`;
 
   fs.writeFileSync(path.join(here, `${course.id}.html`), page(course.titleEn, body));
   const brf = formatBrf(brfLines.join('\n'), { width: 40, linesPerPage: 25 });
@@ -124,10 +122,9 @@ for (const course of COURSES) {
   for (const ex of KANTENJI.examples) {
     const braille = await brailleFor(kc, ex);
     exampleBraille.push(braille);
-    rows += `<tr><th scope="row" lang="ja">${esc(ex.print)}</th><td>${esc(ex.reading)}</td><td>${esc(ex.en)} / <span lang="nl">${esc(ex.nl)}</span></td><td class="braille" data-braille="${esc(braille)}" data-print="${esc(ex.print)}">${esc(braille)}</td><td>${ex.noteEn ? esc(ex.noteEn) + ' <span lang="nl">' + esc(ex.noteNl) + '</span>' : ''}</td></tr>\n`;
+    rows += `<tr><th scope="row" lang="ja">${esc(ex.print)}</th><td>${esc(ex.reading)}</td><td>${esc(ex.en)}</td><td class="braille" data-braille="${esc(braille)}" data-print="${esc(ex.print)}">${esc(braille)}</td><td>${ex.noteEn ? esc(ex.noteEn) : ''}</td></tr>\n`;
   }
   const body = `<h1>Dare to try? Kantenji — kanji in braille</h1>
-<p lang="nl">Durf je het aan? Kantenji — kanji in braille. Helemaal optioneel.</p>
 <p>This is an invitation, not a curriculum. Tenji — the kana braille
 from the Japanese course — stays fully supported and is enough to read and
 write Japanese as it sounds. Kantenji is the far end: a system from 1969
@@ -174,7 +171,7 @@ go missing or look odd, tell us — then we know which characters your
 device eats along the way and we adjust the table. The Unicode braille on
 this page keeps working either way.</p>
 <h2>Going further</h2>
-<ul>${KANTENJI.references.map((r) => `<li><a href="${esc(r.url)}">${esc(r.name)}</a> — ${esc(r.noteEn)} <span lang="nl">${esc(r.noteNl)}</span></li>`).join('')}</ul>
+<ul>${KANTENJI.references.map((r) => `<li><a href="${esc(r.url)}">${esc(r.name)}</a> — ${esc(r.noteEn)}</li>`).join('')}</ul>
 <p><a href="ja.html">Back to Japanese in tenji</a></p>`;
   fs.writeFileSync(path.join(here, 'downloads', 'ja-kantenji-8dot.ansi'),
     encodeUnicode8(exampleBraille.join('\n'), assignment.byteForMask,
@@ -184,7 +181,6 @@ this page keeps working either way.</p>
 }
 
 const index = `<h1>🚁 Language courses in braille</h1>
-<p lang="nl">Taalcursussen in braille — leer een taal via braille vanaf les 1.</p>
 <p>Learn a language through braille, from lesson 1: every phrase in print,
 pronunciation, Unicode braille and as a BRF download, with dot numbers for
 new cells. Grade 1, so you read exactly how it is written.</p>

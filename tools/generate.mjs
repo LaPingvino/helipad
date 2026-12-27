@@ -171,7 +171,7 @@ function pageShell({ title, lang = 'en', body, depth = 1 }) {
 <link rel="stylesheet" href="${up}assets/css/style.css">
 </head>
 <body>
-<header><p><a href="${up}index.html">HELIPAD</a> · <a href="${up}learn/index.html">Learn / Leren</a></p></header>
+<header><p><a href="${up}index.html">HELIPAD</a> · <a href="${up}learn/index.html">Learn</a></p></header>
 <main>
 ${body}
 </main>
@@ -315,20 +315,20 @@ async function main(batchStart = 0, batchCount = Infinity) {
     const slug = t.file.replace(/\.(tbl|ctb|utb)$/, '');
     return `<li><a href="${slug}.html">${esc(t.indexName)}</a> <span>(${esc(t.file)})</span></li>`;
   }).join('\n');
-  const indexBody = `<h1>Learn a braille system / Leer een braillesysteem</h1>
+  const indexBody = `<h1>Learn a braille system</h1>
 <p>Charts for ${tables.length + 1} systems, generated from the same
 liblouis tables the converter uses. Each chart row gives the print
 character, the braille cell and its dot numbers, so it can be read
 with a screen reader or on a braille display.</p>
 <p>Learning a new language or system? Start with grade 1 (uncontracted): the letter mapping is transparent. Contractions (grade 2/3) are a later step.</p>
-<p>🚁 <a href="courses/index.html">Language courses in braille / Taalcursussen in braille</a> — learn a language through braille from lesson 1 (Japanese in tenji, Czech, Esperanto), with an introduction to kantenji for whoever dares.</p>
-<p><a href="../mixed.html">Mixed document / Gemengd document</a> — several languages and systems in one file, with switch markers.</p>
+<p>🚁 <a href="courses/index.html">Language courses in braille</a> — learn a language through braille from lesson 1 (Japanese in tenji, Czech, Esperanto), with an introduction to kantenji for whoever dares.</p>
+<p><a href="../mixed.html">Mixed document</a> — several languages and systems in one file, with switch markers.</p>
 <h2>Favorites</h2>
 <ul>${favLinks}</ul>
 <h2>All systems</h2>
 <ul>${allLinks}</ul>`;
   fs.writeFileSync(path.join(root, 'learn/index.html'),
-    pageShell({ title: 'Learn / Leren', body: indexBody }));
+    pageShell({ title: 'Learn', body: indexBody }));
   console.log('tables:', tables.length, 'favorites:', favorites.length);
 }
 

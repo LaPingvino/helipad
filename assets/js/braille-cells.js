@@ -27,11 +27,11 @@ export function cellFromDots(dots) {
   return String.fromCodePoint(0x2800 + bits);
 }
 
-export function dotsLabel(cell, lang = 'en') {
+export function dotsLabel(cell) {
   const dots = dotsOf(cell);
   if (dots === null) return cell;
-  if (dots.length === 0) return lang === 'nl' ? 'leeg' : 'blank';
-  return (lang === 'nl' ? 'punten ' : 'dots ') + dots.join('-');
+  if (dots.length === 0) return 'blank';
+  return 'dots ' + dots.join('-');
 }
 
 // Convert one Unicode braille cell to BRF ASCII.

@@ -159,86 +159,46 @@ export async function buildOutputs(sourceText, mode) {
 // ---------- page wiring (browser only) ----------
 
 const STRINGS = {
-  nl: {
-    title: 'HELIPAD — gemengd braille / mixed braille',
-    tagline: 'Eén document, meerdere braillesystemen. Laat je braille recht omhoog opstijgen!',
-    backLink: 'Terug naar de gewone omzetter',
-    privacy: 'Privacy: alles gebeurt in je browser. Je tekst wordt nergens heen gestuurd.',
-    sourceH: 'Document (uitwisselformaat)',
-    sourceLabel: 'Segmenten in het helipad-mixed formaat',
-    formatH: 'Formaat-hulp',
-    formatIntro: 'Eerste regel: # helipad-mixed 1. Daarna per segment een kopregel :: systeem soort, gevolgd door de tekst. Soort is print (braille wordt hier afgeleid) of braille (Unicode-cellen, al omgezet).',
-    formatSystems: 'Systemen: nl Nederlands (nl-NL-g0), cs Tsjechisch, ja Japans tenji, kan Japans kantenji (8-punts), mus muziekbraille (alleen braille-soort; cellen worden niet gegenereerd of gecontroleerd), en Engels UEB graad 1, eo Esperanto, de Duits graad 1, comp8 computerbraille (alleen braille-soort).',
-    formatApprox: 'Benadering (alleen modus C): kopregel :: ja print approx romaji>en met daaronder een regel ~ ohayou gozaimasu. Typen: romaji, pinyin, spelled, transliteration; na > staat het doelsysteem waarin de transliteratie in braille wordt gezet. In modus A en B wordt altijd het origineel gebruikt en wordt de benadering genegeerd.',
-    formatExample: 'Voorbeeld: :: cs print / Příliš žluťoučký kůň … — of :: mus braille met Unicode-cellen eronder.',
-    modeH: 'Modus kiezen',
-    modeLegend: 'Uitvoermodus',
-    modeA: 'A — computerstijl: exacte 8-punts cellen, systemen vrij gemengd, geen labels.',
-    modeADesc: 'Verlies: niets aan cellen, maar de lezer ziet niet waar het systeem wisselt (voelen/raden). Apparaatuitvoer is een .ansi + .asc paar met een per-document tabel, plus een manifest; houd die bij elkaar. Meer dan 250 patronen: ontsnappingscellen, die zonder ondersteuning als twee cellen (vol + verkeerd) verschijnen — het manifest legt dat uit.',
-    modeB: 'B — wisselmarkeringen: exacte 8-punts cellen, elk segment voelbaar gelabeld.',
-    modeBDesc: 'Verlies: niets aan cellen. Kosten: 6–8 cellen per wissel (leeg, volle cel, systeemcode, volle cel, leeg), zichtbaar voor de lezer — dat is juist de bedoeling. Een letterlijke volle cel in de tekst wordt verdubbeld. Uitvoer: Unicode-tekst met markeringen, plus hetzelfde als .ansi + .asc paar (met manifest).',
-    modeC: 'C — zuivere BRF: één .brf-bestand, alleen 6-punts Braille ASCII, leesbaar op elk BRF-apparaat met US-tabel.',
-    modeCDesc: 'Benadering: segmenten met approx worden transliteratie in het doelsysteem, gelabeld in de markering (bijv. =JA-R@EN=); het origineel (kanji-identiteit, kana-spelling) zit dan niet in de BRF, wel nog in je brontekst hierboven. Native 8-punts cellen zonder benadering geven een foutmelding in tekst — ze worden nooit stil naar 6-punts gevouwen. Markeringen zijn bijv. =EN= (native) en =KAN-R@EN= (benadering).',
-    convert: 'Omzetten',
-    previewH: 'Voorbeeld van de uitvoer',
-    previewLabel: 'Uitvoer (Unicode-braille, markeringen of BRF-tekst, afhankelijk van de modus)',
-    downloadsH: 'Downloads',
-    downloadsNone: 'Zet eerst om; daarna verschijnen hier de downloadknoppen voor de gekozen modus.',
-    download: 'Download',
-    ready: 'Klaar',
-    converting: 'Bezig met omzetten…',
-    errorPrefix: 'Fout: ',
-    warningsH: 'Waarschuwingen (tekst)',
-    warningTenji: 'tenji: teken niet omgezet (plaatsvervanger in de uitvoer)',
-    footerNote: 'gemaakt voor braillelezers en hun helikopters',
-  },
-  en: {
-    title: 'HELIPAD — mixed braille / gemengd braille',
-    tagline: 'One document, several braille systems. Let your braille take off straight up!',
-    backLink: 'Back to the regular converter',
-    privacy: 'Privacy: everything happens in your browser. Your text is sent nowhere.',
-    sourceH: 'Document (interchange format)',
-    sourceLabel: 'Segments in the helipad-mixed format',
-    formatH: 'Format help',
-    formatIntro: 'First line: # helipad-mixed 1. Then per segment a header line :: system kind, followed by the text. Kind is print (braille is derived here) or braille (Unicode cells, already converted).',
-    formatSystems: 'Systems: nl Dutch (nl-NL-g0), cs Czech, ja Japanese tenji, kan Japanese kantenji (8-dot), mus music braille (braille kind only; cells are not generated or verified), en English UEB grade 1, eo Esperanto, de German grade 1, comp8 computer braille (braille kind only).',
-    formatApprox: 'Approximation (mode C only): header :: ja print approx romaji>en with a line ~ ohayou gozaimasu below it. Types: romaji, pinyin, spelled, transliteration; after > comes the target system whose braille the transliteration is converted in. Modes A and B always use the original and ignore the approximation.',
-    formatExample: 'Example: :: cs print / Příliš žluťoučký kůň … — or :: mus braille with Unicode cells below it.',
-    modeH: 'Choose a mode',
-    modeLegend: 'Output mode',
-    modeA: 'A — computer-style: exact 8-dot cells, systems mixed freely, no labels.',
-    modeADesc: 'Loss: no cells, but the reader cannot see where the system switches (feel/guess). Device output is an .ansi + .asc pair with a per-document table, plus a manifest; keep them together. Over 250 patterns: escape cells, which show as two cells (full + wrong) without escape support — the manifest explains this.',
-    modeB: 'B — switch markers: exact 8-dot cells, each segment labelled in a way you can feel.',
-    modeBDesc: 'Loss: no cells. Cost: 6–8 cells per switch (blank, full cell, system code, full cell, blank), visible to the reader — that is the point. A literal full cell in the text is doubled. Output: Unicode text with markers, plus the same as an .ansi + .asc pair (with manifest).',
-    modeC: 'C — pure BRF: one .brf file, 6-dot Braille ASCII only, readable on any BRF device with a US table.',
-    modeCDesc: 'Approximation: segments with approx become transliteration in the target system, labelled in the marker (e.g. =JA-R@EN=); the original (kanji identity, kana spelling) is then not in the BRF, but stays in your source text above. Native 8-dot cells without an approximation produce a text error — they are never silently folded to 6-dot. Markers look like =EN= (native) and =KAN-R@EN= (approximation).',
-    convert: 'Convert',
-    previewH: 'Output preview',
-    previewLabel: 'Output (Unicode braille, markers or BRF text, depending on the mode)',
-    downloadsH: 'Downloads',
-    downloadsNone: 'Convert first; the download buttons for the chosen mode will appear here.',
-    download: 'Download',
-    ready: 'Done',
-    converting: 'Converting…',
-    errorPrefix: 'Error: ',
-    warningsH: 'Warnings (text)',
-    warningTenji: 'tenji: character not converted (placeholder in the output)',
-    footerNote: 'made for braille readers and their helicopters',
-  },
+title: 'HELIPAD — mixed braille',
+tagline: 'One document, several braille systems. Let your braille take off straight up!',
+backLink: 'Back to the regular converter',
+privacy: 'Privacy: everything happens in your browser. Your text is sent nowhere.',
+sourceH: 'Document (interchange format)',
+sourceLabel: 'Segments in the helipad-mixed format',
+formatH: 'Format help',
+formatIntro: 'First line: # helipad-mixed 1. Then per segment a header line :: system kind, followed by the text. Kind is print (braille is derived here) or braille (Unicode cells, already converted).',
+formatSystems: 'Systems: nl Dutch (nl-NL-g0), cs Czech, ja Japanese tenji, kan Japanese kantenji (8-dot), mus music braille (braille kind only; cells are not generated or verified), en English UEB grade 1, eo Esperanto, de German grade 1, comp8 computer braille (braille kind only).',
+formatApprox: 'Approximation (mode C only): header :: ja print approx romaji>en with a line ~ ohayou gozaimasu below it. Types: romaji, pinyin, spelled, transliteration; after > comes the target system whose braille the transliteration is converted in. Modes A and B always use the original and ignore the approximation.',
+formatExample: 'Example: :: cs print / Příliš žluťoučký kůň … — or :: mus braille with Unicode cells below it.',
+modeH: 'Choose a mode',
+modeLegend: 'Output mode',
+modeA: 'A — computer-style: exact 8-dot cells, systems mixed freely, no labels.',
+modeADesc: 'Loss: no cells, but the reader cannot see where the system switches (feel/guess). Device output is an .ansi + .asc pair with a per-document table, plus a manifest; keep them together. Over 250 patterns: escape cells, which show as two cells (full + wrong) without escape support — the manifest explains this.',
+modeB: 'B — switch markers: exact 8-dot cells, each segment labelled in a way you can feel.',
+modeBDesc: 'Loss: no cells. Cost: 6–8 cells per switch (blank, full cell, system code, full cell, blank), visible to the reader — that is the point. A literal full cell in the text is doubled. Output: Unicode text with markers, plus the same as an .ansi + .asc pair (with manifest).',
+modeC: 'C — pure BRF: one .brf file, 6-dot Braille ASCII only, readable on any BRF device with a US table.',
+modeCDesc: 'Approximation: segments with approx become transliteration in the target system, labelled in the marker (e.g. =JA-R@EN=); the original (kanji identity, kana spelling) is then not in the BRF, but stays in your source text above. Native 8-dot cells without an approximation produce a text error — they are never silently folded to 6-dot. Markers look like =EN= (native) and =KAN-R@EN= (approximation).',
+convert: 'Convert',
+previewH: 'Output preview',
+previewLabel: 'Output (Unicode braille, markers or BRF text, depending on the mode)',
+downloadsH: 'Downloads',
+downloadsNone: 'Convert first; the download buttons for the chosen mode will appear here.',
+download: 'Download',
+ready: 'Done',
+converting: 'Converting…',
+errorPrefix: 'Error: ',
+warningsH: 'Warnings (text)',
+warningTenji: 'tenji: character not converted (placeholder in the output)',
+footerNote: 'made for braille readers and their helicopters',
 };
 
 if (typeof document !== 'undefined') {
   const $ = (id) => document.getElementById(id);
-  let lang = 'en';
   let lastDownloads = [];
-  const t = (key) => STRINGS[lang][key] || key;
+  const t = (key) => STRINGS[key] || key;
 
-  function applyLang() {
-    document.documentElement.lang = lang;
+  function applyStrings() {
     document.title = t('title');
-    document.querySelectorAll('[data-i18n]').forEach((el) => {
-      el.textContent = t(el.dataset.i18n);
-    });
     renderDownloads();
   }
 
@@ -304,11 +264,9 @@ if (typeof document !== 'undefined') {
     }
   }
 
-  $('lang-nl').addEventListener('click', () => { lang = 'nl'; applyLang(); });
-  $('lang-en').addEventListener('click', () => { lang = 'en'; applyLang(); });
   $('convert').addEventListener('click', convert);
   document.querySelectorAll('input[name="mode"]').forEach((r) =>
     r.addEventListener('change', convert));
-  applyLang();
+  applyStrings();
   convert();
 }

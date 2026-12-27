@@ -32,7 +32,7 @@ a CDN. The file itself stays on your device.
   Learning a new language? Start with grade 1 (uncontracted);
   contractions are a later step. The converter has a learning
   preset button (grade 1, short lines).
-- UI in Dutch and English.
+- English-only UI; the braille systems themselves cover 250+ languages.
 - Braille-first language courses (`learn/courses/`, the 🚁 link at
   the end of the learn index): learn Japanese through tenji, Czech
   through Czech braille (háčky first) or Esperanto, from lesson 1 in

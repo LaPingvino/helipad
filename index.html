@@ -1,48 +1,45 @@
 <!DOCTYPE html>
-<html lang="nl">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>HELIPAD — tekst naar braille / text to braille</title>
+<title>HELIPAD — text to braille</title>
 <meta name="description" content="HELIPAD converts text to braille (BRF, Unicode braille, Japanese tenji) in your browser. Your text never leaves your device.">
 <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
 <header>
   <h1>HELIPAD</h1>
-  <p data-i18n="tagline">Laat je braille recht omhoog opstijgen!</p>
+  <p>Let your braille take off straight up!</p>
   <p>
-    <button type="button" id="lang-nl" lang="nl">Nederlands</button>
-    <button type="button" id="lang-en" lang="en">English</button>
-    · <a href="learn/index.html" data-i18n="learnLink">Leer een braillesysteem</a>
-    · <a href="mixed.html">Mixed document / Gemengd document</a>
+    <a href="learn/index.html">Learn a braille system</a>
+    · <a href="mixed.html">Mixed document</a>
   </p>
-  <p data-i18n="privacy"><strong>Privacy:</strong> alles gebeurt in je browser. Je tekst wordt nergens heen gestuurd.</p>
+  <p><strong>Privacy:</strong> everything happens in your browser. Your text is never sent anywhere.</p>
 </header>
 
 <main>
 <form id="converter">
   <div>
-    <label for="system" data-i18n="systemLabel">Taal / braillesysteem</label>
-    <input type="search" id="system-search" data-i18n-placeholder="searchPlaceholder"
-           placeholder="Zoek een systeem…" aria-describedby="system-help">
+    <label for="system">Language / braille system</label>
+    <input type="search" id="system-search"
+           placeholder="Search systems…" aria-describedby="system-help">
     <select id="system" size="8"></select>
-    <p id="system-help" data-i18n="systemHelp">Favorieten staan bovenaan. Typ om te zoeken in alle systemen.</p>
-    <p><a id="learn-link" href="learn/ja-tenji.html" data-i18n="learnThis">Leer dit systeem</a></p>
+    <p id="system-help">Favorites first. Type to search all systems. Grade 0/1 is uncontracted, grade 2/3 is contracted.</p>
+    <p><a id="learn-link" href="learn/ja-tenji.html">Learn this system</a></p>
   </div>
 
   <div>
-    <label for="input" data-i18n="inputLabel">Tekst (typ, plak of open een bestand)</label>
+    <label for="input">Text (type, paste, or open a file)</label>
     <textarea id="input" rows="12" cols="60" autofocus
-      data-i18n-placeholder="inputPlaceholder"
-      placeholder="Typ of plak hier je tekst…"></textarea>
+      placeholder="Type or paste your text here…"></textarea>
     <p>
-      <label for="file" data-i18n="fileLabel">Open bestand (.txt, .md, .html, .docx, .epub, .odt, .pdf, afbeelding voor OCR)</label>
+      <label for="file">Open file (.txt, .md, .html, .docx, .epub, .odt, .pdf, image for OCR)</label>
       <input type="file" id="file"
         accept=".txt,.md,.html,.htm,.docx,.epub,.odt,.pdf,.png,.jpg,.jpeg,.webp,.tif,.tiff">
     </p>
     <p id="ocr-row" hidden>
-      <label for="ocr-lang" data-i18n="ocrLangLabel">OCR-taal</label>
+      <label for="ocr-lang">OCR language</label>
       <select id="ocr-lang">
         <option value="ces" selected>Čeština (ces)</option>
         <option value="nld">Nederlands (nld)</option>
@@ -54,61 +51,61 @@
         <option value="por">Português (por)</option>
         <option value="jpn">日本語 (jpn)</option>
       </select>
-      <button type="button" id="ocr-run" data-i18n="ocrRun">OCR uitvoeren</button>
+      <button type="button" id="ocr-run">Run OCR</button>
     </p>
   </div>
 
   <fieldset>
-    <legend data-i18n="optionsLegend">Instellingen</legend>
+    <legend>Settings</legend>
     <p>
-      <label for="width" data-i18n="widthLabel">Cellen per regel</label>
+      <label for="width">Cells per line</label>
       <input type="number" id="width" value="40" min="10" max="80">
-      <label for="lines" data-i18n="linesLabel">Regels per pagina</label>
+      <label for="lines">Lines per page</label>
       <input type="number" id="lines" value="25" min="5" max="60">
     </p>
     <p>
       <label><input type="checkbox" id="no-contractions">
-        <span data-i18n="noContractions">Zonder verkortingen (waar de tabel dat ondersteunt)</span></label>
+        <span>No contractions (where the table supports it)</span></label>
     </p>
-    <p><button type="button" id="learning-preset" data-i18n="learningPreset">Leerstand: graad 1, korte regels</button>
-<span data-i18n="learningNote">Voor een nieuwe taal leren is graad 1 (onverkort) het duidelijkst; verkortingen komen later.</span></p>
+    <p><button type="button" id="learning-preset">Learning preset: grade 1, short lines</button>
+<span>For learning a new language, grade 1 (uncontracted) is clearest; contractions come later.</span></p>
     <p id="tenji-options" hidden>
       <label><input type="checkbox" id="tenji-long" checked>
-        <span data-i18n="tenjiLong">Lange klinkers met chōon (とう → とー), zoals in tenji</span></label>
+        <span>Long vowels with chōon (とう → とー), as in tenji</span></label>
     </p>
   </fieldset>
 
   <div>
-    <label for="output" data-i18n="outputLabel">Braille (Unicode)</label>
+    <label for="output">Braille (Unicode)</label>
     <textarea id="output" rows="12" cols="60" readonly class="braille"></textarea>
     <p id="counts" aria-live="polite"></p>
     <p id="warnings" role="alert"></p>
     <p>
-      <button type="button" id="copy-unicode" data-i18n="copyUnicode">Kopieer Unicode-braille</button>
-      <button type="button" id="copy-brf" data-i18n="copyBrf">Kopieer BRF-tekst</button>
+      <button type="button" id="copy-unicode">Copy Unicode braille</button>
+      <button type="button" id="copy-brf">Copy BRF text</button>
     </p>
     <p>
-      <button type="button" id="download-brf" data-i18n="downloadBrf">Download .brf</button>
-      <button type="button" id="download-unicode" data-i18n="downloadUnicode">Download Unicode-braille .txt</button>
-      <button type="button" id="download-sjis" hidden data-i18n="downloadSjis">Download legacy Shift_JIS .txt</button>
+      <button type="button" id="download-brf">Download .brf</button>
+      <button type="button" id="download-unicode">Download Unicode braille .txt</button>
+      <button type="button" id="download-sjis" hidden>Download legacy Shift_JIS .txt</button>
       <a id="download-asc" href="downloads/helipad-tenji.asc" download hidden
-         data-i18n="downloadAsc">Download apparaat-tabel (.asc)</a>
+>Download device table (.asc)</a>
     </p>
   </div>
   <p id="status" aria-live="polite"></p>
 </form>
 
 <section aria-labelledby="about-h">
-  <h2 id="about-h" data-i18n="aboutH">Hoe het werkt</h2>
-  <p data-i18n="about1">HELIPAD gebruikt liblouis-tabellen voor meer dan 250 braillesystemen en een eigen tenji-omzetter voor Japans (kana of romaji, geen kanji-cellen). BRF-uitvoer gebruikt echte hoofdletter- en cijfertekens uit de taaltabel, dus geen dot-7/dot-8-trucs uit apparaat-tabellen.</p>
-  <p data-i18n="about2">Je concept en instellingen worden alleen in je eigen browser bewaard (localStorage), zodat je werk niet verloren gaat.</p>
+  <h2 id="about-h">How it works</h2>
+  <p>HELIPAD uses liblouis tables for more than 250 braille systems and its own tenji converter for Japanese (kana or romaji, no kanji cells). BRF output uses real capital and number signs from the language table, so no dot-7/dot-8 device-table hacks.</p>
+  <p>Your draft and settings are stored only in your own browser (localStorage), so your work is not lost.</p>
 </section>
 </main>
 
 <footer>
   <p>HELIPAD · liblouis 3.40.0 (LGPL-2.1) ·
   <a href="https://github.com/liblouis/liblouis">liblouis</a> ·
-  <span data-i18n="footerNote">gemaakt voor braillelezers en hun helikopters</span></p>
+  <span>made for braille readers and their helicopters</span></p>
 </footer>
 
 <script src="vendor/liblouis/build-no-tables-utf32.js"></script>

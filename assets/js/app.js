@@ -18,96 +18,50 @@ const els = {
   ocrRow: $('ocr-row'), ocrLang: $('ocr-lang'), ocrRun: $('ocr-run'),
 };
 
-const I18N = {
-  nl: {
-    tagline: "Laat je braille recht omhoog opstijgen!",
-    learnLink: 'Leer een braillesysteem',
-    privacy: '<strong>Privacy:</strong> alles gebeurt in je browser. Je tekst wordt nergens heen gestuurd.',
-    systemLabel: 'Taal / braillesysteem', searchPlaceholder: 'Zoek een systeem…',
-    systemHelp: 'Favorieten staan bovenaan. Typ om te zoeken in alle systemen. Graad 0/1 is onverkort, graad 2/3 is verkort.',
-    learnThis: 'Leer dit systeem',
-    inputLabel: 'Tekst (typ, plak of open een bestand)',
-    inputPlaceholder: 'Typ of plak hier je tekst…',
-    fileLabel: 'Open bestand (.txt, .md, .html, .docx, .epub, .odt, .pdf, afbeelding voor OCR)',
-    ocrLangLabel: 'OCR-taal', ocrRun: 'OCR uitvoeren',
-    optionsLegend: 'Instellingen', widthLabel: 'Cellen per regel',
-    linesLabel: 'Regels per pagina',
-    noContractions: 'Zonder verkortingen (waar de tabel dat ondersteunt)',
-    tenjiLong: 'Lange klinkers met chōon (とう → とー), zoals in tenji',
-    outputLabel: 'Braille (Unicode)',
-    copyUnicode: 'Kopieer Unicode-braille', copyBrf: 'Kopieer BRF-tekst',
-    downloadBrf: 'Download .brf', downloadUnicode: 'Download Unicode-braille .txt',
-    downloadSjis: 'Download legacy Shift_JIS .txt',
-    downloadAsc: 'Download apparaat-tabel (.asc)',
-    aboutH: 'Hoe het werkt',
-    about1: 'HELIPAD gebruikt liblouis-tabellen voor meer dan 250 braillesystemen en een eigen tenji-omzetter voor Japans (kana of romaji, geen kanji-cellen). BRF-uitvoer gebruikt echte hoofdletter- en cijfertekens uit de taaltabel, dus geen dot-7/dot-8-trucs uit apparaat-tabellen.',
-    about2: 'Je concept en instellingen worden alleen in je eigen browser bewaard (localStorage), zodat je werk niet verloren gaat.',
-    footerNote: 'gemaakt voor braillelezers en hun helikopters',
-    converted: (c, l, p) => `${c} cellen, ${l} regels, ${p} pagina's.`,
-    copied: 'Gekopieerd.', converting: 'Bezig met omzetten…',
-    kanjiWarn: (n, chars) => `Let op: ${n} teken(s) niet omgezet (kanji/onbekend): ${chars}. Ze staan als ⠿ in de uitvoer. Plak kana of romaji voor een volledige omzetting.`,
-    dots78Warn: (n) => `Let op: ${n} cel(len) met punt 7/8; die gaan verloren in BRF (6 punten). Unicode-braille bewaart ze.`,
-    noDiacritics: 'Waarschuwing: deze OCR-tekst bevat geen enkel diakritisch teken. Dat is verdacht — waarschijnlijk heeft de OCR de háčky/accents gestript. Controleer de tekst.',
-    ocrBusy: 'OCR bezig… (eerste keer wordt de taaldata geladen)',
-    pdfBusy: 'PDF openen… (eerste keer wordt de PDF-engine geladen)',
-    pdfPage: (n, total) => `PDF lezen: pagina ${n} van ${total}…`,
-    pdfLoaded: (name, pages) => `PDF ${name} geladen (${pages} pagina's).`,
-    pdfScanned: (pages) => `Deze PDF (${pages} pagina's) heeft geen tekstlaag — het lijkt een scan. Kies de OCR-taal en voer OCR uit.`,
-    pdfOcrPage: (n, total) => `OCR van PDF-pagina ${n} van ${total}…`,
-    pdfPassword: 'Deze PDF is met een wachtwoord beveiligd; HELIPAD kan hem niet openen.',
-    pdfInvalid: 'Dit bestand is geen geldige PDF (beschadigd of geen PDF).',
-    pdfError: 'Deze PDF kon niet worden gelezen.',
-    fileLoaded: (n) => `Bestand ${n} geladen.`,
-    favorites: 'Favorieten', all: 'Alle systemen',
-    learningPreset: 'Leerstand: graad 1, korte regels',
-    learningNote: 'Voor een nieuwe taal leren is graad 1 (onverkort) het duidelijkst; verkortingen komen later.',
-  },
-  en: {
-    tagline: "Let your braille take off straight up!",
-    learnLink: 'Learn a braille system',
-    privacy: '<strong>Privacy:</strong> everything happens in your browser. Your text is never sent anywhere.',
-    systemLabel: 'Language / braille system', searchPlaceholder: 'Search systems…',
-    systemHelp: 'Favorites first. Type to search all systems. Grade 0/1 is uncontracted, grade 2/3 is contracted.',
-    learnThis: 'Learn this system',
-    inputLabel: 'Text (type, paste, or open a file)',
-    inputPlaceholder: 'Type or paste your text here…',
-    fileLabel: 'Open file (.txt, .md, .html, .docx, .epub, .odt, .pdf, image for OCR)',
-    ocrLangLabel: 'OCR language', ocrRun: 'Run OCR',
-    optionsLegend: 'Settings', widthLabel: 'Cells per line',
-    linesLabel: 'Lines per page',
-    noContractions: 'No contractions (where the table supports it)',
-    tenjiLong: 'Long vowels with chōon (とう → とー), as in tenji',
-    outputLabel: 'Braille (Unicode)',
-    copyUnicode: 'Copy Unicode braille', copyBrf: 'Copy BRF text',
-    downloadBrf: 'Download .brf', downloadUnicode: 'Download Unicode braille .txt',
-    downloadSjis: 'Download legacy Shift_JIS .txt',
-    downloadAsc: 'Download device table (.asc)',
-    aboutH: 'How it works',
-    about1: 'HELIPAD uses liblouis tables for more than 250 braille systems and its own tenji converter for Japanese (kana or romaji, no kanji cells). BRF output uses real capital and number signs from the language table, so no dot-7/dot-8 device-table hacks.',
-    about2: 'Your draft and settings are stored only in your own browser (localStorage), so your work is not lost.',
-    footerNote: "made for braille readers and their helicopters",
-    converted: (c, l, p) => `${c} cells, ${l} lines, ${p} pages.`,
-    copied: 'Copied.', converting: 'Converting…',
-    kanjiWarn: (n, chars) => `Warning: ${n} character(s) not converted (kanji/unknown): ${chars}. They appear as ⠿ in the output. Paste kana or romaji for a full conversion.`,
-    dots78Warn: (n) => `Warning: ${n} cell(s) use dots 7/8; those are lost in BRF (6 dots). Unicode braille keeps them.`,
-    noDiacritics: 'Warning: this OCR text contains no diacritics at all. That is suspicious — the OCR probably stripped the háčky/accents. Please check the text.',
-    ocrBusy: 'Running OCR… (language data loads the first time)',
-    pdfBusy: 'Opening PDF… (the PDF engine loads the first time)',
-    pdfPage: (n, total) => `Reading PDF: page ${n} of ${total}…`,
-    pdfLoaded: (name, pages) => `Loaded PDF ${name} (${pages} pages).`,
-    pdfScanned: (pages) => `This PDF (${pages} pages) has no text layer — it looks like a scan. Choose the OCR language and run OCR.`,
-    pdfOcrPage: (n, total) => `OCR of PDF page ${n} of ${total}…`,
-    pdfPassword: 'This PDF is password-protected; HELIPAD cannot open it.',
-    pdfInvalid: 'This file is not a valid PDF (corrupt, or not a PDF).',
-    pdfError: 'This PDF could not be read.',
-    fileLoaded: (n) => `Loaded file ${n}.`,
-    favorites: 'Favorites', all: 'All systems',
-    learningPreset: 'Learning preset: grade 1, short lines',
-    learningNote: 'For learning a new language, grade 1 (uncontracted) is clearest; contractions come later.',
-  },
+const STRINGS = {
+tagline: "Let your braille take off straight up!",
+learnLink: 'Learn a braille system',
+privacy: '<strong>Privacy:</strong> everything happens in your browser. Your text is never sent anywhere.',
+systemLabel: 'Language / braille system', searchPlaceholder: 'Search systems…',
+systemHelp: 'Favorites first. Type to search all systems. Grade 0/1 is uncontracted, grade 2/3 is contracted.',
+learnThis: 'Learn this system',
+inputLabel: 'Text (type, paste, or open a file)',
+inputPlaceholder: 'Type or paste your text here…',
+fileLabel: 'Open file (.txt, .md, .html, .docx, .epub, .odt, .pdf, image for OCR)',
+ocrLangLabel: 'OCR language', ocrRun: 'Run OCR',
+optionsLegend: 'Settings', widthLabel: 'Cells per line',
+linesLabel: 'Lines per page',
+noContractions: 'No contractions (where the table supports it)',
+tenjiLong: 'Long vowels with chōon (とう → とー), as in tenji',
+outputLabel: 'Braille (Unicode)',
+copyUnicode: 'Copy Unicode braille', copyBrf: 'Copy BRF text',
+downloadBrf: 'Download .brf', downloadUnicode: 'Download Unicode braille .txt',
+downloadSjis: 'Download legacy Shift_JIS .txt',
+downloadAsc: 'Download device table (.asc)',
+aboutH: 'How it works',
+about1: 'HELIPAD uses liblouis tables for more than 250 braille systems and its own tenji converter for Japanese (kana or romaji, no kanji cells). BRF output uses real capital and number signs from the language table, so no dot-7/dot-8 device-table hacks.',
+about2: 'Your draft and settings are stored only in your own browser (localStorage), so your work is not lost.',
+footerNote: "made for braille readers and their helicopters",
+converted: (c, l, p) => `${c} cells, ${l} lines, ${p} pages.`,
+copied: 'Copied.', converting: 'Converting…',
+kanjiWarn: (n, chars) => `Warning: ${n} character(s) not converted (kanji/unknown): ${chars}. They appear as ⠿ in the output. Paste kana or romaji for a full conversion.`,
+dots78Warn: (n) => `Warning: ${n} cell(s) use dots 7/8; those are lost in BRF (6 dots). Unicode braille keeps them.`,
+noDiacritics: 'Warning: this OCR text contains no diacritics at all. That is suspicious — the OCR probably stripped the háčky/accents. Please check the text.',
+ocrBusy: 'Running OCR… (language data loads the first time)',
+pdfBusy: 'Opening PDF… (the PDF engine loads the first time)',
+pdfPage: (n, total) => `Reading PDF: page ${n} of ${total}…`,
+pdfLoaded: (name, pages) => `Loaded PDF ${name} (${pages} pages).`,
+pdfScanned: (pages) => `This PDF (${pages} pages) has no text layer — it looks like a scan. Choose the OCR language and run OCR.`,
+pdfOcrPage: (n, total) => `OCR of PDF page ${n} of ${total}…`,
+pdfPassword: 'This PDF is password-protected; HELIPAD cannot open it.',
+pdfInvalid: 'This file is not a valid PDF (corrupt, or not a PDF).',
+pdfError: 'This PDF could not be read.',
+fileLoaded: (n) => `Loaded file ${n}.`,
+favorites: 'Favorites', all: 'All systems',
+learningPreset: 'Learning preset: grade 1, short lines',
+learningNote: 'For learning a new language, grade 1 (uncontracted) is clearest; contractions come later.',
 };
 
-let lang = localStorage.getItem('helipad.lang') || 'nl';
 let systems = [];
 let byFile = new Map();
 let currentBraille = '';
@@ -115,20 +69,8 @@ let currentWarnings = [];
 let debounce = null;
 
 function t(key, ...args) {
-  const v = I18N[lang][key] || I18N.en[key] || key;
+  const v = STRINGS[key] || key;
   return typeof v === 'function' ? v(...args) : v;
-}
-
-function applyLang() {
-  document.documentElement.lang = lang;
-  document.querySelectorAll('[data-i18n]').forEach((el) => {
-    el.innerHTML = t(el.dataset.i18n);
-  });
-  document.querySelectorAll('[data-i18n-placeholder]').forEach((el) => {
-    el.placeholder = t(el.dataset.i18nPlaceholder);
-  });
-  localStorage.setItem('helipad.lang', lang);
-  buildSystemList(els.search.value);
 }
 
 function systemLabel(s) {
@@ -268,12 +210,11 @@ async function init() {
   els.lines.value = draft.lines || 25;
   els.noContractions.checked = !!draft.noContractions;
   els.tenjiLong.checked = draft.tenjiLong !== false;
-  applyLang();
+  localStorage.removeItem('helipad.lang'); // English-only UI; drop the old toggle setting
+  buildSystemList(els.search.value);
   els.system.value = params.get('table') || draft.system || 'cs.tbl';
   await convert();
 
-  $('lang-nl').addEventListener('click', () => { lang = 'nl'; applyLang(); convert(); });
-  $('lang-en').addEventListener('click', () => { lang = 'en'; applyLang(); convert(); });
   els.search.addEventListener('input', () => buildSystemList(els.search.value));
   els.system.addEventListener('change', convert);
   els.input.addEventListener('input', scheduleConvert);
