@@ -45,7 +45,9 @@ export async function deriveBraille(segment, warnings = []) {
     for (const w of r.warnings) warnings.push({ system, ...w });
     return r.braille;
   }
-  const table = TABLES[system];
+  // A per-file/preference table choice (grade) wins over the
+  // default table for the system.
+  const table = segment.table || TABLES[system];
   if (!table) throw new Error(
     `unknown system "${system}" — known systems: ` +
     `${Object.keys(SYSTEMS).join(', ')}`);

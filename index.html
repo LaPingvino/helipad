@@ -14,6 +14,7 @@
   <p>
     <a href="learn/index.html">Learn a braille system</a>
     · <a href="#mixed">Mixed document</a>
+    · <a href="#preferences">My preferences</a>
   </p>
   <p><strong>Privacy:</strong> everything happens in your browser. Your text is never sent anywhere.</p>
 </header>
@@ -122,6 +123,39 @@
   <p id="status" aria-live="polite"></p>
 </form>
 
+<section id="preferences" aria-labelledby="preferences-h">
+  <h2 id="preferences-h">My usual preferences</h2>
+  <p>Your languages, in order. When HELIPAD is unsure which
+  language a section is, it prefers the languages higher in this
+  list — a hint, never an override: clear evidence in the text
+  always wins, and the suggestion says when a hint decided.
+  For each language you can choose the braille system and grade
+  you prefer, and how it should be approximated in pure-BRF
+  output. Preferences are stored only in your browser; export
+  them to back them up or share them.</p>
+  <div id="pref-languages"></div>
+  <p>
+    <label for="pref-add-language">Add a language</label>
+    <select id="pref-add-language"></select>
+    <button type="button" id="pref-add">Add</button>
+  </p>
+  <p>
+    <label for="pref-output-mode">Preferred mixed output mode</label>
+    <select id="pref-output-mode">
+      <option value="A">A — computer-style (ANSI book + table)</option>
+      <option value="B">B — switch markers (ANSI book + table)</option>
+      <option value="C">C — pure BRF, one file</option>
+    </select>
+  </p>
+  <p>
+    <button type="button" id="pref-export">Export preferences (JSON)</button>
+    <label for="pref-import">Import preferences (JSON)</label>
+    <input type="file" id="pref-import" accept=".json,application/json">
+    <button type="button" id="pref-reset">Reset to defaults</button>
+  </p>
+  <p id="pref-status" aria-live="polite"></p>
+</section>
+
 <section id="mixed-suggestion" aria-labelledby="mixed-suggestion-h" hidden>
   <h2 id="mixed-suggestion-h">Mixed sections?</h2>
   <p id="mixed-suggestion-text" aria-live="polite"></p>
@@ -152,6 +186,21 @@
     <p><label><input type="radio" name="mixed-mode" value="C">
       <span>C — pure BRF: one .brf file, 6-dot Braille ASCII only, any BRF device with a US table. Sections that cannot go in 6 dots need a transliteration approximation (labelled in the marker, e.g. =JA-R@EN=); they are never silently folded.</span></label></p>
   </fieldset>
+  <h3>This file</h3>
+  <p>Setup for this document only — separate from
+  <a href="#preferences">my usual preferences</a>. Languages are
+  listed most common first, as detected in this file; change the
+  system per language here and it applies to this file's sections.
+  Download the document with its setup, or the setup alone as a
+  sidecar file; reopening either restores it.</p>
+  <div id="file-setup"></div>
+  <p>
+    <button type="button" id="file-download-document">Download document with setup (.txt)</button>
+    <button type="button" id="file-download-setup">Download this file's setup (JSON)</button>
+    <label for="file-open-setup">Open document or setup file</label>
+    <input type="file" id="file-open-setup" accept=".txt,.json,text/plain,application/json">
+  </p>
+  <p id="file-setup-status" aria-live="polite"></p>
   <p><button type="button" id="mixed-convert">Convert mixed document</button></p>
   <p id="mixed-status" aria-live="polite"></p>
   <p id="mixed-errors" role="alert"></p>

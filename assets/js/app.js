@@ -8,7 +8,13 @@ import { ocrImage, diacriticsWarning } from './ocr.js';
 import { openPdf } from './pdf.js';
 import { assessMatch, splitIntoSegments } from './autosplit.mjs';
 import { buildOutputsFromSegments, DEMO_DOCUMENT } from './mixed-convert.mjs';
-import { parseSegments, SYSTEMS } from './mixed.mjs';
+import { parseSegments, parseDocument, serializeSegments, SYSTEMS }
+  from './mixed.mjs';
+import { defaultPreferences, normalizePreferences, parsePreferences,
+  serializePreferences, documentSetupFromSegments,
+  normalizeDocumentSetup, parseDocumentSetup, serializeDocumentSetup,
+  applySetupToSegments, PREFERENCES_KEY, DOCUMENT_SETUP_KEY }
+  from './hints.mjs';
 
 const $ = (id) => document.getElementById(id);
 const els = {
@@ -99,7 +105,8 @@ function buildSystemList(filter = '') {
   favGroup.label = t('favorites');
   const allGroup = document.createElement('optgroup');
   allGroup.label = t('all');
-  const favSet = new Set(systems.favorites);
+  const favSet = new Set([...(preferences?.languages || [])
+    .map((l) => l.system), ...systems.favorites]);
   for (const s of [systems.tenji, ...systems.tables]) {
     if (!match(s)) continue;
     const opt = document.createElement('option');
@@ -110,8 +117,9 @@ function buildSystemList(filter = '') {
   }
   // Favorites in curated order.
   const favOpts = [...favGroup.children];
-  favOpts.sort((a, b) =>
-    systems.favorites.indexOf(a.value) - systems.favorites.indexOf(b.value));
+  const favOrder = [...(preferences?.languages || []).map((l) => l.system),
+    ...systems.favorites];
+  favOpts.sort((a, b) => favOrder.indexOf(a.value) - favOrder.indexOf(b.value));
   favOpts.forEach((o) => favGroup.appendChild(o));
   if (favGroup.children.length) els.system.appendChild(favGroup);
   if (allGroup.children.length) els.system.appendChild(allGroup);
@@ -221,6 +229,7 @@ async function init() {
   els.noContractions.checked = !!draft.noContractions;
   els.tenjiLong.checked = draft.tenjiLong !== false;
   localStorage.removeItem('helipad.lang'); // English-only UI; drop the old toggle setting
+  initPreferences();
   buildSystemList(els.search.value);
   els.system.value = params.get('table') || draft.system || 'cs.tbl';
   await convert();
@@ -270,7 +279,18 @@ async function init() {
       return;
     }
     try {
-      els.input.value = await extractFile(file);
+      const extracted = await extractFile(file);
+      if (extracted.startsWith('# helipad-mixed 1')) {
+        const doc = parseDocument(extracted);
+        els.input.value = doc.segments.map((s) => s.text).join('\n\n');
+        els.status.textContent =
+          `Loaded mixed document ${file.name}` +
+          (doc.setup ? ' with its saved setup.' : '.');
+        await convert();
+        openMixed(doc.segments, { setup: doc.setup });
+        return;
+      }
+      els.input.value = extracted;
       els.status.textContent = t('fileLoaded', file.name);
       await convert();
     } catch (e) {
@@ -354,6 +374,314 @@ async function init() {
   });
 }
 
+
+// ---------- hints: my usual preferences + this file ----------
+// Preferences are hints for the heuristics (tie-breaks, seeding),
+// never overrides. This-file setup is separate and travels with
+// the document. See hints.mjs.
+let preferences = defaultPreferences();
+let documentSetup = null;
+
+function setMixedMode(mode) {
+  const radio = document.querySelector(
+    `input[name="mixed-mode"][value="${mode}"]`);
+  if (radio) radio.checked = true;
+}
+function currentMixedMode() {
+  return document.querySelector('input[name="mixed-mode"]:checked')?.value
+    || preferences.outputMode;
+}
+function savePreferences(status) {
+  preferences = normalizePreferences(preferences);
+  localStorage.setItem(PREFERENCES_KEY, serializePreferences(preferences));
+  if (status) $('pref-status').textContent = status;
+}
+function systemChoicesFor(code, current) {
+  const all = [systems.tenji, ...systems.tables];
+  const matches = all.filter((x) =>
+    (x.language || '').split('-')[0] === code ||
+    (code === 'kan' && x.file === 'ja-kantenji.utb'));
+  if (current && !matches.some((x) => x.file === current)) {
+    const cur = byFile.get(current);
+    if (cur) matches.unshift(cur);
+    else matches.unshift({ file: current, displayName: current, grade: '' });
+  }
+  return matches;
+}
+function fillSystemSelect(select, code, current, labelPrefix) {
+  select.textContent = '';
+  for (const choice of systemChoicesFor(code, current)) {
+    const opt = document.createElement('option');
+    opt.value = choice.file;
+    opt.textContent = systemLabel(choice);
+    select.append(opt);
+  }
+  if (current) select.value = current;
+  select.setAttribute('aria-label', labelPrefix);
+}
+const TRANSLIT_LABELS = {
+  native: 'native cells (no approximation)',
+  romaji: 'romaji approximation in pure BRF',
+  pinyin: 'pinyin approximation in pure BRF',
+  transliteration: 'transliteration approximation in pure BRF',
+};
+function fillTranslitSelect(select, current, label) {
+  select.textContent = '';
+  for (const [value, text] of Object.entries(TRANSLIT_LABELS)) {
+    const opt = document.createElement('option');
+    opt.value = value;
+    opt.textContent = text;
+    select.append(opt);
+  }
+  select.value = current || 'native';
+  select.setAttribute('aria-label', label);
+}
+
+function renderPreferences() {
+  const box = $('pref-languages');
+  box.textContent = '';
+  preferences.languages.forEach((entry, i) => {
+    const fs = document.createElement('fieldset');
+    const legend = document.createElement('legend');
+    legend.textContent = `${i + 1}. ${SYSTEMS[entry.code] || entry.code} (${entry.code})`;
+    fs.append(legend);
+    const sysLabel = document.createElement('label');
+    sysLabel.textContent = 'Preferred system / grade ';
+    const sysSelect = document.createElement('select');
+    fillSystemSelect(sysSelect, entry.code, entry.system,
+      `Preferred system for ${entry.code}`);
+    sysSelect.addEventListener('change', () => {
+      entry.system = sysSelect.value;
+      entry.grade = byFile.get(sysSelect.value)?.grade || '';
+      savePreferences(`Preferred system for ${entry.code}: ` +
+        `${sysSelect.selectedOptions[0]?.textContent || entry.system}.`);
+      buildSystemList(els.search.value);
+    });
+    sysLabel.append(sysSelect);
+    fs.append(sysLabel);
+    const transLabel = document.createElement('label');
+    transLabel.textContent = ' Approximation ';
+    const transSelect = document.createElement('select');
+    fillTranslitSelect(transSelect, entry.transliteration,
+      `Approximation preference for ${entry.code}`);
+    transSelect.addEventListener('change', () => {
+      entry.transliteration = transSelect.value;
+      savePreferences(`Approximation for ${entry.code}: ${transSelect.value}.`);
+    });
+    transLabel.append(transSelect);
+    fs.append(transLabel);
+    const row = document.createElement('p');
+    const btn = (label, fn, disabled = false) => {
+      const b = document.createElement('button');
+      b.type = 'button';
+      b.textContent = label;
+      b.disabled = disabled;
+      b.setAttribute('aria-label', `${entry.code}: ${label}`);
+      b.addEventListener('click', fn);
+      row.append(b);
+    };
+    btn('Move up', () => {
+      [preferences.languages[i - 1], preferences.languages[i]] =
+        [preferences.languages[i], preferences.languages[i - 1]];
+      savePreferences(`${entry.code} moved up; order is now ` +
+        preferences.languages.map((l) => l.code).join(', ') + '.');
+      renderPreferences();
+    }, i === 0);
+    btn('Move down', () => {
+      [preferences.languages[i + 1], preferences.languages[i]] =
+        [preferences.languages[i], preferences.languages[i + 1]];
+      savePreferences(`${entry.code} moved down; order is now ` +
+        preferences.languages.map((l) => l.code).join(', ') + '.');
+      renderPreferences();
+    }, i === preferences.languages.length - 1);
+    btn('Remove', () => {
+      preferences.languages.splice(i, 1);
+      savePreferences(`${entry.code} removed from preferences.`);
+      renderPreferences();
+    }, preferences.languages.length === 1);
+    fs.append(row);
+    box.append(fs);
+  });
+  const addSelect = $('pref-add-language');
+  addSelect.textContent = '';
+  for (const [code, label] of Object.entries(SYSTEMS)) {
+    if (preferences.languages.some((l) => l.code === code)) continue;
+    const opt = document.createElement('option');
+    opt.value = code;
+    opt.textContent = `${label} (${code})`;
+    addSelect.append(opt);
+  }
+  $('pref-output-mode').value = preferences.outputMode;
+}
+
+function initPreferences() {
+  try {
+    const stored = localStorage.getItem(PREFERENCES_KEY);
+    preferences = stored ? parsePreferences(stored) : defaultPreferences();
+  } catch { preferences = defaultPreferences(); }
+  renderPreferences();
+  $('pref-add').addEventListener('click', () => {
+    const code = $('pref-add-language').value;
+    if (!code) return;
+    preferences.languages.push({ code, system: '', grade: '',
+      transliteration: code === 'ja' || code === 'kan' ? 'romaji'
+        : code === 'zh' ? 'pinyin' : 'native' });
+    preferences = normalizePreferences(preferences);
+    savePreferences(`${code} added to preferences.`);
+    renderPreferences();
+  });
+  $('pref-output-mode').addEventListener('change', (e) => {
+    preferences.outputMode = e.target.value;
+    savePreferences(`Preferred mixed output mode: ${e.target.value}.`);
+    if (!documentSetup) setMixedMode(e.target.value);
+  });
+  $('pref-export').addEventListener('click', () =>
+    download('helipad-preferences.json', serializePreferences(preferences),
+      'application/json'));
+  $('pref-import').addEventListener('change', async (e) => {
+    const file = e.target.files[0];
+    if (!file) return;
+    try {
+      preferences = parsePreferences(await file.text());
+      savePreferences('Preferences imported: ' +
+        preferences.languages.map((l) => l.code).join(', ') + '.');
+      renderPreferences();
+      buildSystemList(els.search.value);
+    } catch (err) {
+      $('pref-status').textContent = 'Import failed: ' + err.message;
+    }
+    e.target.value = '';
+  });
+  $('pref-reset').addEventListener('click', () => {
+    preferences = defaultPreferences();
+    savePreferences('Preferences reset to defaults: ' +
+      preferences.languages.map((l) => l.code).join(', ') + '.');
+    renderPreferences();
+    buildSystemList(els.search.value);
+  });
+  initFileSetup();
+}
+
+// This file: languages present (most common first), editable
+// system per language, output mode — distinct from preferences.
+function renderFileSetup() {
+  const box = $('file-setup');
+  if (!box || box.contains(document.activeElement)) return;
+  syncSegmentsFromDom();
+  const setup = documentSetupFromSegments(
+    mixedSegments.filter((s) => s.text.trim()), currentMixedMode(),
+    preferences);
+  // Keep explicit this-file choices over freshly computed defaults.
+  if (documentSetup) {
+    for (const entry of setup.languages) {
+      const saved = documentSetup.languages.find((l) => l.code === entry.code);
+      if (saved?.system) entry.system = saved.system;
+      if (saved?.transliteration) entry.transliteration = saved.transliteration;
+    }
+    setup.outputMode = documentSetup.outputMode || setup.outputMode;
+  }
+  documentSetup = setup;
+  box.textContent = '';
+  if (!setup.languages.length) {
+    box.textContent = 'No sections yet.';
+    return;
+  }
+  const list = document.createElement('ol');
+  for (const entry of setup.languages) {
+    const li = document.createElement('li');
+    li.textContent = `${SYSTEMS[entry.code] || entry.code} (${entry.code}) — ` +
+      `${entry.sections} section(s), ${entry.characters} characters. `;
+    const sysSelect = document.createElement('select');
+    fillSystemSelect(sysSelect, entry.code, entry.system,
+      `System for ${entry.code} in this file`);
+    sysSelect.addEventListener('change', () => {
+      syncSegmentsFromDom();
+      entry.system = sysSelect.value;
+      entry.grade = byFile.get(sysSelect.value)?.grade || '';
+      mixedSegments = mixedSegments.map((seg) => seg.system === entry.code
+        ? { ...seg, table: sysSelect.value === 'ja-tenji'
+            ? undefined : sysSelect.value }
+        : seg);
+      documentSetup = setup;
+      localStorage.setItem(DOCUMENT_SETUP_KEY,
+        serializeDocumentSetup(documentSetup));
+      $('file-setup-status').textContent =
+        `This file: ${entry.code} uses ${sysSelect.value}. ` +
+        'Your usual preferences are unchanged.';
+      renderSegments();
+      convertMixed();
+    });
+    li.append(sysSelect);
+    const transSelect = document.createElement('select');
+    fillTranslitSelect(transSelect, entry.transliteration,
+      `Approximation for ${entry.code} in this file`);
+    transSelect.addEventListener('change', () => {
+      syncSegmentsFromDom();
+      entry.transliteration = transSelect.value;
+      mixedSegments = applySetupToSegments(mixedSegments, setup);
+      documentSetup = setup;
+      $('file-setup-status').textContent =
+        `This file: ${entry.code} approximation ${transSelect.value}.`;
+      renderSegments();
+    });
+    li.append(transSelect);
+    list.append(li);
+  }
+  box.append(list);
+  const modeP = document.createElement('p');
+  modeP.textContent = `Output mode for this file: ${setup.outputMode} ` +
+    '(change it with the output mode choices below).';
+  box.append(modeP);
+}
+
+function initFileSetup() {
+  $('file-download-document').addEventListener('click', () => {
+    syncSegmentsFromDom();
+    const setup = documentSetupFromSegments(
+      mixedSegments.filter((s) => s.text.trim()), currentMixedMode(),
+      preferences);
+    download('helipad-mixed-document.txt',
+      serializeSegments(mixedSegments, setup));
+    $('file-setup-status').textContent =
+      'Downloaded the document with its setup in the header; ' +
+      'reopening it here restores languages, systems and mode.';
+  });
+  $('file-download-setup').addEventListener('click', () => {
+    syncSegmentsFromDom();
+    const setup = documentSetupFromSegments(
+      mixedSegments.filter((s) => s.text.trim()), currentMixedMode(),
+      preferences);
+    download('helipad-document-setup.json',
+      serializeDocumentSetup(setup), 'application/json');
+  });
+  $('file-open-setup').addEventListener('change', async (e) => {
+    const file = e.target.files[0];
+    if (!file) return;
+    try {
+      const text = await file.text();
+      if (text.startsWith('# helipad-mixed 1')) {
+        const doc = parseDocument(text);
+        openMixed(doc.segments, { setup: doc.setup });
+        $('file-setup-status').textContent =
+          'Document opened' + (doc.setup
+            ? ' with its saved setup restored.' : '.');
+      } else {
+        const setup = parseDocumentSetup(text);
+        syncSegmentsFromDom();
+        openMixed(applySetupToSegments(mixedSegments, setup),
+          { setup });
+        $('file-setup-status').textContent =
+          'Setup applied to this file: ' +
+          setup.languages.map((l) => l.code).join(', ') +
+          `, mode ${setup.outputMode}. Preferences unchanged.`;
+      }
+    } catch (err) {
+      $('file-setup-status').textContent = 'Open failed: ' + err.message;
+    }
+    e.target.value = '';
+  });
+}
+
 // ---------- mixed document (integrated) ----------
 // Segment list UI over the shared mixed core. Auto-match only ever
 // *suggests*; accepting is one click, dismissing keeps the single
@@ -375,7 +703,8 @@ function checkMixedSuggestion(text) {
   if (!els.mixedSection.hidden) return; // already in mixed mode
   const code = chosenMixedCode();
   const result = assessMatch(text, { chosenSystem: code,
-    braille: currentBraille, warnings: currentWarnings });
+    braille: currentBraille, warnings: currentWarnings,
+    hints: preferences });
   const key = code + '\n' + text;
   if (result.clean || key === dismissedSuggestionKey) {
     els.mixedSuggestion.hidden = true;
@@ -389,7 +718,11 @@ function checkMixedSuggestion(text) {
     'This text mixes scripts/languages — split into sections? ' +
     `Why: ${result.reasons.join('; ')}. ` +
     `Suggested ${result.segments.length} section(s): ${systemsList} ` +
-    '(? = please check). Your single-system conversion above stays as it is until you accept.';
+    '(? = please check).' +
+    (result.segments.some((s) => s.reason?.includes('from your preferences'))
+      ? ' Some choices came from your preferences (hints), as noted per section.'
+      : '') +
+    ' Your single-system conversion above stays as it is until you accept.';
   els.mixedSuggestion.hidden = false;
 }
 
@@ -399,6 +732,7 @@ function syncSegmentsFromDom() {
   mixedSegments = [...boxes].map((box) => {
     const get = (cls) => box.querySelector('.' + cls);
     const seg = {
+      ...(box.dataset.table ? { table: box.dataset.table } : {}),
       system: get('seg-system').value,
       kind: get('seg-kind').value,
       text: get('seg-text').value,
@@ -425,6 +759,7 @@ function renderSegments() {
     const fs = document.createElement('fieldset');
     fs.dataset.index = i;
     fs.dataset.reason = seg.reason || '';
+    fs.dataset.table = seg.table || '';
     fs.dataset.uncertain = seg.uncertain ? '1' : '';
     const legend = document.createElement('legend');
     legend.textContent = `Section ${i + 1}: ${SYSTEMS[seg.system] || seg.system}` +
@@ -507,6 +842,7 @@ function renderSegments() {
     fs.append(btnRow);
     els.mixedSegmentsBox.append(fs);
   });
+  renderFileSetup();
 }
 
 function renderMixedDownloads() {
@@ -530,6 +866,10 @@ async function convertMixed() {
   syncSegmentsFromDom();
   const mode = document.querySelector(
     'input[name="mixed-mode"]:checked')?.value || 'B';
+  documentSetup = documentSetupFromSegments(
+    mixedSegments.filter((s) => s.text.trim()), mode, preferences);
+  localStorage.setItem(DOCUMENT_SETUP_KEY,
+    serializeDocumentSetup(documentSetup));
   els.mixedStatus.textContent = 'Converting mixed document…';
   els.mixedErrors.textContent = '';
   try {
@@ -554,9 +894,12 @@ async function convertMixed() {
   }
 }
 
-function openMixed(segments, { focus = true } = {}) {
-  mixedSegments = segments.length ? segments
+function openMixed(segments, { focus = true, setup = null } = {}) {
+  documentSetup = setup ? normalizeDocumentSetup(setup) : null;
+  const base = segments.length ? segments
     : [{ system: chosenMixedCode(), kind: 'print', text: els.input.value }];
+  mixedSegments = applySetupToSegments(base, documentSetup || preferences);
+  setMixedMode(documentSetup?.outputMode || preferences.outputMode);
   els.mixedSection.hidden = false;
   els.mixedSuggestion.hidden = true;
   renderSegments();
@@ -581,7 +924,7 @@ function initMixed() {
       'Kept the single system. Mixed sections are still available below.';
   });
   const openFromText = () => openMixed(splitIntoSegments(els.input.value,
-    { defaultSystem: chosenMixedCode() }));
+    { defaultSystem: chosenMixedCode(), hints: preferences }));
   const openDemo = () => openMixed(parseSegments(DEMO_DOCUMENT));
   $('mixed-open').addEventListener('click', openFromText);
   $('mixed-open-demo').addEventListener('click', openDemo);

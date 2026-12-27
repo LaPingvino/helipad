@@ -25,7 +25,12 @@
 //
 // Interchange format (plain text, round-trips segments exactly):
 //     # helipad-mixed 1
+//     # helipad-setup 1 {"kind":"helipad-document-setup",...}
 //     :: nl print
+// The optional setup line is this file's setup (languages most
+// common first, system per language, output mode — hints.mjs);
+// reopening the document restores it. Segment headers may carry
+// table=<file> when a non-default table/grade was chosen.
 //     Goedemorgen...
 //     :: kan braille
 //     ⢏⢇⢎...
@@ -63,28 +68,38 @@ export const normalizeCells = (text) => [...text].map((ch) => {
 }).join('');
 
 // ---------- interchange format ----------
-export function serializeSegments(segments) {
+export function serializeSegments(segments, setup = null) {
   const out = ['# helipad-mixed 1'];
+  if (setup) out.push('# helipad-setup 1 ' + JSON.stringify(setup));
   for (const s of segments) {
     if (!CODE_RE.test(s.system)) throw new Error(`bad system code ${s.system}`);
     if (!['print', 'braille'].includes(s.kind)) throw new Error(`bad kind ${s.kind}`);
     // Mode C approximation: header carries type+target, body keeps the
     // original print, '~' line shows the intermediate transliteration.
     const approx = s.approx ? ` approx ${s.approx.type}>${s.approx.target}` : '';
-    out.push(`:: ${s.system} ${s.kind}${approx}`, s.text.replace(/\n+$/, ''));
+    const table = s.table ? ` table=${s.table}` : '';
+    out.push(`:: ${s.system} ${s.kind}${approx}${table}`, s.text.replace(/\n+$/, ''));
     if (s.approx) out.push(`~ ${s.approx.transliteration}`);
   }
   return out.join('\n') + '\n';
 }
-export function parseSegments(text) {
+export function parseDocument(text) {
   const lines = text.split('\n');
   if (lines[0] !== '# helipad-mixed 1') throw new Error('missing helipad-mixed header');
   const segments = [];
+  let setup = null;
   let cur = null;
   for (const line of lines.slice(1)) {
-    const m = line.match(/^:: ([a-z][a-z0-9-]*) (print|braille)(?: approx ([a-z]+)>([a-z][a-z0-9-]*))?$/);
+    const setupMatch = line.match(/^# helipad-setup 1 (.+)$/);
+    if (setupMatch && !cur) {
+      try { setup = JSON.parse(setupMatch[1]); }
+      catch { throw new Error('bad helipad-setup line in document header'); }
+      continue;
+    }
+    const m = line.match(/^:: ([a-z][a-z0-9-]*) (print|braille)(?: approx ([a-z]+)>([a-z][a-z0-9-]*))?(?: table=([A-Za-z0-9._-]+))?$/);
     if (m) {
       cur = { system: m[1], kind: m[2], lines: [],
+        ...(m[5] ? { table: m[5] } : {}),
         ...(m[3] ? { approx: { type: m[3], target: m[4], transliteration: null } } : {}) };
       segments.push(cur);
     } else if (cur?.approx && line.startsWith('~ '))
@@ -92,9 +107,13 @@ export function parseSegments(text) {
     else if (cur) cur.lines.push(line);
     else if (line.trim()) throw new Error(`content before first segment: ${line}`);
   }
-  return segments.map(({ system, kind, lines, approx }) =>
+  return { setup, segments: segments.map(({ system, kind, lines, approx, table }) =>
     ({ system, kind, text: lines.join('\n').replace(/\n+$/, ''),
-      ...(approx ? { approx } : {}) }));
+      ...(table ? { table } : {}),
+      ...(approx ? { approx } : {}) })) };
+}
+export function parseSegments(text) {
+  return parseDocument(text).segments;
 }
 
 // ---------- mode B: switch markers ----------

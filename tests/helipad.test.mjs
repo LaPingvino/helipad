@@ -400,3 +400,107 @@ test('textbook round-trips in mode C pure BRF for the road', async () => {
   assert.ok(new TextDecoder().decode(brf).includes('=CS='));
   assert.ok(new TextDecoder().decode(brf).includes('=EN='));
 });
+
+import { defaultPreferences, normalizePreferences, parsePreferences,
+  serializePreferences, documentSetupFromSegments, parseDocumentSetup,
+  serializeDocumentSetup, applySetupToSegments }
+  from '../assets/js/hints.mjs';
+import { parseDocument } from '../assets/js/mixed.mjs';
+
+test('hints: preference order breaks ties, reason says so', () => {
+  // "Den casa." scores cs and de equally (word "den").
+  const deFirst = normalizePreferences({ languages: [{ code: 'de' }, { code: 'cs' }] });
+  const csFirst = normalizePreferences({ languages: [{ code: 'cs' }, { code: 'de' }] });
+  const de = splitIntoSegments('Den casa.', { hints: deFirst });
+  assert.equal(de[0].system, 'de');
+  assert.ok(de[0].reason.includes('chose de from your preferences'));
+  assert.equal(de[0].uncertain, true);
+  const cs = splitIntoSegments('Den casa.', { hints: csFirst });
+  assert.equal(cs[0].system, 'cs');
+  assert.ok(cs[0].reason.includes('chose cs from your preferences'));
+  // Cyrillic/Han ambiguity also follows hints.
+  const bg = normalizePreferences({ languages: [{ code: 'bg' }] });
+  assert.equal(splitIntoSegments('Привет мир, как дела?', { hints: bg })[0].system, 'bg');
+  const zh = normalizePreferences({ languages: [{ code: 'zh' }] });
+  assert.equal(splitIntoSegments('木林森', { hints: zh })[0].system, 'zh');
+});
+
+test('hints: confident evidence beats a hint (hint is not override)', () => {
+  const enOnly = normalizePreferences({ languages: [{ code: 'en' }] });
+  const segs = splitIntoSegments(
+    'Příliš žluťoučký kůň úpěl ďábelské ódy.', { hints: enOnly });
+  assert.equal(segs[0].system, 'cs');
+  assert.equal(segs[0].uncertain, false);
+  assert.ok(!segs[0].reason.includes('from your preferences'));
+});
+
+test('hints: preferences persist shape, export/import round-trip', () => {
+  const prefs = defaultPreferences();
+  assert.deepEqual(prefs.languages.map((l) => l.code),
+    ['en', 'cs', 'nl', 'de', 'ja', 'eo']);
+  assert.equal(prefs.languages[0].system, 'en-ueb-g1.ctb');
+  assert.equal(prefs.languages[0].grade, '1');
+  assert.equal(prefs.languages.find((l) => l.code === 'ja').system, 'ja-tenji');
+  const custom = normalizePreferences({ outputMode: 'C', languages: [
+    { code: 'cs' }, { code: 'cs' }, { code: 'en', system: 'en-ueb-g2.ctb', grade: '2' },
+    { code: 'BAD CODE!' }] });
+  assert.deepEqual(custom.languages.map((l) => l.code), ['cs', 'en'],
+    'duplicates and invalid codes dropped, order kept');
+  assert.deepEqual(parsePreferences(serializePreferences(custom)), custom);
+  assert.throws(() => parsePreferences('{"kind":"other"}'), /not a HELIPAD/);
+  assert.throws(() => parsePreferences('nope'), /not valid JSON/);
+});
+
+test('hints: per-file setup frequency order + interchange round-trip', () => {
+  const segments = [
+    { system: 'cs', kind: 'print', text: 'Dobrý den, jak se máte?' },
+    { system: 'en', kind: 'print', text: 'Good morning, this is a longer English section here.' },
+    { system: 'cs', kind: 'print', text: 'Děkuji.' },
+    { system: 'ja', kind: 'print', text: 'おはよう' },
+  ];
+  const setup = documentSetupFromSegments(segments, 'C', defaultPreferences());
+  assert.deepEqual(setup.languages.map((l) => l.code), ['en', 'cs', 'ja'],
+    'most common (characters) first');
+  assert.equal(setup.outputMode, 'C');
+  assert.equal(setup.languages.find((l) => l.code === 'ja').transliteration, 'romaji');
+  // Sidecar JSON round-trip.
+  assert.deepEqual(parseDocumentSetup(serializeDocumentSetup(setup)), setup);
+  // Interchange header round-trip restores setup and segment tables.
+  const withTable = applySetupToSegments(segments, {
+    ...setup, languages: setup.languages.map((l) =>
+      l.code === 'en' ? { ...l, system: 'en-ueb-g2.ctb', grade: '2' } : l),
+  });
+  assert.equal(withTable[1].table, 'en-ueb-g2.ctb');
+  assert.equal(withTable[3].approx.type, 'romaji');
+  const doc = parseDocument(serializeSegments(withTable, setup));
+  assert.deepEqual(doc.setup, setup);
+  assert.equal(doc.segments[1].table, 'en-ueb-g2.ctb');
+  assert.deepEqual(doc.segments.map((s) => s.text),
+    segments.map((s) => s.text));
+  // Old documents without setup still parse.
+  assert.deepEqual(parseSegments('# helipad-mixed 1\n:: en print\nHello.\n'),
+    [{ system: 'en', kind: 'print', text: 'Hello.' }]);
+});
+
+test('hints: textbook fixture still splits consistently with hints', () => {
+  const segs = splitIntoSegments(TEXTBOOK,
+    { defaultSystem: 'en', hints: defaultPreferences() });
+  assert.deepEqual(segs.map((s) => s.system), [
+    'en', 'cs', 'en',
+    'cs', 'en', 'cs', 'en', 'cs', 'en', 'cs', 'en',
+    'cs', 'en',
+  ]);
+});
+
+test('hints UI present: preferences and this-file sections', () => {
+  const html = fs.readFileSync(new URL('../index.html', import.meta.url), 'utf8');
+  for (const needle of ['id="preferences"', 'My usual preferences',
+    'id="pref-languages"', 'id="pref-export"', 'id="pref-import"',
+    'id="pref-reset"', 'This file', 'id="file-setup"',
+    'id="file-download-document"', 'id="file-download-setup"',
+    'id="file-open-setup"'])
+    assert.ok(html.includes(needle), needle);
+  const app = fs.readFileSync(new URL('../assets/js/app.js', import.meta.url), 'utf8');
+  assert.ok(app.includes('hints: preferences'), 'heuristics receive hints');
+  assert.ok(app.includes('PREFERENCES_KEY'), 'preferences persisted');
+});

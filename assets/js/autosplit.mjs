@@ -6,12 +6,19 @@
 // *suggestion*: segments carry `reason` and `uncertain`, the UI
 // never switches silently, and the user can edit/merge/split.
 //
+// Hints (hints.mjs preferences): an ordered language list that
+// breaks ties and seeds document-pair inference. Confident
+// evidence always beats a hint; when a hint decides, the segment
+// reason says "chose X from your preferences — please check".
+//
 // Honest limits: Latin language detection is only as good as the
 // profiles below (short or diacritic-free sentences are often
 // ambiguous and inherit context, flagged uncertain); Cyrillic
 // defaults to Russian unless distinctive letters say otherwise;
 // a Han-only run is suggested as kantenji but could be Chinese;
 // Arabic-script defaults to Arabic unless Persian letters appear.
+
+import { hintCodes, hintRank, bestHint } from './hints.mjs';
 
 const SCRIPT_RES = [
   ['Latin', /\p{Script=Latin}/u],
@@ -81,7 +88,7 @@ for (const p of Object.values(LATIN)) p.wordSet = new Set(p.words.split(' '));
 
 // Score Latin text against the profiles. Returns ranked
 // [{system, score, reasons}] — reasons are human-readable evidence.
-export function detectLatin(text) {
+export function detectLatin(text, hints = null) {
   const lower = text.toLowerCase();
   const words = lower.match(/[\p{L}]+/gu) || [];
   const ranked = [];
@@ -103,17 +110,29 @@ export function detectLatin(text) {
     }
     ranked.push({ system, score, reasons });
   }
-  ranked.sort((a, b) => b.score - a.score || a.system.localeCompare(b.system));
+  // Raw score first; hint order only breaks exact ties here.
+  ranked.sort((a, b) => b.score - a.score ||
+    hintRank(hints, a.system) - hintRank(hints, b.system) ||
+    a.system.localeCompare(b.system));
   return ranked;
 }
 
-function latinSegment(text, contextSystem, defaultSystem) {
-  const ranked = detectLatin(text);
+function latinSegment(text, contextSystem, defaultSystem, hints = null) {
+  const ranked = detectLatin(text, hints);
   const scores = Object.fromEntries(ranked.map((r) => [r.system, r.score]));
   const [best, second] = ranked;
   const confident = best.score >= 4 && best.score - (second?.score || 0) >= 3;
   if (confident) return { system: best.system, kind: 'print', text,
     uncertain: false, reason: `Latin, ${best.reasons.join(', ')}`, _scores: scores };
+  // Ambiguous: a hinted language with close evidence (within 2 of
+  // the best score) wins over unhinted/weakly-hinted rivals.
+  const close = ranked.filter((r) => r.score > 0 && best.score - r.score <= 2)
+    .map((r) => r.system);
+  const hinted = bestHint(hints, close);
+  if (hinted) return { system: hinted, kind: 'print', text, uncertain: true,
+    reason: `Latin, evidence is close (${close.join('/')}); ` +
+      `chose ${hinted} from your preferences — please check`,
+    _scores: scores };
   const system = contextSystem || defaultSystem;
   return { system, kind: 'print', text, uncertain: true,
     reason: best.score > 0
@@ -122,7 +141,7 @@ function latinSegment(text, contextSystem, defaultSystem) {
     _scores: scores };
 }
 
-function cyrillicSegment(text) {
+function cyrillicSegment(text, hints = null) {
   const checks = [
     ['uk', 'іїєґІЇЄҐ', 'Ukrainian letters'],
     ['sr', 'ђћџљњЂЋЏЉЊ', 'Serbian letters'],
@@ -135,22 +154,36 @@ function cyrillicSegment(text) {
       return { system, kind: 'print', text,
         uncertain: system === 'bg', reason: `Cyrillic, ${why}` };
   }
+  const hinted = bestHint(hints, ['ru', 'bg', 'uk', 'sr', 'mk']);
+  if (hinted) return { system: hinted, kind: 'print', text, uncertain: true,
+    reason: `Cyrillic, no distinctive letters; chose ${hinted} ` +
+      'from your preferences — please check' };
   return { system: 'ru', kind: 'print', text, uncertain: true,
     reason: 'Cyrillic, no distinctive letters; Russian suggested — could be Bulgarian/Ukrainian/Serbian, please check' };
 }
 
-function scriptSegment(script, text) {
-  if (script === 'Cyrillic') return cyrillicSegment(text);
+function scriptSegment(script, text, hints = null) {
+  if (script === 'Cyrillic') return cyrillicSegment(text, hints);
   if (script === 'Arabic') {
     return /[پچگژ]/.test(text)
       ? { system: 'fa', kind: 'print', text, uncertain: false,
           reason: 'Arabic script, Persian letters' }
-      : { system: 'ar', kind: 'print', text, uncertain: true,
-          reason: 'Arabic script; Arabic suggested — could be Persian/Urdu, please check' };
+      : (() => { const hinted = bestHint(hints, ['ar', 'fa']);
+          return hinted
+            ? { system: hinted, kind: 'print', text, uncertain: true,
+                reason: `Arabic script; chose ${hinted} from your preferences — please check` }
+            : { system: 'ar', kind: 'print', text, uncertain: true,
+                reason: 'Arabic script; Arabic suggested — could be Persian/Urdu, please check' };
+        })();
   }
-  if (script === 'Han') return { system: 'kan', kind: 'print', text,
-    uncertain: true,
-    reason: 'Han characters; kantenji suggested — could be Chinese (zh), please check' };
+  if (script === 'Han') {
+    const hinted = bestHint(hints, ['kan', 'zh', 'ja']);
+    const system = hinted === 'ja' ? 'kan' : (hinted || 'kan');
+    return { system, kind: 'print', text, uncertain: true,
+      reason: hinted
+        ? `Han characters; chose ${system} from your preferences — please check`
+        : 'Han characters; kantenji suggested — could be Chinese (zh), please check' };
+  }
   if (script === 'Braille') return { system: 'comp8', kind: 'braille', text,
     uncertain: true,
     reason: 'already Unicode braille cells; computer braille suggested — please check' };
@@ -184,13 +217,13 @@ function scriptRuns(text) {
 
 const SENTENCE_RE = /[^.!?…]+(?:[.!?…]+["'”’)\]]*)?\s*/g;
 
-function splitLatinRun(text, contextSystem, defaultSystem) {
+function splitLatinRun(text, contextSystem, defaultSystem, hints = null) {
   const sentences = (text.match(SENTENCE_RE) || [text])
     .map((s) => s.trim()).filter(Boolean);
   const out = [];
   let context = contextSystem;
   for (const sentence of sentences) {
-    const seg = latinSegment(sentence, context, defaultSystem);
+    const seg = latinSegment(sentence, context, defaultSystem, hints);
     if (!seg.uncertain) context = seg.system;
     out.push(seg);
   }
@@ -235,9 +268,15 @@ function listLineParts(line) {
 // set (textbooks alternate a pair: explanation + target) so short
 // ambiguous sections classify consistently instead of falling back
 // to a global default.
-function resolveDocumentLanguages(segments) {
+function resolveDocumentLanguages(segments, hints = null) {
   const confidentLatin = segments.filter((s) => !s.uncertain && s._scores);
   const docSet = [...new Set(confidentLatin.map((s) => s.system))];
+  // Hint seeding: the document pair may come from preferences when
+  // the text itself only proves one side (or none).
+  const hintLatin = hintCodes(hints).filter((c) => LATIN[c]);
+  const pairSet = docSet.length >= 2 ? docSet.slice(0, 2)
+    : [...docSet, ...hintLatin.filter((c) => !docSet.includes(c))]
+        .slice(0, 2);
   // Vocabulary columns: majority confident system per column.
   const columnSystem = {};
   const listSizes = {};
@@ -265,12 +304,12 @@ function resolveDocumentLanguages(segments) {
   // target language and the document uses exactly two Latin
   // languages, the other column is the explanation language —
   // even when its words (horse, dog) carry no evidence alone.
-  if (docSet.length === 2) {
+  if (pairSet.length === 2) {
     for (const [key, system] of Object.entries(columnSystem)) {
       const [list, column] = key.split(':');
       const otherKey = `${list}:${column === 'left' ? 'right' : 'left'}`;
       if (!columnSystem[otherKey])
-        columnSystem[otherKey] = docSet.find((s) => s !== system);
+        columnSystem[otherKey] = pairSet.find((s) => s !== system);
     }
   }
   segments.forEach((seg, i) => {
@@ -282,15 +321,21 @@ function resolveDocumentLanguages(segments) {
       seg.uncertain = false;
       return;
     }
-    const inDoc = docSet
+    const candidates = [...new Set([...docSet, ...hintLatin])];
+    const inDoc = candidates
       .map((system) => [system, seg._scores[system] || 0])
-      .sort((a, b) => b[1] - a[1]);
+      .sort((a, b) => b[1] - a[1] ||
+        hintRank(hints, a[0]) - hintRank(hints, b[0]));
     if (inDoc.length && inDoc[0][1] >= 2 &&
-        inDoc[0][1] > (inDoc[1]?.[1] || 0)) {
+        (inDoc[0][1] > (inDoc[1]?.[1] || 0) ||
+         hintRank(hints, inDoc[0][0]) < Infinity)) {
+      const tied = inDoc[0][1] === (inDoc[1]?.[1] || 0);
       seg.system = inDoc[0][0];
-      seg.reason = `short section; matches ${seg.system}, one of this ` +
-        `document's languages (${docSet.join('/')})`;
-      seg.uncertain = false;
+      seg.reason = tied && !docSet.includes(seg.system)
+        ? `short section; chose ${seg.system} from your preferences — please check`
+        : `short section; matches ${seg.system}, one of this ` +
+          `document's languages (${docSet.join('/')})`;
+      seg.uncertain = tied && !docSet.includes(seg.system);
       return;
     }
     // No evidence at all: inherit the nearest confident neighbour
@@ -312,7 +357,7 @@ function resolveDocumentLanguages(segments) {
 // changes are hard boundaries; Latin language changes split at
 // sentence boundaries. Adjacent segments with the same system/kind
 // merge. Segment text is trimmed; joining with '\n' is the document.
-export function splitIntoSegments(text, { defaultSystem = 'en' } = {}) {
+export function splitIntoSegments(text, { defaultSystem = 'en', hints = null } = {}) {
   const segments = [];
   let latinContext = null;
   let listGroup = 0;
@@ -325,7 +370,7 @@ export function splitIntoSegments(text, { defaultSystem = 'en' } = {}) {
       if (listParts) {
         if (!inList) { listGroup++; inList = true; }
         for (const part of listParts) {
-          const seg = latinSegment(part.text, latinContext, defaultSystem);
+          const seg = latinSegment(part.text, latinContext, defaultSystem, hints);
           seg._column = part.column;
           seg._list = listGroup;
           if (!seg.uncertain) latinContext = seg.system;
@@ -336,18 +381,18 @@ export function splitIntoSegments(text, { defaultSystem = 'en' } = {}) {
       inList = false;
       for (const run of scriptRuns(line)) {
         if (run.script === 'Latin' || run.script === null) {
-          const parts = splitLatinRun(run.text.trim(), latinContext, defaultSystem);
+          const parts = splitLatinRun(run.text.trim(), latinContext, defaultSystem, hints);
           for (const p of parts) {
             if (!p.uncertain) latinContext = p.system;
             segments.push(p);
           }
         } else {
-          segments.push(scriptSegment(run.script, run.text.trim()));
+          segments.push(scriptSegment(run.script, run.text.trim(), hints));
         }
       }
     }
   }
-  resolveDocumentLanguages(segments);
+  resolveDocumentLanguages(segments, hints);
   const merged = [];
   for (const seg of segments) {
     if (!seg.text) continue;
@@ -383,7 +428,7 @@ const LATIN_SYSTEMS = new Set(Object.keys(LATIN));
 // Returns {clean, reasons, scripts, segments} — segments is the
 // auto-split suggestion (only meaningful when !clean).
 export function assessMatch(text, { chosenSystem = 'en', braille = '',
-  warnings = [] } = {}) {
+  warnings = [], hints = null } = {}) {
   const reasons = [];
   const scripts = scriptsIn(text);
   const expected = SYSTEM_SCRIPTS[chosenSystem] ||
@@ -402,7 +447,8 @@ export function assessMatch(text, { chosenSystem = 'en', braille = '',
   if (braille.includes('⠿') && chosenSystem === 'ja')
     reasons.push('kanji appear as placeholder cells in tenji');
   const segments = splitIntoSegments(text,
-    { defaultSystem: LATIN_SYSTEMS.has(chosenSystem) ? chosenSystem : 'en' });
+    { defaultSystem: LATIN_SYSTEMS.has(chosenSystem) ? chosenSystem : 'en',
+      hints });
   // Latin language mismatch: confident segments in another Latin
   // language than the chosen one (e.g. Dutch text, Czech chosen, or
   // a Dutch paragraph quoting Czech).

@@ -83,6 +83,16 @@ a CDN. The file itself stays on your device.
   transliteration approximations (romaji/pinyin) where a system
   cannot go in 6 dots. Losses are stated per mode, never folded
   silently.
+- Hints, two kinds kept apart: **my usual preferences** (ordered
+  language list, preferred system/grade per language, preferred
+  output mode, transliteration preference; stored in localStorage,
+  export/import as JSON) and **this file** setup (languages present
+  most-common-first, system chosen per language for this document,
+  output mode; saved in the interchange header and as a sidecar
+  JSON, restored on reopen). Preferences break ties in the
+  auto-split heuristics and seed document language-pair inference;
+  confident evidence in the text always beats a hint, and a section
+  reason says "chose X from your preferences" when a hint decided.
 
 ### Input formats
 
