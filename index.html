@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HELIPAD — tekst naar braille / text to braille</title>
+<meta name="description" content="HELIPAD converts text to braille (BRF, Unicode braille, Japanese tenji) in your browser. Your text never leaves your device.">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<header>
+  <h1>HELIPAD</h1>
+  <p data-i18n="tagline">Land je tekst, vlieg weg in braille. Voor de helikopter van een vriendin.</p>
+  <p>
+    <button type="button" id="lang-nl" lang="nl">Nederlands</button>
+    <button type="button" id="lang-en" lang="en">English</button>
+    · <a href="learn/index.html" data-i18n="learnLink">Leer een braillesysteem</a>
+    · <a href="mixed.html">Mixed document / Gemengd document</a>
+  </p>
+  <p data-i18n="privacy"><strong>Privacy:</strong> alles gebeurt in je browser. Je tekst wordt nergens heen gestuurd.</p>
+</header>
+
+<main>
+<form id="converter">
+  <div>
+    <label for="system" data-i18n="systemLabel">Taal / braillesysteem</label>
+    <input type="search" id="system-search" data-i18n-placeholder="searchPlaceholder"
+           placeholder="Zoek een systeem…" aria-describedby="system-help">
+    <select id="system" size="8"></select>
+    <p id="system-help" data-i18n="systemHelp">Favorieten staan bovenaan. Typ om te zoeken in alle systemen.</p>
+    <p><a id="learn-link" href="learn/ja-tenji.html" data-i18n="learnThis">Leer dit systeem</a></p>
+  </div>
+
+  <div>
+    <label for="input" data-i18n="inputLabel">Tekst (typ, plak of open een bestand)</label>
+    <textarea id="input" rows="12" cols="60" autofocus
+      data-i18n-placeholder="inputPlaceholder"
+      placeholder="Typ of plak hier je tekst…"></textarea>
+    <p>
+      <label for="file" data-i18n="fileLabel">Open bestand (.txt, .md, .html, .docx, .epub, .odt, afbeelding voor OCR)</label>
+      <input type="file" id="file"
+        accept=".txt,.md,.html,.htm,.docx,.epub,.odt,.png,.jpg,.jpeg,.webp,.tif,.tiff">
+    </p>
+    <p id="ocr-row" hidden>
+      <label for="ocr-lang" data-i18n="ocrLangLabel">OCR-taal</label>
+      <select id="ocr-lang">
+        <option value="ces" selected>Čeština (ces)</option>
+        <option value="nld">Nederlands (nld)</option>
+        <option value="eng">English (eng)</option>
+        <option value="epo">Esperanto (epo)</option>
+        <option value="deu">Deutsch (deu)</option>
+        <option value="fra">Français (fra)</option>
+        <option value="spa">Español (spa)</option>
+        <option value="por">Português (por)</option>
+        <option value="jpn">日本語 (jpn)</option>
+      </select>
+      <button type="button" id="ocr-run" data-i18n="ocrRun">OCR uitvoeren</button>
+    </p>
+  </div>
+
+  <fieldset>
+    <legend data-i18n="optionsLegend">Instellingen</legend>
+    <p>
+      <label for="width" data-i18n="widthLabel">Cellen per regel</label>
+      <input type="number" id="width" value="40" min="10" max="80">
+      <label for="lines" data-i18n="linesLabel">Regels per pagina</label>
+      <input type="number" id="lines" value="25" min="5" max="60">
+    </p>
+    <p>
+      <label><input type="checkbox" id="no-contractions">
+        <span data-i18n="noContractions">Zonder verkortingen (waar de tabel dat ondersteunt)</span></label>
+    </p>
+    <p><button type="button" id="learning-preset" data-i18n="learningPreset">Leerstand: graad 1, korte regels</button>
+<span data-i18n="learningNote">Voor een nieuwe taal leren is graad 1 (onverkort) het duidelijkst; verkortingen komen later.</span></p>
+    <p id="tenji-options" hidden>
+      <label><input type="checkbox" id="tenji-long" checked>
+        <span data-i18n="tenjiLong">Lange klinkers met chōon (とう → とー), zoals in tenji</span></label>
+    </p>
+  </fieldset>
+
+  <div>
+    <label for="output" data-i18n="outputLabel">Braille (Unicode)</label>
+    <textarea id="output" rows="12" cols="60" readonly class="braille"></textarea>
+    <p id="counts" aria-live="polite"></p>
+    <p id="warnings" role="alert"></p>
+    <p>
+      <button type="button" id="copy-unicode" data-i18n="copyUnicode">Kopieer Unicode-braille</button>
+      <button type="button" id="copy-brf" data-i18n="copyBrf">Kopieer BRF-tekst</button>
+    </p>
+    <p>
+      <button type="button" id="download-brf" data-i18n="downloadBrf">Download .brf</button>
+      <button type="button" id="download-unicode" data-i18n="downloadUnicode">Download Unicode-braille .txt</button>
+      <button type="button" id="download-sjis" hidden data-i18n="downloadSjis">Download legacy Shift_JIS .txt</button>
+      <a id="download-asc" href="downloads/helipad-tenji.asc" download hidden
+         data-i18n="downloadAsc">Download apparaat-tabel (.asc)</a>
+    </p>
+  </div>
+  <p id="status" aria-live="polite"></p>
+</form>
+
+<section aria-labelledby="about-h">
+  <h2 id="about-h" data-i18n="aboutH">Hoe het werkt</h2>
+  <p data-i18n="about1">HELIPAD gebruikt liblouis-tabellen voor meer dan 250 braillesystemen en een eigen tenji-omzetter voor Japans (kana of romaji, geen kanji-cellen). BRF-uitvoer gebruikt echte hoofdletter- en cijfertekens uit de taaltabel, dus geen dot-7/dot-8-trucs uit apparaat-tabellen.</p>
+  <p data-i18n="about2">Je concept en instellingen worden alleen in je eigen browser bewaard (localStorage), zodat je werk niet verloren gaat.</p>
+</section>
+</main>
+
+<footer>
+  <p>HELIPAD · liblouis 3.40.0 (LGPL-2.1) ·
+  <a href="https://github.com/liblouis/liblouis">liblouis</a> ·
+  <span data-i18n="footerNote">gemaakt voor braillelezers en hun helikopters</span></p>
+</footer>
+
+<script src="vendor/liblouis/build-no-tables-utf32.js"></script>
+<script type="module" src="assets/js/app.js"></script>
+</body>
+</html>

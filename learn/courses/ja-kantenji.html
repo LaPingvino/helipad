@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kantenji — HELIPAD language courses in braille</title>
+<link rel="stylesheet" href="../../assets/css/style.css">
+</head>
+<body>
+<header><p><a href="../../index.html">HELIPAD</a> · <a href="../index.html">Learn / Leren</a> · <a href="index.html">🚁 Language courses in braille / Taalcursussen in braille</a></p></header>
+<main>
+<h1>Dare to try? Kantenji — kanji in braille</h1>
+<p lang="nl">Durf je het aan? Kantenji — kanji in braille. Helemaal optioneel.</p>
+<p>This is an invitation, not a curriculum. Tenji — the kana braille
+from the Japanese course — stays fully supported and is enough to read and
+write Japanese as it sounds. Kantenji is the far end: a system from 1969
+(Taiichi Kawakami) for reading the kanji themselves in braille, with their
+components and the meaning differences that kana merges.</p>
+<h2>How it works</h2>
+<p>A kantenji cell has eight dots: four rows of two. The lower six
+are exactly the tenji cell you already know. The two extra dots on top say
+what kind of kanji piece this is:</p>
+<ul>
+<li>both upper dots: a whole character on its own;</li>
+<li>left upper dot only: the first part (left, top or outside);</li>
+<li>right upper dot only: the final part (right, bottom or inside).</li>
+</ul>
+<p>So a kanji is built from one to three cells, from elements often named
+after their kana reading. Honestly: it is a big system — thousands of
+characters, abbreviations, selectors — and it never became the official
+standard. Think of it as a mountain top that is there if you ever feel
+like it, not stairs you must climb.</p>
+<h2>Examples</h2>
+<p>Every cell below is generated with the liblouis table
+ja-kantenji.utb, the same one helipad uses — nothing hand-typed.</p>
+<table><caption>Kantenji examples: kanji, reading, meaning, kantenji, explanation</caption>
+<thead><tr><th scope="col">Kanji</th><th scope="col">Reading</th><th scope="col">Meaning</th><th scope="col">Kantenji</th><th scope="col">Explanation</th></tr></thead>
+<tbody><tr><th scope="row" lang="ja">木</th><td>ki</td><td>tree / <span lang="nl">boom</span></td><td class="braille" data-braille="⢏" data-print="木">⢏</td><td>The kana cell for ki with both upper dots: this is a whole character. <span lang="nl">De kana-cel voor ki, met beide bovenpunten: dit is een heel teken.</span></td></tr>
+<tr><th scope="row" lang="ja">林</th><td>hayashi</td><td>grove / <span lang="nl">bosje</span></td><td class="braille" data-braille="⢇⢎" data-print="林">⢇⢎</td><td>The element 木 twice: first cell with only the left upper dot (first part), second with only the right (final part). <span lang="nl">Twee keer het element 木: eerste cel met alleen de linker bovenpunt (eerste deel), tweede met alleen de rechter (laatste deel).</span></td></tr>
+<tr><th scope="row" lang="ja">森</th><td>mori</td><td>forest / <span lang="nl">bos</span></td><td class="braille" data-braille="⢇⠚" data-print="森">⢇⠚</td><td>The 木 element plus a digit sign for &quot;three times&quot;: three trees. <span lang="nl">木-element plus een cijferteken voor &quot;drie keer&quot;: drie bomen.</span></td></tr>
+<tr><th scope="row" lang="ja">目</th><td>me</td><td>eye / <span lang="nl">oog</span></td><td class="braille" data-braille="⣿" data-print="目">⣿</td><td></td></tr>
+<tr><th scope="row" lang="ja">相</th><td>ai / sō</td><td>mutual; aspect / <span lang="nl">wederzijds; aspect</span></td><td class="braille" data-braille="⢇⣾" data-print="相">⢇⣾</td><td>木 + 目 as parts of one character. <span lang="nl">木 + 目 als delen van één teken.</span></td></tr>
+<tr><th scope="row" lang="ja">日</th><td>hi / nichi</td><td>sun; day / <span lang="nl">zon; dag</span></td><td class="braille" data-braille="⣍" data-print="日">⣍</td><td></td></tr>
+<tr><th scope="row" lang="ja">月</th><td>tsuki / getsu</td><td>moon; month / <span lang="nl">maan; maand</span></td><td class="braille" data-braille="⢀⠫" data-print="月">⢀⠫</td><td></td></tr>
+<tr><th scope="row" lang="ja">山</th><td>yama</td><td>mountain / <span lang="nl">berg</span></td><td class="braille" data-braille="⡑⠊" data-print="山">⡑⠊</td><td></td></tr>
+<tr><th scope="row" lang="ja">川</th><td>kawa</td><td>river / <span lang="nl">rivier</span></td><td class="braille" data-braille="⢃⠊" data-print="川">⢃⠊</td><td></td></tr>
+<tr><th scope="row" lang="ja">人</th><td>hito / jin</td><td>person / <span lang="nl">mens</span></td><td class="braille" data-braille="⡋" data-print="人">⡋</td><td></td></tr>
+<tr><th scope="row" lang="ja">学</th><td>gaku</td><td>learning; study / <span lang="nl">leren; studie</span></td><td class="braille" data-braille="⣉" data-print="学">⣉</td><td></td></tr>
+<tr><th scope="row" lang="ja">語</th><td>go</td><td>language; word / <span lang="nl">taal; woord</span></td><td class="braille" data-braille="⡭" data-print="語">⡭</td><td></td></tr>
+<tr><th scope="row" lang="ja">日本語</th><td>nihongo</td><td>Japanese (language) / <span lang="nl">Japans (taal)</span></td><td class="braille" data-braille="⣍⢇⢈⡭" data-print="日本語">⣍⢇⢈⡭</td><td></td></tr>
+<tr><th scope="row" lang="ja">音楽</th><td>ongaku</td><td>music / <span lang="nl">muziek</span></td><td class="braille" data-braille="⣣⣌⣅⡌" data-print="音楽">⣣⣌⣅⡌</td><td></td></tr>
+<tr><th scope="row" lang="ja">歌</th><td>uta</td><td>song / <span lang="nl">lied</span></td><td class="braille" data-braille="⢃⣨" data-print="歌">⢃⣨</td><td></td></tr>
+<tr><th scope="row" lang="ja">心</th><td>kokoro</td><td>heart / <span lang="nl">hart</span></td><td class="braille" data-braille="⢭" data-print="心">⢭</td><td></td></tr>
+<tr><th scope="row" lang="ja">漢字</th><td>kanji</td><td>kanji themselves / <span lang="nl">kanji zelf</span></td><td class="braille" data-braille="⢱⢚⠓⢜" data-print="漢字">⢱⢚⠓⢜</td><td></td></tr>
+</tbody></table>
+<h2>Good news: your helicopter can already do this</h2>
+<p>Your braille display has eight dots per cell, so kantenji is not theory
+for you: this page in Unicode braille goes straight onto your display.
+Only a plain BRF file cannot carry it — BRF holds six dots per cell and
+dots 7 and 8 are lost there.</p>
+<p>We have a trick for that: a fake BRF. Download this pair:</p>
+<ol>
+<li><a href="downloads/helipad-kantenji8.asc" download>helipad-kantenji8.asc</a>
+— a device table, like your Czech table, that hangs the right 8-dot cell
+on every character in the file below. Load this table on your display the
+way you load your other tables.</li>
+<li><a href="downloads/ja-kantenji-8dot.ansi" download>ja-kantenji-8dot.ansi</a>
+— the examples from this page as a text file with exactly one character
+per cell, 40 cells per line, just like BRF. With the table above active,
+your helicopter reads this as kantenji, all eight dots.</li>
+</ol>
+<p>Honestly: this pair has not yet been tested on a real display. If cells
+go missing or look odd, tell us — then we know which characters your
+device eats along the way and we adjust the table. The Unicode braille on
+this page keeps working either way.</p>
+<h2>Going further</h2>
+<ul><li><a href="https://en.wikipedia.org/wiki/Braille_kanji">Braille kanji (Wikipedia, CC BY-SA) — system, principles, element chart</a> — English overview with all elements and examples. <span lang="nl">Engelstalig overzicht met alle elementen en voorbeelden.</span></li><li><a href="https://en.wikipedia.org/wiki/Japanese_braille">Japanese braille (Wikipedia, CC BY-SA) — tenji as the base</a> — The lower six dots are plain tenji. <span lang="nl">De onderste zes punten zijn gewoon tenji.</span></li></ul>
+<p><a href="ja.html">Back to Japanese in tenji</a></p>
+</main>
+<footer><p>Braille generated from the helipad tables, never hand-typed.
+<span lang="nl">Braille gegenereerd uit de helipad-tabellen, nooit handgetypt.</span></p></footer>
+</body>
+</html>

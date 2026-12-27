@@ -1,0 +1,242 @@
+// Course data for braille-first language introductions (helipad pilot).
+// Original phrases only. Braille is NEVER stored here: build.mjs derives
+// it from helipad's tables/tenji converter, check.mjs re-derives and
+// compares. `brailleInput` is only used where braille orthography
+// differs from print (Japanese particles は/へ written as pronounced).
+//
+// Phrase: { print, brailleInput?, translit?, nl, en, note? }
+// Lesson: { id, titleNl, titleEn, introNl, introEn, newCells?, phrases,
+//           exercise? { promptNl, promptEn, answerPrint } }
+
+export const COURSES = [
+  {
+    id: 'ja', lang: 'ja', engine: 'tenji',
+    titleNl: 'Japans in tenji', titleEn: 'Japanese in tenji',
+    blurbNl: 'Japans leren via braille: alleen kana, geen kanji. Tenji schrijft de klank, dus je leest precies wat je zegt. Partikels は en へ schrijf je in tenji zoals je ze uitspreekt: wa en e. Woorden staan los van elkaar (spaties), zoals in echte tenji-teksten.',
+    blurbEn: 'Learn Japanese through braille: kana only, no kanji. Tenji writes the sound, so you read exactly what you say. The particles は and へ are written in tenji as pronounced: wa and e. Words are spaced, as in real tenji texts.',
+    references: [
+      { name: 'NHK WORLD-JAPAN — Easy Japanese (48 lessons, free audio + text downloads)', url: 'https://nihongo-e-na.com/eng/site/id954.html', noteNl: 'Gratis; audio en PDF per les. Video-gedreven, dus gebruik vooral de audio en teksten.', noteEn: 'Free; audio and PDF per lesson. Video-driven, so lean on the audio and texts.' },
+      { name: 'Tatoeba — example sentences (CC BY 2.0 FR, part CC0)', url: 'https://tatoeba.org/en/downloads', noteNl: 'Zinnen met vertalingen, ook Japans–Nederlands; plak ze in helipad en zet ze om naar tenji.', noteEn: 'Sentences with translations; paste them into helipad and convert to tenji.' },
+      { name: 'Japanese braille — overview of the tenji system (Wikipedia, CC BY-SA)', url: 'https://en.wikipedia.org/wiki/Japanese_braille', noteNl: 'Tabellen en orthografieregels (partikels, lange klinkers, spaties).', noteEn: 'Charts and orthography rules (particles, long vowels, spacing).' },
+    ],
+    lessons: [
+      {
+        id: 'ja-1', titleNl: 'Les 1 — Groeten', titleEn: 'Lesson 1 — Greetings',
+        introNl: 'Klinkers wonen linksboven in de cel: a punten 1, i 1-2, u 1-4, e 1-2-4, o 2-4. Medeklinkers voegen punten 3, 5 en/of 6 toe. Let op こんにちは: gedrukt met は, in tenji met わ, want zo klinkt het.',
+        introEn: 'Vowels live top-left in the cell: a dots 1, i 1-2, u 1-4, e 1-2-4, o 2-4. Consonants add dots 3, 5 and/or 6. Note こんにちは: printed with は, in tenji with わ, because that is how it sounds.',
+        phrases: [
+          { print: 'こんにちは', brailleInput: 'こんにちわ', translit: 'konnichiwa', nl: 'Hallo / goedendag', en: 'Hello / good day' },
+          { print: 'おはよう ございます', translit: 'ohayō gozaimasu', nl: 'Goedemorgen (beleefd)', en: 'Good morning (polite)', noteNl: 'De lange ō schrijf je in tenji met het chōon-teken (punten 2-5), niet met een extra う.', noteEn: 'Long ō takes the chōon sign (dots 2-5) in tenji, not an extra う.' },
+          { print: 'こんばんは', brailleInput: 'こんばんわ', translit: 'konbanwa', nl: 'Goedenavond', en: 'Good evening' },
+          { print: 'さようなら', translit: 'sayōnara', nl: 'Tot ziens', en: 'Goodbye' },
+          { print: 'ありがとう ございます', translit: 'arigatō gozaimasu', nl: 'Dank u wel', en: 'Thank you very much', noteNl: 'が is か met een dakuten-voorvoegsel (punt 5) ervoor: stemhebbend wordt een extra cel, geen nieuwe letter.', noteEn: 'が is か with a dakuten prefix cell (dot 5) before it: voicing is an extra cell, not a new letter.' },
+          { print: 'すみません', translit: 'sumimasen', nl: 'Pardon / sorry', en: 'Excuse me / sorry' },
+          { print: 'はい', translit: 'hai', nl: 'Ja', en: 'Yes' },
+          { print: 'いいえ', translit: 'iie', nl: 'Nee', en: 'No' },
+        ],
+        exercise: { promptNl: 'Lees in braille en zeg wat het betekent:', promptEn: 'Read in braille and say what it means:', answerPrint: 'ありがとう', answerBrailleInput: 'ありがとう', answerNl: 'arigatō — dank je', answerEn: 'arigatō — thank you' },
+      },
+      {
+        id: 'ja-2', titleNl: 'Les 2 — Jezelf voorstellen', titleEn: 'Lesson 2 — Introducing yourself',
+        introNl: 'わたし は … です: "ik ben …". Het partikel は klinkt als wa en staat in tenji ook als わ. Vul je eigen naam in romaji of kana in.',
+        introEn: 'わたし は … です: "I am …". The particle は sounds wa and is written わ in tenji. Fill in your own name in romaji or kana.',
+        phrases: [
+          { print: 'わたし は アンナ です', brailleInput: 'わたし わ アンナ です', translit: 'watashi wa Anna desu', nl: 'Ik ben Anna', en: 'I am Anna', noteNl: 'Buitenlandse namen in katakana; in tenji maakt dat geen verschil, dezelfde cellen.', noteEn: 'Foreign names in katakana; in tenji it makes no difference, same cells.' },
+          { print: 'おんがくか です', translit: 'ongakuka desu', nl: 'Ik ben musicus / muzikante', en: 'I am a musician' },
+          { print: 'にほん が すき です', translit: 'nihon ga suki desu', nl: 'Ik hou van Japan', en: 'I like Japan' },
+          { print: 'にほんご を べんきょう しています', brailleInput: 'にほんご を べんきょう しています', translit: 'nihongo o benkyō shite imasu', nl: 'Ik leer Japans', en: 'I am studying Japanese', noteNl: 'を klinkt als o, maar blijft in tenji を (punten 3-5): de ene uitzondering.', noteEn: 'を sounds o but stays を (dots 3-5) in tenji: the one exception.' },
+          { print: 'よろしく おねがいします', translit: 'yoroshiku onegaishimasu', nl: 'Aangenaam / graag uw medewerking', en: 'Pleased to meet you / please treat me well' },
+          { print: 'おなまえ は なん です か', brailleInput: 'おなまえ わ なん です か', translit: 'onamae wa nan desu ka', nl: 'Hoe heet u?', en: 'What is your name?' },
+        ],
+        exercise: { promptNl: 'Lees en vertaal:', promptEn: 'Read and translate:', answerPrint: 'おんがくか です', answerNl: 'ongakuka desu — ik ben musicus', answerEn: 'ongakuka desu — I am a musician' },
+      },
+      {
+        id: 'ja-3', titleNl: 'Les 3 — Tellen 1 tot 10', titleEn: 'Lesson 3 — Counting 1 to 10',
+        introNl: 'Cijfers in tenji: getalteken (punten 3-4-5-6) en dan a=1, b=2 … zoals internationaal. Maar telwoorden leer je als woorden; let op 4, 7 en 9 met twee lezingen.',
+        introEn: 'Digits in tenji: number sign (dots 3-4-5-6) then a=1, b=2 … as internationally. But counting words are words; note 4, 7 and 9 with two readings.',
+        phrases: [
+          { print: 'いち', translit: 'ichi', nl: 'een (1)', en: 'one (1)' },
+          { print: 'に', translit: 'ni', nl: 'twee (2)', en: 'two (2)' },
+          { print: 'さん', translit: 'san', nl: 'drie (3)', en: 'three (3)' },
+          { print: 'よん', translit: 'yon', nl: 'vier (4), ook shi', en: 'four (4), also shi' },
+          { print: 'ご', translit: 'go', nl: 'vijf (5)', en: 'five (5)' },
+          { print: 'ろく', translit: 'roku', nl: 'zes (6)', en: 'six (6)' },
+          { print: 'なな', translit: 'nana', nl: 'zeven (7), ook shichi', en: 'seven (7), also shichi' },
+          { print: 'はち', translit: 'hachi', nl: 'acht (8)', en: 'eight (8)' },
+          { print: 'きゅう', translit: 'kyū', nl: 'negen (9), ook ku', en: 'nine (9), also ku', noteNl: 'きゅ is き met een yōon-voorvoegsel (punt 4): één klank, twee cellen.', noteEn: 'きゅ is き with a yōon prefix (dot 4): one sound, two cells.' },
+          { print: 'じゅう', translit: 'jū', nl: 'tien (10)', en: 'ten (10)' },
+        ],
+        exercise: { promptNl: 'Welk getal lees je?', promptEn: 'Which number do you read?', answerPrint: 'さん', answerNl: 'san — drie', answerEn: 'san — three' },
+      },
+      {
+        id: 'ja-4', titleNl: 'Les 4 — Muziekwoorden en een gesprekje', titleEn: 'Lesson 4 — Music words and a little dialogue',
+        introNl: 'Woorden voor in de les en op het podium. ゆっくり en もういちど zijn goud waard in elke muziekles.',
+        introEn: 'Words for the lesson and the stage. ゆっくり and もういちど are gold in any music lesson.',
+        phrases: [
+          { print: 'おんがく', translit: 'ongaku', nl: 'muziek', en: 'music' },
+          { print: 'うた', translit: 'uta', nl: 'lied / zang', en: 'song / singing' },
+          { print: 'ピアノ', translit: 'piano', nl: 'piano', en: 'piano' },
+          { print: 'ギター', translit: 'gitā', nl: 'gitaar', en: 'guitar' },
+          { print: 'れんしゅう', translit: 'renshū', nl: 'oefenen / repetitie', en: 'practice / rehearsal' },
+          { print: 'ゆっくり おねがいします', translit: 'yukkuri onegaishimasu', nl: 'Langzaam, alstublieft', en: 'Slowly, please', noteNl: 'De kleine っ verdubbelt de volgende medeklinker: yu-kkuri.', noteEn: 'The small っ doubles the next consonant: yu-kkuri.' },
+          { print: 'もう いちど おねがいします', translit: 'mō ichido onegaishimasu', nl: 'Nog een keer, alstublieft', en: 'Once more, please' },
+          { print: 'きいて ください', translit: 'kiite kudasai', nl: 'Luister alstublieft', en: 'Please listen' },
+          { print: 'いっしょに うたいましょう', translit: 'issho ni utaimashō', nl: 'Laten we samen zingen', en: 'Let us sing together' },
+        ],
+        dialogue: [
+          { speaker: 'A', print: 'こんにちは。おんがくか です か。', brailleInput: 'こんにちわ。おんがくか です か。', translit: 'Konnichiwa. Ongakuka desu ka.', nl: 'Hallo. Bent u musicus?', en: 'Hello. Are you a musician?' },
+          { speaker: 'B', print: 'はい、ピアノ を ひきます。', translit: 'Hai, piano o hikimasu.', nl: 'Ja, ik speel piano.', en: 'Yes, I play the piano.' },
+          { speaker: 'A', print: 'ゆっくり ひいて ください。', translit: 'Yukkuri hiite kudasai.', nl: 'Speel langzaam, alstublieft.', en: 'Please play slowly.' },
+          { speaker: 'B', print: 'はい、もう いちど ひきます。', translit: 'Hai, mō ichido hikimasu.', nl: 'Goed, ik speel het nog een keer.', en: 'All right, I will play it once more.' },
+        ],
+        exercise: { promptNl: 'Lees en vertaal:', promptEn: 'Read and translate:', answerPrint: 'うた', answerNl: 'uta — lied', answerEn: 'uta — song' },
+      },
+    ],
+  },
+  {
+    id: 'cs', lang: 'cs', engine: 'liblouis', table: 'cs.tbl',
+    titleNl: 'Tsjechisch in braille', titleEn: 'Czech in braille',
+    blurbNl: 'Tsjechisch braille is graad 1: één cel per letter, inclusief alle háčky en čárky. Niets gaat verloren — č, ř, š, ž, ď, ť, ň, á, é, í, ó, ú, ý, ě en ů hebben elk hun eigen cel. Klemtoon altijd op de eerste lettergreep.',
+    blurbEn: 'Czech braille is grade 1: one cell per letter, including every háček and čárka. Nothing is lost — č, ř, š, ž, ď, ť, ň, á, é, í, ó, ú, ý, ě and ů each have their own cell. Stress always on the first syllable.',
+    references: [
+      { name: 'Mluvte česky / Czech Online (Masaryk University, free, 114 lessons A1–A2+)', url: 'https://www.czechonline.org/en/', noteNl: 'Gratis cursus met audio en downloads; interface en/en/de/pl. Interactieve oefeningen zijn visueel — de teksten en audio werken wel met schermlezer.', noteEn: 'Free course with audio and downloads; interactive exercises are visual — texts and audio work with a screen reader.' },
+      { name: 'Tatoeba — example sentences (CC BY 2.0 FR, part CC0)', url: 'https://tatoeba.org/en/downloads', noteNl: 'Tsjechische zinnen met vertalingen; plak in helipad voor braille met alle háčky.', noteEn: 'Czech sentences with translations; paste into helipad for braille with all háčky.' },
+    ],
+    lessons: [
+      {
+        id: 'cs-1', titleNl: 'Les 1 — Groeten en de háčky', titleEn: 'Lesson 1 — Greetings and the háčky',
+        introNl: 'Uitspraak voor Nederlanders: č = tsj, š = sj, ž = zj, c = ts, j = j, ch = harde g, ř = r en zj tegelijk (de beroemde), ď/ť/ň = zacht, als dj/tj/nj. Een čárka (á) maakt de klinker lang, een háček (č) maakt een nieuwe medeklinker, ě klinkt als je, ů als lange oe.',
+        introEn: 'Pronunciation: č = ch in church, š = sh, ž = zh (as in measure), c = ts, j = y, ch = throaty h (German ch in Bach), ř = r and zh at once (the famous one; no English equivalent), ď/ť/ň soft, like dy/ty/ny run together. Slavic Cyrillic equivalents: č = ч, š = ш, ž = ж, c = ц, j = й, ch = х. A čárka (á) lengthens a vowel, a háček (č) makes a new consonant, ě sounds ye, ů long oo.',
+        phrases: [
+          { print: 'Dobrý den', translit: 'dobree den', nl: 'Goedendag', en: 'Good day', noteNl: 'ý is lang ie; hoofdletter krijgt het hoofdletterteken (punt 6) ervoor.', noteEn: 'ý is long ee; capitals take the capital sign (dot 6) before them.' },
+          { print: 'Dobré ráno', translit: 'dobreh rah-no', nl: 'Goedemorgen', en: 'Good morning' },
+          { print: 'Dobrý večer', translit: 'dobree vecher', nl: 'Goedenavond', en: 'Good evening' },
+          { print: 'Ahoj', translit: 'ahoy', nl: 'Hoi / hallo (informeel)', en: 'Hi (informal)' },
+          { print: 'Na shledanou', translit: 'na-skhle-da-noh', nl: 'Tot ziens', en: 'Goodbye' },
+          { print: 'Děkuji', translit: 'dye-koo-yi', nl: 'Dank u / dank je', en: 'Thank you', noteNl: 'ě na d klinkt als je: ďe- is zacht, geschreven dě.', noteEn: 'ě after d sounds ye: soft ďe-, written dě.' },
+          { print: 'Prosím', translit: 'pro-seem', nl: 'Alstublieft / graag gedaan', en: 'Please / you are welcome' },
+          { print: 'Ano', translit: 'ano', nl: 'Ja', en: 'Yes' },
+          { print: 'Ne', translit: 'ne', nl: 'Nee', en: 'No' },
+        ],
+        exercise: { promptNl: 'Lees in braille en zeg wat het betekent:', promptEn: 'Read in braille and say what it means:', answerPrint: 'Děkuji', answerNl: 'děkuji — dank u', answerEn: 'děkuji — thank you' },
+      },
+      {
+        id: 'cs-2', titleNl: 'Les 2 — Jezelf voorstellen', titleEn: 'Lesson 2 — Introducing yourself',
+        introNl: 'Jmenuji se … = ik heet …; jsem = ik ben. Let op ř in přátelé en de lange ů in domů.',
+        introEn: 'Jmenuji se … = my name is …; jsem = I am. Note ř in přátelé and long ů in domů.',
+        phrases: [
+          { print: 'Jmenuji se Anna', translit: 'y-meh-noo-yi se Anna', nl: 'Ik heet Anna', en: 'My name is Anna' },
+          { print: 'Jsem hudebnice', translit: 'ysem hoo-deb-nyee-tse', nl: 'Ik ben muzikante', en: 'I am a musician (female)' },
+          { print: 'Mluvím anglicky', translit: 'mlooveem anglitski', nl: 'Ik spreek Engels', en: 'I speak English' },
+          { print: 'Učím se česky', translit: 'oo-cheem se cheski', nl: 'Ik leer Tsjechisch', en: 'I am learning Czech', noteNl: 'č aan het begin van česky: punten 1-4-6.', noteEn: 'č at the start of česky: dots 1-4-6.' },
+          { print: 'Těší mě', translit: 'tye-shee mnye', nl: 'Aangenaam', en: 'Pleased to meet you' },
+          { print: 'Jak se jmenujete?', translit: 'yak se y-meh-noo-ye-te', nl: 'Hoe heet u?', en: 'What is your name?' },
+          { print: 'Mluvíte anglicky?', translit: 'mloo-vee-te anglitski', nl: 'Spreekt u Engels?', en: 'Do you speak English?' },
+        ],
+        exercise: { promptNl: 'Lees en vertaal:', promptEn: 'Read and translate:', answerPrint: 'Učím se česky', answerNl: 'učím se česky — ik leer Tsjechisch', answerEn: 'učím se česky — I am learning Czech' },
+      },
+      {
+        id: 'cs-3', titleNl: 'Les 3 — Tellen 1 tot 10', titleEn: 'Lesson 3 — Counting 1 to 10',
+        introNl: 'Cijfers: getalteken (punten 3-4-5-6) plus a=1 … j=0. Telwoorden zijn gewone woorden, met háčky in tři, čtyři en pět.',
+        introEn: 'Digits: number sign (dots 3-4-5-6) plus a=1 … j=0. Counting words are ordinary words, with háčky in tři, čtyři and pět.',
+        phrases: [
+          { print: 'jedna', translit: 'jedna', nl: 'een (1)', en: 'one (1)' },
+          { print: 'dva', translit: 'dva', nl: 'twee (2)', en: 'two (2)' },
+          { print: 'tři', translit: 'tr-zhi', nl: 'drie (3)', en: 'three (3)', noteNl: 'ř na zijn mooist: punten 2-4-5-6.', noteEn: 'ř at its finest: dots 2-4-5-6.' },
+          { print: 'čtyři', translit: 'chtir-zhi', nl: 'vier (4)', en: 'four (4)' },
+          { print: 'pět', translit: 'pyet', nl: 'vijf (5)', en: 'five (5)' },
+          { print: 'šest', translit: 'shest', nl: 'zes (6)', en: 'six (6)' },
+          { print: 'sedm', translit: 'sedm', nl: 'zeven (7)', en: 'seven (7)' },
+          { print: 'osm', translit: 'osm', nl: 'acht (8)', en: 'eight (8)' },
+          { print: 'devět', translit: 'devyet', nl: 'negen (9)', en: 'nine (9)' },
+          { print: 'deset', translit: 'deset', nl: 'tien (10)', en: 'ten (10)' },
+        ],
+        exercise: { promptNl: 'Welk getal lees je?', promptEn: 'Which number do you read?', answerPrint: 'tři', answerNl: 'tři — drie', answerEn: 'tři — three' },
+      },
+      {
+        id: 'cs-4', titleNl: 'Les 4 — Muziekwoorden en een gesprekje', titleEn: 'Lesson 4 — Music words and a little dialogue',
+        introNl: 'Hudba is muziek, píseň is lied. Pomalu, prosím en ještě jednou redden elke les.',
+        introEn: 'Hudba is music, píseň is song. Pomalu, prosím and ještě jednou save every lesson.',
+        phrases: [
+          { print: 'hudba', translit: 'hoodba', nl: 'muziek', en: 'music' },
+          { print: 'píseň', translit: 'pee-seny', nl: 'lied', en: 'song', noteNl: 'ň aan het eind: zacht, punten 1-2-4-6.', noteEn: 'ň at the end: soft, dots 1-2-4-6.' },
+          { print: 'klavír', translit: 'kla-veer', nl: 'piano', en: 'piano' },
+          { print: 'kytara', translit: 'ki-ta-ra', nl: 'gitaar', en: 'guitar' },
+          { print: 'cvičím', translit: 'tsvi-cheem', nl: 'ik oefen', en: 'I practise' },
+          { print: 'Pomalu, prosím', translit: 'pomalu pro-seem', nl: 'Langzaam, alstublieft', en: 'Slowly, please' },
+          { print: 'Ještě jednou, prosím', translit: 'yeshtye yed-noh pro-seem', nl: 'Nog een keer, alstublieft', en: 'Once more, please' },
+          { print: 'Poslouchejte, prosím', translit: 'pos-loo-khey-te pro-seem', nl: 'Luister alstublieft', en: 'Please listen' },
+          { print: 'Zpívejme spolu', translit: 'zpee-vey-me spolu', nl: 'Laten we samen zingen', en: 'Let us sing together' },
+        ],
+        dialogue: [
+          { speaker: 'A', print: 'Dobrý den. Jste hudebnice?', translit: 'Dobree den. Yste hoo-deb-nyee-tse?', nl: 'Goedendag. Bent u muzikante?', en: 'Good day. Are you a musician?' },
+          { speaker: 'B', print: 'Ano, hraji na klavír.', translit: 'Ano, hra-yi na kla-veer.', nl: 'Ja, ik speel piano.', en: 'Yes, I play the piano.' },
+          { speaker: 'A', print: 'Hrajte pomalu, prosím.', translit: 'Hray-te pomalu, pro-seem.', nl: 'Speel langzaam, alstublieft.', en: 'Play slowly, please.' },
+          { speaker: 'B', print: 'Dobře, ještě jednou.', translit: 'Dobrzhe, yeshtye yed-noh.', nl: 'Goed, nog een keer.', en: 'All right, once more.' },
+        ],
+        exercise: { promptNl: 'Lees en vertaal:', promptEn: 'Read and translate:', answerPrint: 'píseň', answerNl: 'píseň — lied', answerEn: 'píseň — song' },
+      },
+    ],
+  },
+  {
+    id: 'eo', lang: 'eo', engine: 'liblouis', table: 'eo.tbl',
+    titleNl: 'Esperanto in braille (schets)', titleEn: 'Esperanto in braille (sketch)',
+    blurbNl: 'Esperanto braille is ongecontraheerd en fonetisch: ĉ, ĝ, ĥ, ĵ, ŝ en ŭ hebben eigen cellen. Eén les als schets; dezelfde sjabloon, dus uitbreiden is goedkoop.',
+    blurbEn: 'Esperanto braille is uncontracted and phonetic: ĉ, ĝ, ĥ, ĵ, ŝ and ŭ have their own cells. One lesson as a sketch; same template, so extending is cheap.',
+    references: [
+      { name: 'Esperanto Nederland — learning online (overview incl. lernu.net)', url: 'https://esperanto-nederland.nl/index.php/online-esperanto-leren/', noteNl: 'Nederlandstalig overzicht van gratis cursussen; lernu.net heeft een Nederlandse interface.', noteEn: 'Overview of free courses (Dutch page); lernu.net itself has interfaces in many languages.' },
+      { name: 'Tatoeba — example sentences (CC BY 2.0 FR, part CC0)', url: 'https://tatoeba.org/en/downloads', noteNl: 'Esperanto is een van de grootste talen op Tatoeba.', noteEn: 'Esperanto is one of the largest languages on Tatoeba.' },
+    ],
+    lessons: [
+      {
+        id: 'eo-1', titleNl: 'Les 1 — Saluton!', titleEn: 'Lesson 1 — Saluton!',
+        introNl: 'Uitspraak: ĉ = tsj, ĝ = dzj, ĥ = harde g, ĵ = zj, ŝ = sj, ŭ = w na een klinker, j = j, c = ts. Klemtoon op de voorlaatste lettergreep.',
+        introEn: 'Pronunciation: ĉ = ch, ĝ = j, ĥ = throaty h, ĵ = zh, ŝ = sh, ŭ = w after a vowel, j = y, c = ts. Stress on the penultimate syllable.',
+        phrases: [
+          { print: 'Saluton!', translit: 'sa-loo-ton', nl: 'Hallo!', en: 'Hello!' },
+          { print: 'Kiel vi fartas?', translit: 'kee-el vee fartas', nl: 'Hoe gaat het met je?', en: 'How are you?' },
+          { print: 'Mi fartas bone, dankon', translit: 'mee fartas bone dankon', nl: 'Goed, dank je', en: 'Well, thank you' },
+          { print: 'Mi nomiĝas Anna', translit: 'mee no-mee-jas Anna', nl: 'Ik heet Anna', en: 'My name is Anna', noteNl: 'ĝ: punten 1-2-4-5-6.', noteEn: 'ĝ: dots 1-2-4-5-6.' },
+          { print: 'Mi estas muzikistino', translit: 'mee estas moo-zee-kee-stee-no', nl: 'Ik ben muzikante', en: 'I am a musician' },
+          { print: 'Bonvolu', translit: 'bon-vo-loo', nl: 'Alstublieft', en: 'Please' },
+          { print: 'Dankon', translit: 'dankon', nl: 'Dank je', en: 'Thank you' },
+          { print: 'Muziko', translit: 'moo-zee-ko', nl: 'Muziek', en: 'Music' },
+          { print: 'Kanto', translit: 'kanto', nl: 'Lied', en: 'Song' },
+          { print: 'Malrapide, bonvolu', translit: 'mal-ra-pee-e-de bon-vo-loo', nl: 'Langzaam, alstublieft', en: 'Slowly, please' },
+          { print: 'Denove, bonvolu', translit: 'de-no-ve bon-vo-loo', nl: 'Nog een keer, alstublieft', en: 'Once more, please' },
+          { print: 'Ni kantu kune', translit: 'nee kan-too koo-ne', nl: 'Laten we samen zingen', en: 'Let us sing together' },
+        ],
+        exercise: { promptNl: 'Lees en vertaal:', promptEn: 'Read and translate:', answerPrint: 'Kanto', answerNl: 'kanto — lied', answerEn: 'kanto — song' },
+      },
+    ],
+  },
+];
+
+// Optional far-end invitation: kantenji (8-dot kanji braille).
+// Examples generated/verified against liblouis ja-kantenji.utb.
+export const KANTENJI = {
+  table: 'ja-kantenji.utb',
+  examples: [
+    { print: '木', reading: 'ki', nl: 'boom', en: 'tree', noteNl: 'De kana-cel voor ki, met beide bovenpunten: dit is een heel teken.', noteEn: 'The kana cell for ki with both upper dots: this is a whole character.' },
+    { print: '林', reading: 'hayashi', nl: 'bosje', en: 'grove', noteNl: 'Twee keer het element 木: eerste cel met alleen de linker bovenpunt (eerste deel), tweede met alleen de rechter (laatste deel).', noteEn: 'The element 木 twice: first cell with only the left upper dot (first part), second with only the right (final part).' },
+    { print: '森', reading: 'mori', nl: 'bos', en: 'forest', noteNl: '木-element plus een cijferteken voor "drie keer": drie bomen.', noteEn: 'The 木 element plus a digit sign for "three times": three trees.' },
+    { print: '目', reading: 'me', nl: 'oog', en: 'eye' },
+    { print: '相', reading: 'ai / sō', nl: 'wederzijds; aspect', en: 'mutual; aspect', noteNl: '木 + 目 als delen van één teken.', noteEn: '木 + 目 as parts of one character.' },
+    { print: '日', reading: 'hi / nichi', nl: 'zon; dag', en: 'sun; day' },
+    { print: '月', reading: 'tsuki / getsu', nl: 'maan; maand', en: 'moon; month' },
+    { print: '山', reading: 'yama', nl: 'berg', en: 'mountain' },
+    { print: '川', reading: 'kawa', nl: 'rivier', en: 'river' },
+    { print: '人', reading: 'hito / jin', nl: 'mens', en: 'person' },
+    { print: '学', reading: 'gaku', nl: 'leren; studie', en: 'learning; study' },
+    { print: '語', reading: 'go', nl: 'taal; woord', en: 'language; word' },
+    { print: '日本語', reading: 'nihongo', nl: 'Japans (taal)', en: 'Japanese (language)' },
+    { print: '音楽', reading: 'ongaku', nl: 'muziek', en: 'music' },
+    { print: '歌', reading: 'uta', nl: 'lied', en: 'song' },
+    { print: '心', reading: 'kokoro', nl: 'hart', en: 'heart' },
+    { print: '漢字', reading: 'kanji', nl: 'kanji zelf', en: 'kanji themselves' },
+  ],
+  references: [
+    { name: 'Braille kanji (Wikipedia, CC BY-SA) — system, principles, element chart', url: 'https://en.wikipedia.org/wiki/Braille_kanji', noteNl: 'Engelstalig overzicht met alle elementen en voorbeelden.', noteEn: 'English overview with all elements and examples.' },
+    { name: 'Japanese braille (Wikipedia, CC BY-SA) — tenji as the base', url: 'https://en.wikipedia.org/wiki/Japanese_braille', noteNl: 'De onderste zes punten zijn gewoon tenji.', noteEn: 'The lower six dots are plain tenji.' },
+  ],
+};

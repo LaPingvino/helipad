@@ -1,0 +1,17 @@
+/* HELIPAD: accessible, no colour-only meaning, big touch targets. */
+:root { color-scheme: light dark; }
+body { font-family: system-ui, sans-serif; line-height: 1.5;
+  max-width: 60rem; margin: 0 auto; padding: 1rem; }
+textarea, select, input[type="search"] { width: 100%; box-sizing: border-box;
+  font-size: 1.1rem; padding: 0.5rem; }
+textarea.braille, .braille { font-size: 1.4rem; letter-spacing: 0.05em; }
+button, input[type="number"] { font-size: 1.05rem; padding: 0.5rem 0.9rem;
+  margin: 0.2rem 0.2rem 0.2rem 0; }
+label { font-weight: 600; display: block; margin-top: 1rem; }
+fieldset label { display: inline; font-weight: normal; }
+:focus-visible { outline: 3px solid currentColor; outline-offset: 2px; }
+table { border-collapse: collapse; margin: 1rem 0; }
+th, td { border: 1px solid currentColor; padding: 0.3rem 0.7rem;
+  text-align: left; }
+#warnings { font-weight: 700; }
+header h1 { letter-spacing: 0.15em; margin-bottom: 0.2rem; }

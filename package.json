@@ -1,0 +1,14 @@
+{
+  "name": "helipad",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Text to braille in the browser: liblouis systems, Japanese tenji, BRF/Unicode/legacy Shift_JIS output.",
+  "license": "MIT",
+  "scripts": {
+    "generate": "node tools/generate.mjs",
+    "test": "node --test tests/helipad.test.mjs",
+    "serve": "python3 -m http.server 8000",
+    "check": "node learn/courses/build.mjs && node learn/courses/check.mjs && node learn/courses/check.mjs --self-test && node tools/mixed-check.mjs && node tools/mixed-check.mjs --self-test && node --test tests/helipad.test.mjs"
+  }
+}

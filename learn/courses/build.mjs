@@ -1,0 +1,194 @@
+// Generate course pages + BRF/Unicode downloads.
+// Run from helipad root: node learn/courses/build.mjs (then check.mjs)
+import fs from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+import { COURSES, KANTENJI } from './data/courses.mjs';
+import { brailleFor, cellFor, lessonChars, esc, dotsText, formatBrf, formatUnicode } from './lib.mjs';
+import { tableMasks, assignBytes, ascTable, encodeUnicode8 } from '../../assets/js/unicode8.mjs';
+
+const here = path.dirname(fileURLToPath(import.meta.url));
+fs.mkdirSync(path.join(here, 'downloads'), { recursive: true });
+
+const page = (title, body) => `<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>${esc(title)} — HELIPAD language courses in braille</title>
+<link rel="stylesheet" href="../../assets/css/style.css">
+</head>
+<body>
+<header><p><a href="../../index.html">HELIPAD</a> · <a href="../index.html">Learn / Leren</a> · <a href="index.html">🚁 Language courses in braille / Taalcursussen in braille</a></p></header>
+<main>
+${body}
+</main>
+<footer><p>Braille generated from the helipad tables, never hand-typed.
+<span lang="nl">Braille gegenereerd uit de helipad-tabellen, nooit handgetypt.</span></p></footer>
+</body>
+</html>
+`;
+
+async function phraseHtml(course, p) {
+  const braille = await brailleFor(course, p);
+  const note = p.noteEn ? `<p>${esc(p.noteEn)} <span lang="nl">${esc(p.noteNl)}</span></p>` : '';
+  return `<li>
+<p lang="${course.lang}"><strong>${esc(p.print)}</strong>${p.translit ? ` (${esc(p.translit)})` : ''} — ${esc(p.en)} / <span lang="nl">${esc(p.nl)}</span></p>
+<p class="braille" data-braille="${esc(braille)}" data-print="${esc(p.brailleInput || p.print)}" aria-label="Braille: ${esc(p.translit || p.print)}">${esc(braille)}</p>
+<details><summary>Dot numbers / puntnummers</summary><p>${esc(dotsText(braille))}</p></details>
+${note}</li>`;
+}
+
+for (const course of COURSES) {
+  const brfLines = []; const txtLines = [];
+  let body = `<h1>${esc(course.titleEn)} <span lang="nl">/ ${esc(course.titleNl)}</span></h1>
+<p>${esc(course.blurbEn)}</p>
+<p lang="nl">${esc(course.blurbNl)}</p>
+<p>Download the whole course: <a href="downloads/${course.id}.brf" download>BRF (40 cells)</a> ·
+<a href="downloads/${course.id}.txt" download>Unicode braille text</a></p>
+<nav aria-label="Lessons"><ol>${course.lessons.map((l) =>
+    `<li><a href="#${l.id}">${esc(l.titleEn)}</a></li>`).join('')}</ol></nav>`;
+
+  for (const lesson of course.lessons) {
+    body += `\n<section id="${lesson.id}"><h2>${esc(lesson.titleEn)} <span lang="nl">/ ${esc(lesson.titleNl)}</span></h2>
+<p>${esc(lesson.introEn)}</p><p lang="nl">${esc(lesson.introNl)}</p>`;
+    // New cells chart
+    const chars = lessonChars(lesson);
+    const rows = [];
+    for (const ch of chars) {
+      const cell = await cellFor(course, ch);
+      rows.push(`<tr><th scope="row" lang="${course.lang}">${esc(ch)}</th><td class="braille">${esc(cell)}</td><td>${esc(dotsText(cell))}</td></tr>`);
+    }
+    body += `<h3>New cells / nieuwe cellen</h3>
+<table><caption>${esc(lesson.titleEn)}: character, braille, dot numbers</caption>
+<thead><tr><th scope="col">Character</th><th scope="col">Braille</th><th scope="col">Dots</th></tr></thead>
+<tbody>${rows.join('\n')}</tbody></table>
+<h3>Phrases / zinnen</h3><ol>`;
+    for (const p of lesson.phrases) {
+      body += await phraseHtml(course, p);
+      brfLines.push(await brailleFor(course, p));
+      txtLines.push(`${p.print}${p.translit ? ` (${p.translit})` : ''} — ${p.en}`);
+      txtLines.push(await brailleFor(course, p));
+    }
+    body += '</ol>';
+    if (lesson.dialogue) {
+      body += '<h3>Dialogue / gesprekje</h3><ol>';
+      for (const p of lesson.dialogue) {
+        body += await phraseHtml(course, { ...p, print: `${p.speaker}: ${p.print}`,
+          brailleInput: p.brailleInput || p.print });
+        brfLines.push(await brailleFor(course, p));
+        txtLines.push(`${p.speaker}: ${p.print} — ${p.en}`, await brailleFor(course, p));
+      }
+      body += '</ol>';
+    }
+    if (lesson.exercise) {
+      const ex = lesson.exercise;
+      const answer = { print: ex.answerPrint, brailleInput: ex.answerBrailleInput };
+      const braille = await brailleFor(course, answer);
+      body += `<h3>Exercise: read this / oefening: lees dit</h3>
+<p>${esc(ex.promptEn)} <span lang="nl">${esc(ex.promptNl)}</span></p>
+<p class="braille" data-braille="${esc(braille)}" data-print="${esc(ex.answerBrailleInput || ex.answerPrint)}">${esc(braille)}</p>
+<details><summary>Answer / antwoord</summary>
+<p lang="${course.lang}">${esc(ex.answerPrint)}</p><p>${esc(ex.answerEn)} / <span lang="nl">${esc(ex.answerNl)}</span></p></details>`;
+    }
+    body += '</section>';
+    brfLines.push(''); txtLines.push('');
+  }
+
+  if (course.id === 'ja') body += `<section><h2>Dare to try? Kantenji</h2>
+<p>Entirely optional, at the far end of this course: <a href="ja-kantenji.html">an introduction to kantenji</a>, the 8-dot kanji braille. Tenji stays fully supported; this is an invitation, not homework.</p></section>`;
+  body += `<section><h2>Going further / verder leren</h2><ul>${course.references.map((r) =>
+    `<li><a href="${esc(r.url)}">${esc(r.name)}</a> — ${esc(r.noteEn)} <span lang="nl">${esc(r.noteNl)}</span></li>`).join('')}</ul></section>`;
+
+  fs.writeFileSync(path.join(here, `${course.id}.html`), page(course.titleEn, body));
+  const brf = formatBrf(brfLines.join('\n'), { width: 40, linesPerPage: 25 });
+  if (brf.lostDots78) throw new Error(`${course.id}: BRF lost ${brf.lostDots78} dot-7/8 cells`);
+  fs.writeFileSync(path.join(here, 'downloads', `${course.id}.brf`), brf.text);
+  fs.writeFileSync(path.join(here, 'downloads', `${course.id}.txt`),
+    txtLines.join('\n') + '\n\n' + formatUnicode(brfLines.join('\n')).text);
+  console.log(`${course.id}.html + downloads/${course.id}.{brf,txt}`);
+}
+
+
+// --- Kantenji invitation page (optional far end of the Japanese course)
+{
+  const kc = { id: 'ja-kantenji', lang: 'ja', engine: 'liblouis', table: KANTENJI.table };
+  // Fake-BRF pair: .asc device table + single-byte ANSI file, so the
+  // 8-dot cells survive in a BRF-shaped file on her 8-dot display.
+  const assignment = assignBytes(await tableMasks(KANTENJI.table));
+  fs.writeFileSync(path.join(here, 'downloads', 'helipad-kantenji8.asc'),
+    ascTable(assignment.byteForMask));
+  const exampleBraille = [];
+  let rows = '';
+  for (const ex of KANTENJI.examples) {
+    const braille = await brailleFor(kc, ex);
+    exampleBraille.push(braille);
+    rows += `<tr><th scope="row" lang="ja">${esc(ex.print)}</th><td>${esc(ex.reading)}</td><td>${esc(ex.en)} / <span lang="nl">${esc(ex.nl)}</span></td><td class="braille" data-braille="${esc(braille)}" data-print="${esc(ex.print)}">${esc(braille)}</td><td>${ex.noteEn ? esc(ex.noteEn) + ' <span lang="nl">' + esc(ex.noteNl) + '</span>' : ''}</td></tr>\n`;
+  }
+  const body = `<h1>Dare to try? Kantenji — kanji in braille</h1>
+<p lang="nl">Durf je het aan? Kantenji — kanji in braille. Helemaal optioneel.</p>
+<p>This is an invitation, not a curriculum. Tenji — the kana braille
+from the Japanese course — stays fully supported and is enough to read and
+write Japanese as it sounds. Kantenji is the far end: a system from 1969
+(Taiichi Kawakami) for reading the kanji themselves in braille, with their
+components and the meaning differences that kana merges.</p>
+<h2>How it works</h2>
+<p>A kantenji cell has eight dots: four rows of two. The lower six
+are exactly the tenji cell you already know. The two extra dots on top say
+what kind of kanji piece this is:</p>
+<ul>
+<li>both upper dots: a whole character on its own;</li>
+<li>left upper dot only: the first part (left, top or outside);</li>
+<li>right upper dot only: the final part (right, bottom or inside).</li>
+</ul>
+<p>So a kanji is built from one to three cells, from elements often named
+after their kana reading. Honestly: it is a big system — thousands of
+characters, abbreviations, selectors — and it never became the official
+standard. Think of it as a mountain top that is there if you ever feel
+like it, not stairs you must climb.</p>
+<h2>Examples</h2>
+<p>Every cell below is generated with the liblouis table
+ja-kantenji.utb, the same one helipad uses — nothing hand-typed.</p>
+<table><caption>Kantenji examples: kanji, reading, meaning, kantenji, explanation</caption>
+<thead><tr><th scope="col">Kanji</th><th scope="col">Reading</th><th scope="col">Meaning</th><th scope="col">Kantenji</th><th scope="col">Explanation</th></tr></thead>
+<tbody>${rows}</tbody></table>
+<h2>Good news: your helicopter can already do this</h2>
+<p>Your braille display has eight dots per cell, so kantenji is not theory
+for you: this page in Unicode braille goes straight onto your display.
+Only a plain BRF file cannot carry it — BRF holds six dots per cell and
+dots 7 and 8 are lost there.</p>
+<p>We have a trick for that: a fake BRF. Download this pair:</p>
+<ol>
+<li><a href="downloads/helipad-kantenji8.asc" download>helipad-kantenji8.asc</a>
+— a device table, like your Czech table, that hangs the right 8-dot cell
+on every character in the file below. Load this table on your display the
+way you load your other tables.</li>
+<li><a href="downloads/ja-kantenji-8dot.ansi" download>ja-kantenji-8dot.ansi</a>
+— the examples from this page as a text file with exactly one character
+per cell, 40 cells per line, just like BRF. With the table above active,
+your helicopter reads this as kantenji, all eight dots.</li>
+</ol>
+<p>Honestly: this pair has not yet been tested on a real display. If cells
+go missing or look odd, tell us — then we know which characters your
+device eats along the way and we adjust the table. The Unicode braille on
+this page keeps working either way.</p>
+<h2>Going further</h2>
+<ul>${KANTENJI.references.map((r) => `<li><a href="${esc(r.url)}">${esc(r.name)}</a> — ${esc(r.noteEn)} <span lang="nl">${esc(r.noteNl)}</span></li>`).join('')}</ul>
+<p><a href="ja.html">Back to Japanese in tenji</a></p>`;
+  fs.writeFileSync(path.join(here, 'downloads', 'ja-kantenji-8dot.ansi'),
+    encodeUnicode8(exampleBraille.join('\n'), assignment.byteForMask,
+      { width: 40, linesPerPage: 25 }));
+  fs.writeFileSync(path.join(here, 'ja-kantenji.html'), page('Kantenji', body));
+  console.log('ja-kantenji.html + downloads/{helipad-kantenji8.asc,ja-kantenji-8dot.ansi}');
+}
+
+const index = `<h1>🚁 Language courses in braille</h1>
+<p lang="nl">Taalcursussen in braille — leer een taal via braille vanaf les 1.</p>
+<p>Learn a language through braille, from lesson 1: every phrase in print,
+pronunciation, Unicode braille and as a BRF download, with dot numbers for
+new cells. Grade 1, so you read exactly how it is written.</p>
+<ul>${COURSES.map((c) => `<li><a href="${c.id}.html">${esc(c.titleEn)}</a> — ${esc(c.blurbEn)}</li>`).join('')}</ul>
+<p>And at the far end of the Japanese course, entirely optional:
+<a href="ja-kantenji.html">dare to try kantenji</a>, the 8-dot kanji braille.</p>`;
+fs.writeFileSync(path.join(here, 'index.html'), page('Language courses in braille', index));
+console.log('index.html');

@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Japanese tenji — HELIPAD</title>
+<link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+<header><p><a href="../index.html">HELIPAD</a> · <a href="../learn/index.html">Learn / Leren</a></p></header>
+<main>
+<h1>Japanese tenji (6-dot, kana)</h1>
+<p>Tenji writes Japanese as it sounds, kana by kana — no kanji cells
+(that 8-dot system is kantenji, deliberately not used here). Vowels
+sit on dots 1-2-4; each consonant series adds dots from 3-5-6.
+Dakuten, handakuten and yōon are <em>prefix</em> cells before the
+kana they modify: ぎ is dakuten + き, きゃ is yōon + か.
+Long ō and ū are written with the chōon cell (dots 2-5):
+とうきょう becomes と・ちょうおん・きょ・ちょうおん in cells.
+Numbers take the number sign (dots 3-4-5-6) and then the a-row
+cells for 1-5 and ra-row cells for 6-0. Latin letters take the
+gaiji sign (dots 5-6), capitals add dot 6 before the letter.</p>
+<p>In BRF output these are real indicator cells — no dot-7/dot-8
+device-table hacks. A legacy halfwidth-katakana Shift_JIS output
+plus a custom device table is also available in the converter for
+the original helicopter setup.</p>
+<h2>Sample</h2>
+<p lang="ja">ありがとう。がっこうで、きょうも べんきょうします。123</p>
+<p class="braille" aria-label="Sample in tenji">⠁⠓⠐⠡⠞⠒⠲⠐⠡⠂⠪⠒⠐⠟⠰⠈⠪⠒⠾⠀⠐⠯⠴⠈⠪⠒⠳⠵⠹⠲⠼⠁⠃⠉</p>
+<h2>Kana chart</h2>
+<table><caption>Tenji kana chart</caption>
+<thead><tr><th scope="col">Kana</th><th scope="col">Romaji</th><th scope="col">Braille</th><th scope="col">Dots</th></tr></thead>
+<tbody><tr><th scope="row" lang="ja">あ</th><td>a</td><td class="braille">⠁</td><td>dots 1</td></tr>
+<tr><th scope="row" lang="ja">い</th><td>i</td><td class="braille">⠃</td><td>dots 1-2</td></tr>
+<tr><th scope="row" lang="ja">う</th><td>u</td><td class="braille">⠉</td><td>dots 1-4</td></tr>
+<tr><th scope="row" lang="ja">え</th><td>e</td><td class="braille">⠋</td><td>dots 1-2-4</td></tr>
+<tr><th scope="row" lang="ja">お</th><td>o</td><td class="braille">⠊</td><td>dots 2-4</td></tr>
+<tr><th scope="row" lang="ja">か</th><td>ka</td><td class="braille">⠡</td><td>dots 1-6</td></tr>
+<tr><th scope="row" lang="ja">き</th><td>ki</td><td class="braille">⠣</td><td>dots 1-2-6</td></tr>
+<tr><th scope="row" lang="ja">く</th><td>ku</td><td class="braille">⠩</td><td>dots 1-4-6</td></tr>
+<tr><th scope="row" lang="ja">け</th><td>ke</td><td class="braille">⠫</td><td>dots 1-2-4-6</td></tr>
+<tr><th scope="row" lang="ja">こ</th><td>ko</td><td class="braille">⠪</td><td>dots 2-4-6</td></tr>
+<tr><th scope="row" lang="ja">さ</th><td>sa</td><td class="braille">⠱</td><td>dots 1-5-6</td></tr>
+<tr><th scope="row" lang="ja">し</th><td>shi</td><td class="braille">⠳</td><td>dots 1-2-5-6</td></tr>
+<tr><th scope="row" lang="ja">す</th><td>su</td><td class="braille">⠹</td><td>dots 1-4-5-6</td></tr>
+<tr><th scope="row" lang="ja">せ</th><td>se</td><td class="braille">⠻</td><td>dots 1-2-4-5-6</td></tr>
+<tr><th scope="row" lang="ja">そ</th><td>so</td><td class="braille">⠺</td><td>dots 2-4-5-6</td></tr>
+<tr><th scope="row" lang="ja">た</th><td>ta</td><td class="braille">⠕</td><td>dots 1-3-5</td></tr>
+<tr><th scope="row" lang="ja">ち</th><td>chi</td><td class="braille">⠗</td><td>dots 1-2-3-5</td></tr>
+<tr><th scope="row" lang="ja">つ</th><td>tsu</td><td class="braille">⠝</td><td>dots 1-3-4-5</td></tr>
+<tr><th scope="row" lang="ja">て</th><td>te</td><td class="braille">⠟</td><td>dots 1-2-3-4-5</td></tr>
+<tr><th scope="row" lang="ja">と</th><td>to</td><td class="braille">⠞</td><td>dots 2-3-4-5</td></tr>
+<tr><th scope="row" lang="ja">な</th><td>na</td><td class="braille">⠅</td><td>dots 1-3</td></tr>
+<tr><th scope="row" lang="ja">に</th><td>ni</td><td class="braille">⠇</td><td>dots 1-2-3</td></tr>
+<tr><th scope="row" lang="ja">ぬ</th><td>nu</td><td class="braille">⠍</td><td>dots 1-3-4</td></tr>
+<tr><th scope="row" lang="ja">ね</th><td>ne</td><td class="braille">⠏</td><td>dots 1-2-3-4</td></tr>
+<tr><th scope="row" lang="ja">の</th><td>no</td><td class="braille">⠎</td><td>dots 2-3-4</td></tr>
+<tr><th scope="row" lang="ja">は</th><td>ha</td><td class="braille">⠥</td><td>dots 1-3-6</td></tr>
+<tr><th scope="row" lang="ja">ひ</th><td>hi</td><td class="braille">⠧</td><td>dots 1-2-3-6</td></tr>
+<tr><th scope="row" lang="ja">ふ</th><td>fu</td><td class="braille">⠭</td><td>dots 1-3-4-6</td></tr>
+<tr><th scope="row" lang="ja">へ</th><td>he</td><td class="braille">⠯</td><td>dots 1-2-3-4-6</td></tr>
+<tr><th scope="row" lang="ja">ほ</th><td>ho</td><td class="braille">⠮</td><td>dots 2-3-4-6</td></tr>
+<tr><th scope="row" lang="ja">ま</th><td>ma</td><td class="braille">⠵</td><td>dots 1-3-5-6</td></tr>
+<tr><th scope="row" lang="ja">み</th><td>mi</td><td class="braille">⠷</td><td>dots 1-2-3-5-6</td></tr>
+<tr><th scope="row" lang="ja">む</th><td>mu</td><td class="braille">⠽</td><td>dots 1-3-4-5-6</td></tr>
+<tr><th scope="row" lang="ja">め</th><td>me</td><td class="braille">⠿</td><td>dots 1-2-3-4-5-6</td></tr>
+<tr><th scope="row" lang="ja">も</th><td>mo</td><td class="braille">⠾</td><td>dots 2-3-4-5-6</td></tr>
+<tr><th scope="row" lang="ja">や</th><td>ya</td><td class="braille">⠌</td><td>dots 3-4</td></tr>
+<tr><th scope="row" lang="ja">ゆ</th><td>yu</td><td class="braille">⠬</td><td>dots 3-4-6</td></tr>
+<tr><th scope="row" lang="ja">よ</th><td>yo</td><td class="braille">⠜</td><td>dots 3-4-5</td></tr>
+<tr><th scope="row" lang="ja">ら</th><td>ra</td><td class="braille">⠑</td><td>dots 1-5</td></tr>
+<tr><th scope="row" lang="ja">り</th><td>ri</td><td class="braille">⠓</td><td>dots 1-2-5</td></tr>
+<tr><th scope="row" lang="ja">る</th><td>ru</td><td class="braille">⠙</td><td>dots 1-4-5</td></tr>
+<tr><th scope="row" lang="ja">れ</th><td>re</td><td class="braille">⠛</td><td>dots 1-2-4-5</td></tr>
+<tr><th scope="row" lang="ja">ろ</th><td>ro</td><td class="braille">⠚</td><td>dots 2-4-5</td></tr>
+<tr><th scope="row" lang="ja">わ</th><td>wa</td><td class="braille">⠄</td><td>dots 3</td></tr>
+<tr><th scope="row" lang="ja">ゐ</th><td>wi</td><td class="braille">⠆</td><td>dots 2-3</td></tr>
+<tr><th scope="row" lang="ja">ゑ</th><td>we</td><td class="braille">⠖</td><td>dots 2-3-5</td></tr>
+<tr><th scope="row" lang="ja">を</th><td>wo</td><td class="braille">⠔</td><td>dots 3-5</td></tr>
+<tr><th scope="row" lang="ja">ん</th><td>n</td><td class="braille">⠴</td><td>dots 3-5-6</td></tr>
+<tr><th scope="row" lang="ja">っ</th><td>sokuon</td><td class="braille">⠂</td><td>dots 2</td></tr>
+<tr><th scope="row" lang="ja">ー</th><td>choon</td><td class="braille">⠒</td><td>dots 2-5</td></tr></tbody></table>
+<h2>Prefix signs</h2>
+<table><caption>Tenji prefix signs</caption>
+<thead><tr><th scope="col">Sign</th><th scope="col">Braille</th><th scope="col">Dots</th></tr></thead>
+<tbody><tr><th scope="row">dakuten (voiced: k→g, s→z, t→d, h→b)</th><td class="braille">⠐</td><td>dots 5</td></tr>
+<tr><th scope="row">handakuten (h→p)</th><td class="braille">⠠</td><td>dots 6</td></tr>
+<tr><th scope="row">yōon (adds -y-: kya, sha, cha…)</th><td class="braille">⠈</td><td>dots 4</td></tr>
+<tr><th scope="row">yōon + dakuten (gya, ja…)</th><td class="braille">⠘</td><td>dots 4-5</td></tr>
+<tr><th scope="row">yōon + handakuten (pya…)</th><td class="braille">⠨</td><td>dots 4-6</td></tr>
+<tr><th scope="row">gōyōon (adds -w-: fa, wi, tsa…)</th><td class="braille">⠢</td><td>dots 2-6</td></tr>
+<tr><th scope="row">gōyōon + dakuten (va…)</th><td class="braille">⠲</td><td>dots 2-5-6</td></tr></tbody></table>
+<p><a href="../index.html?table=ja-tenji">Convert text to tenji</a></p>
+</main>
+<footer><p>Generated from the liblouis tables (LGPL-2.1) by
+<code>tools/generate.mjs</code>. HELIPAD converts in your browser;
+your text never leaves your device.</p></footer>
+</body>
+</html>

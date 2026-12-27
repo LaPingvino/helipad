@@ -1,0 +1,119 @@
+こんにちは (konnichiwa) — Hello / good day
+⠪⠴⠇⠗⠄
+おはよう ございます (ohayō gozaimasu) — Good morning (polite)
+⠊⠥⠜⠒⠀⠐⠪⠐⠱⠃⠵⠹
+こんばんは (konbanwa) — Good evening
+⠪⠴⠐⠥⠴⠄
+さようなら (sayōnara) — Goodbye
+⠱⠜⠒⠅⠑
+ありがとう ございます (arigatō gozaimasu) — Thank you very much
+⠁⠓⠐⠡⠞⠒⠀⠐⠪⠐⠱⠃⠵⠹
+すみません (sumimasen) — Excuse me / sorry
+⠹⠷⠵⠻⠴
+はい (hai) — Yes
+⠥⠃
+いいえ (iie) — No
+⠃⠃⠋
+
+わたし は アンナ です (watashi wa Anna desu) — I am Anna
+⠄⠕⠳⠀⠄⠀⠁⠴⠅⠀⠐⠟⠹
+おんがくか です (ongakuka desu) — I am a musician
+⠊⠴⠐⠡⠩⠡⠀⠐⠟⠹
+にほん が すき です (nihon ga suki desu) — I like Japan
+⠇⠮⠴⠀⠐⠡⠀⠹⠣⠀⠐⠟⠹
+にほんご を べんきょう しています (nihongo o benkyō shite imasu) — I am studying Japanese
+⠇⠮⠴⠐⠪⠀⠔⠀⠐⠯⠴⠈⠪⠒⠀⠳⠟⠃⠵⠹
+よろしく おねがいします (yoroshiku onegaishimasu) — Pleased to meet you / please treat me well
+⠜⠚⠳⠩⠀⠊⠏⠐⠡⠃⠳⠵⠹
+おなまえ は なん です か (onamae wa nan desu ka) — What is your name?
+⠊⠅⠵⠋⠀⠄⠀⠅⠴⠀⠐⠟⠹⠀⠡
+
+いち (ichi) — one (1)
+⠃⠗
+に (ni) — two (2)
+⠇
+さん (san) — three (3)
+⠱⠴
+よん (yon) — four (4), also shi
+⠜⠴
+ご (go) — five (5)
+⠐⠪
+ろく (roku) — six (6)
+⠚⠩
+なな (nana) — seven (7), also shichi
+⠅⠅
+はち (hachi) — eight (8)
+⠥⠗
+きゅう (kyū) — nine (9), also ku
+⠈⠩⠒
+じゅう (jū) — ten (10)
+⠘⠹⠒
+
+おんがく (ongaku) — music
+⠊⠴⠐⠡⠩
+うた (uta) — song / singing
+⠒⠕
+ピアノ (piano) — piano
+⠠⠧⠁⠎
+ギター (gitā) — guitar
+⠐⠣⠕⠒
+れんしゅう (renshū) — practice / rehearsal
+⠛⠴⠈⠹⠒
+ゆっくり おねがいします (yukkuri onegaishimasu) — Slowly, please
+⠬⠂⠩⠓⠀⠊⠏⠐⠡⠃⠳⠵⠹
+もう いちど おねがいします (mō ichido onegaishimasu) — Once more, please
+⠾⠒⠀⠃⠗⠐⠞⠀⠊⠏⠐⠡⠃⠳⠵⠹
+きいて ください (kiite kudasai) — Please listen
+⠣⠃⠟⠀⠩⠐⠕⠱⠃
+いっしょに うたいましょう (issho ni utaimashō) — Let us sing together
+⠃⠂⠈⠺⠇⠀⠒⠕⠃⠵⠈⠺⠒
+A: こんにちは。おんがくか です か。 — Hello. Are you a musician?
+⠪⠴⠇⠗⠄⠲⠊⠴⠐⠡⠩⠡⠀⠐⠟⠹⠀⠡⠲
+B: はい、ピアノ を ひきます。 — Yes, I play the piano.
+⠥⠃⠰⠠⠧⠁⠎⠀⠔⠀⠧⠣⠵⠹⠲
+A: ゆっくり ひいて ください。 — Please play slowly.
+⠬⠂⠩⠓⠀⠧⠃⠟⠀⠩⠐⠕⠱⠃⠲
+B: はい、もう いちど ひきます。 — All right, I will play it once more.
+⠥⠃⠰⠾⠒⠀⠃⠗⠐⠞⠀⠧⠣⠵⠹⠲
+
+
+⠪⠴⠇⠗⠄
+⠊⠥⠜⠒⠀⠐⠪⠐⠱⠃⠵⠹
+⠪⠴⠐⠥⠴⠄
+⠱⠜⠒⠅⠑
+⠁⠓⠐⠡⠞⠒⠀⠐⠪⠐⠱⠃⠵⠹
+⠹⠷⠵⠻⠴
+⠥⠃
+⠃⠃⠋
+
+⠄⠕⠳⠀⠄⠀⠁⠴⠅⠀⠐⠟⠹
+⠊⠴⠐⠡⠩⠡⠀⠐⠟⠹
+⠇⠮⠴⠀⠐⠡⠀⠹⠣⠀⠐⠟⠹
+⠇⠮⠴⠐⠪⠀⠔⠀⠐⠯⠴⠈⠪⠒⠀⠳⠟⠃⠵⠹
+⠜⠚⠳⠩⠀⠊⠏⠐⠡⠃⠳⠵⠹
+⠊⠅⠵⠋⠀⠄⠀⠅⠴⠀⠐⠟⠹⠀⠡
+
+⠃⠗
+⠇
+⠱⠴
+⠜⠴
+⠐⠪
+⠚⠩
+⠅⠅
+⠥⠗
+⠈⠩⠒
+⠘⠹⠒
+
+⠊⠴⠐⠡⠩
+⠒⠕
+⠠⠧⠁⠎
+⠐⠣⠕⠒
+⠛⠴⠈⠹⠒
+⠬⠂⠩⠓⠀⠊⠏⠐⠡⠃⠳⠵⠹
+⠾⠒⠀⠃⠗⠐⠞⠀⠊⠏⠐⠡⠃⠳⠵⠹
+⠣⠃⠟⠀⠩⠐⠕⠱⠃
+⠃⠂⠈⠺⠇⠀⠒⠕⠃⠵⠈⠺⠒
+⠪⠴⠇⠗⠄⠲⠊⠴⠐⠡⠩⠡⠀⠐⠟⠹⠀⠡⠲
+⠥⠃⠰⠠⠧⠁⠎⠀⠔⠀⠧⠣⠵⠹⠲
+⠬⠂⠩⠓⠀⠧⠃⠟⠀⠩⠐⠕⠱⠃⠲
+⠥⠃⠰⠾⠒⠀⠃⠗⠐⠞⠀⠧⠣⠵⠹⠲
