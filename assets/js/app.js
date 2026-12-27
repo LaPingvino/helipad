@@ -5,6 +5,7 @@ import { encodeLegacySjis } from './legacy-sjis.js';
 import { formatBrf, formatUnicode } from './braille-cells.js';
 import { extractFile } from './extract.js';
 import { ocrImage, diacriticsWarning } from './ocr.js';
+import { openPdf } from './pdf.js';
 
 const $ = (id) => document.getElementById(id);
 const els = {
@@ -27,7 +28,7 @@ const I18N = {
     learnThis: 'Leer dit systeem',
     inputLabel: 'Tekst (typ, plak of open een bestand)',
     inputPlaceholder: 'Typ of plak hier je tekst…',
-    fileLabel: 'Open bestand (.txt, .md, .html, .docx, .epub, .odt, afbeelding voor OCR)',
+    fileLabel: 'Open bestand (.txt, .md, .html, .docx, .epub, .odt, .pdf, afbeelding voor OCR)',
     ocrLangLabel: 'OCR-taal', ocrRun: 'OCR uitvoeren',
     optionsLegend: 'Instellingen', widthLabel: 'Cellen per regel',
     linesLabel: 'Regels per pagina',
@@ -48,6 +49,14 @@ const I18N = {
     dots78Warn: (n) => `Let op: ${n} cel(len) met punt 7/8; die gaan verloren in BRF (6 punten). Unicode-braille bewaart ze.`,
     noDiacritics: 'Waarschuwing: deze OCR-tekst bevat geen enkel diakritisch teken. Dat is verdacht — waarschijnlijk heeft de OCR de háčky/accents gestript. Controleer de tekst.',
     ocrBusy: 'OCR bezig… (eerste keer wordt de taaldata geladen)',
+    pdfBusy: 'PDF openen… (eerste keer wordt de PDF-engine geladen)',
+    pdfPage: (n, total) => `PDF lezen: pagina ${n} van ${total}…`,
+    pdfLoaded: (name, pages) => `PDF ${name} geladen (${pages} pagina's).`,
+    pdfScanned: (pages) => `Deze PDF (${pages} pagina's) heeft geen tekstlaag — het lijkt een scan. Kies de OCR-taal en voer OCR uit.`,
+    pdfOcrPage: (n, total) => `OCR van PDF-pagina ${n} van ${total}…`,
+    pdfPassword: 'Deze PDF is met een wachtwoord beveiligd; HELIPAD kan hem niet openen.',
+    pdfInvalid: 'Dit bestand is geen geldige PDF (beschadigd of geen PDF).',
+    pdfError: 'Deze PDF kon niet worden gelezen.',
     fileLoaded: (n) => `Bestand ${n} geladen.`,
     favorites: 'Favorieten', all: 'Alle systemen',
     learningPreset: 'Leerstand: graad 1, korte regels',
@@ -62,7 +71,7 @@ const I18N = {
     learnThis: 'Learn this system',
     inputLabel: 'Text (type, paste, or open a file)',
     inputPlaceholder: 'Type or paste your text here…',
-    fileLabel: 'Open file (.txt, .md, .html, .docx, .epub, .odt, image for OCR)',
+    fileLabel: 'Open file (.txt, .md, .html, .docx, .epub, .odt, .pdf, image for OCR)',
     ocrLangLabel: 'OCR language', ocrRun: 'Run OCR',
     optionsLegend: 'Settings', widthLabel: 'Cells per line',
     linesLabel: 'Lines per page',
@@ -83,6 +92,14 @@ const I18N = {
     dots78Warn: (n) => `Warning: ${n} cell(s) use dots 7/8; those are lost in BRF (6 dots). Unicode braille keeps them.`,
     noDiacritics: 'Warning: this OCR text contains no diacritics at all. That is suspicious — the OCR probably stripped the háčky/accents. Please check the text.',
     ocrBusy: 'Running OCR… (language data loads the first time)',
+    pdfBusy: 'Opening PDF… (the PDF engine loads the first time)',
+    pdfPage: (n, total) => `Reading PDF: page ${n} of ${total}…`,
+    pdfLoaded: (name, pages) => `Loaded PDF ${name} (${pages} pages).`,
+    pdfScanned: (pages) => `This PDF (${pages} pages) has no text layer — it looks like a scan. Choose the OCR language and run OCR.`,
+    pdfOcrPage: (n, total) => `OCR of PDF page ${n} of ${total}…`,
+    pdfPassword: 'This PDF is password-protected; HELIPAD cannot open it.',
+    pdfInvalid: 'This file is not a valid PDF (corrupt, or not a PDF).',
+    pdfError: 'This PDF could not be read.',
     fileLoaded: (n) => `Loaded file ${n}.`,
     favorites: 'Favorites', all: 'All systems',
     learningPreset: 'Learning preset: grade 1, short lines',
@@ -235,6 +252,7 @@ async function copyText(text) {
 }
 
 let pendingImage = null;
+let pendingPdf = null; // opened scanned PDF awaiting OCR
 
 async function init() {
   systems = await (await fetch('assets/js/languages.json')).json();
@@ -265,10 +283,38 @@ async function init() {
   els.file.addEventListener('change', async () => {
     const file = els.file.files[0];
     if (!file) return;
+    if (pendingPdf) { await pendingPdf.destroy().catch(() => {}); pendingPdf = null; }
+    pendingImage = null;
     if (file.type.startsWith('image/')) {
       pendingImage = file;
       els.ocrRow.hidden = false;
       els.ocrLang.focus();
+      return;
+    }
+    if (/\.pdf$/i.test(file.name) || file.type === 'application/pdf') {
+      els.status.textContent = t('pdfBusy');
+      try {
+        const pdf = await openPdf(file);
+        const { text, scanned } = await pdf.extractText(
+          (n, total) => { els.status.textContent = t('pdfPage', n, total); });
+        if (scanned) {
+          pendingPdf = pdf;
+          els.ocrRow.hidden = false;
+          els.status.textContent = t('pdfScanned', pdf.numPages);
+          els.warnings.textContent = t('pdfScanned', pdf.numPages);
+          els.ocrLang.focus();
+          return;
+        }
+        await pdf.destroy();
+        els.input.value = text;
+        els.status.textContent = t('pdfLoaded', file.name, pdf.numPages);
+        await convert();
+        els.input.focus();
+      } catch (e) {
+        const key = { 'pdf-password': 'pdfPassword', 'pdf-invalid': 'pdfInvalid' }[e.code];
+        els.status.textContent = key ? t(key) : t('pdfError');
+        els.warnings.textContent = els.status.textContent;
+      }
       return;
     }
     try {
@@ -281,13 +327,30 @@ async function init() {
   });
 
   els.ocrRun.addEventListener('click', async () => {
-    if (!pendingImage) return;
+    if (!pendingImage && !pendingPdf) return;
     els.status.textContent = t('ocrBusy');
     try {
-      const text = await ocrImage(pendingImage, els.ocrLang.value,
-        (status, progress) => {
-          els.status.textContent = `${t('ocrBusy')} ${status} ${Math.round(progress * 100)}%`;
-        });
+      let text;
+      if (pendingPdf) {
+        const pages = [];
+        for (let n = 1; n <= pendingPdf.numPages; n++) {
+          els.status.textContent = t('pdfOcrPage', n, pendingPdf.numPages);
+          const blob = await pendingPdf.renderPageBlob(n);
+          pages.push(await ocrImage(blob, els.ocrLang.value,
+            (status, progress) => {
+              els.status.textContent =
+                `${t('pdfOcrPage', n, pendingPdf.numPages)} ${status} ${Math.round(progress * 100)}%`;
+            }));
+        }
+        await pendingPdf.destroy().catch(() => {});
+        pendingPdf = null;
+        text = pages.map((p) => p.trim()).filter(Boolean).join('\n\n');
+      } else {
+        text = await ocrImage(pendingImage, els.ocrLang.value,
+          (status, progress) => {
+            els.status.textContent = `${t('ocrBusy')} ${status} ${Math.round(progress * 100)}%`;
+          });
+      }
       els.input.value = text;
       await convert();
       if (diacriticsWarning(text, els.ocrLang.value)) {

@@ -8,9 +8,9 @@ in more than one language.
 **Privacy:** everything runs client-side. Your text is never sent
 anywhere. Drafts and settings are kept only in your browser's
 localStorage. The only network fetches are the site's own static
-files (liblouis tables on demand), plus — only if you use OCR —
-the tesseract.js engine and its language data from a CDN. The image
-itself stays on your device.
+files (liblouis tables on demand), plus — only if you open a PDF
+or use OCR — the PDF.js / tesseract.js engines and their data from
+a CDN. The file itself stays on your device.
 
 ## What it does
 
@@ -61,13 +61,22 @@ itself stays on your device.
 | .html | yes (headings/paragraphs/lists become lines) |
 | .docx, .odt, .epub | yes (own zip+XML reader, no dependencies) |
 | image (png/jpg/webp/tiff) | OCR via tesseract.js, lazy-loaded |
-| .pdf | not yet (text layer extraction is a phase-2 candidate) |
+| .pdf | yes (text layer via PDF.js, lazy-loaded; scanned PDFs are detected and OCR'd page by page) |
 | .rtf, .pptx, .fb2 | not yet |
 
 InQuire (Joop's Go document tool) compiled to WASM was evaluated
-for extraction; for v1 the dependency-free zip reader covers the
-common cases without a multi-MB WASM payload. InQuire-WASM remains
-the upgrade path for PDF/RTF/PPTX/FB2.
+for extraction; the dependency-free zip reader plus lazy-loaded
+PDF.js cover the common cases without a multi-MB WASM payload.
+InQuire-WASM remains the upgrade path for RTF/PPTX/FB2.
+
+PDF details: text is extracted page by page into the editable
+field (lines and paragraph breaks reconstructed, diacritics intact;
+password-protected and corrupt files get a clear error, never a
+silent empty result). A PDF with no text layer is recognised as a
+scan: pages are rendered in the browser and OCR'd with the chosen
+OCR language, with progress announced. PDF.js 4.2.67 (Apache-2.0)
+loads from jsDelivr only when a PDF is opened; see
+`licenses/pdfjs-NOTICE.md`.
 
 ### OCR
 
@@ -132,7 +141,7 @@ these compromises.
 ## Roadmap
 
 - Kuromoji lazy-load for kanji→kana (with IPADIC notice).
-- PDF text-layer input; InQuire-WASM for more formats.
+- InQuire-WASM for more formats (RTF/PPTX/FB2).
 - Polyglot transliteration approximations as a general layer:
   Japanese → romaji, Chinese → pinyin, Cyrillic/Greek/Arabic/
   Hebrew/Korean → romanisation, into a familiar Latin braille
@@ -181,6 +190,9 @@ the generator. Favorites are curated in `tools/generate.mjs`.
   liblouis-js easy API.
 - OCR: tesseract.js (Apache-2.0) + tessdata (Apache-2.0), loaded
   from CDN only when OCR is used.
+- PDF: PDF.js 4.2.67 (Apache-2.0, Mozilla), loaded from CDN only
+  when a PDF is opened; not vendored. See
+  `licenses/pdfjs-NOTICE.md`.
 - Tenji implementation: our own, following the standard kana→tenji
   system (Braille Authority of Japan). The ra-row uses the standard
   cells (dots 1-5, 1-2-5, 1-4-5, 1-2-4-5, 2-4-5).

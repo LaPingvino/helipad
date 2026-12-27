@@ -154,3 +154,49 @@ test('markdown extraction keeps text, drops markup', () => {
   assert.equal(extractMarkdown('# Title\n\nHello **world** [link](x)'),
     'Title\n\nHello world link');
 });
+
+import { pageTextFromItems, joinPdfPages, isScannedPdf, classifyPdfError,
+  PDFJS_VERSION, PDFJS_URLS } from '../assets/js/pdf.js';
+import { makeTextPdf, makeImageOnlyPdf, makeCorruptPdf }
+  from './pdf-fixture.mjs';
+
+test('PDF text items rebuild lines and paragraphs, háčky intact', () => {
+  const item = (str, x, y, width = 100) =>
+    ({ str, transform: [14, 0, 0, 14, x, y], width, height: 14 });
+  const text = pageTextFromItems([
+    item('Příliš', 56, 780, 50), item('žluťoučký', 112, 780, 80),
+    item('kůň úpěl', 56, 760), item('ďábelské ódy', 56, 720),
+  ]);
+  assert.equal(text, 'Příliš žluťoučký\nkůň úpěl\n\nďábelské ódy');
+  assert.equal(joinPdfPages([' strana 1 ', '', 'strana 2']),
+    'strana 1\n\nstrana 2');
+});
+
+test('scanned PDF detection and error classification', () => {
+  assert.equal(isScannedPdf(['', '  ']), true);
+  assert.equal(isScannedPdf(['Příliš žluťoučký kůň úpěl ďábelské ódy']), false);
+  assert.equal(classifyPdfError({ name: 'PasswordException' }), 'pdf-password');
+  assert.equal(classifyPdfError({ name: 'InvalidPDFException' }), 'pdf-invalid');
+  assert.equal(classifyPdfError(new Error('boom')), 'pdf-error');
+});
+
+test('PDF fixtures: text layer with ToUnicode, image-only, corrupt', () => {
+  const pdf = makeTextPdf([['Příliš žluťoučký kůň'], ['Druhá strana']]);
+  const asText = new TextDecoder('latin1').decode(pdf);
+  assert.ok(asText.startsWith('%PDF-1.4'));
+  assert.ok(asText.includes('/ToUnicode'), 'ToUnicode CMap present');
+  // ř = U+0159 mapped in the CMap, so extraction yields the háček.
+  assert.ok(asText.includes('<0159>'), 'ř mapping present');
+  const img = new TextDecoder('latin1').decode(makeImageOnlyPdf());
+  assert.ok(img.includes('/Subtype /Image'));
+  assert.ok(!img.includes(' Tj'), 'image-only PDF has no text operators');
+  assert.ok(new TextDecoder().decode(makeCorruptPdf()).startsWith('%PDF-'));
+});
+
+test('PDF is offered in the UI and pdf.js is pinned', () => {
+  const html = fs.readFileSync(new URL('../index.html', import.meta.url), 'utf8');
+  assert.ok(html.includes('.pdf'), 'file label/accept mentions .pdf');
+  assert.ok(PDFJS_URLS.lib.includes(PDFJS_VERSION));
+  assert.ok(PDFJS_URLS.worker.includes(PDFJS_VERSION),
+    'worker version matches library');
+});
