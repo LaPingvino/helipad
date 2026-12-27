@@ -3,6 +3,7 @@
 //   ja -> assets/js/tenji.js convertTenji
 //   cs/eo -> liblouis via assets/js/liblouis-wrapper.js translate
 // HELIPAD_DIR defaults to the helipad root (../.. from here).
+import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 
@@ -13,8 +14,17 @@ export const HELIPAD_DIR = process.env.HELIPAD_DIR ||
 const imp = (rel) => import(pathToFileURL(path.join(HELIPAD_DIR, rel)).href);
 const { translate } = await imp('assets/js/liblouis-wrapper.js');
 const { convertTenji } = await imp('assets/js/tenji.js');
-const { dotsLabel, formatBrf, formatUnicode } = await imp('assets/js/braille-cells.js');
-export { formatBrf, formatUnicode, dotsLabel };
+const { formatBrf, formatUnicode } = await imp('assets/js/braille-cells.js');
+const { describeCells, describePrintChar } =
+  await imp('assets/js/unicode-describe.js');
+export { formatBrf, formatUnicode };
+
+// Print character Unicode names (tools/unicode-names.json, generated
+// from Unicode data — see licenses/unicode-NOTICE.md).
+export const UNICODE_NAMES = JSON.parse(fs.readFileSync(
+  path.join(HELIPAD_DIR, 'tools/unicode-names.json'), 'utf8')).names;
+export const printDescription = (ch) => describePrintChar(ch, UNICODE_NAMES);
+export const cellDescriptions = (braille) => describeCells(braille, UNICODE_NAMES);
 
 export async function brailleFor(course, phrase) {
   const input = phrase.brailleInput || phrase.print;
@@ -47,8 +57,10 @@ export function lessonChars(lesson) {
 export const esc = (s) => String(s).replace(/&/g, '&amp;')
   .replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 
-export function dotsText(braille, lang = 'en') {
-  return [...braille].map((c) => c === '⠀' || c === ' '
-    ? (lang === 'nl' ? 'spatie' : 'space')
-    : `${c} ${dotsLabel(c, lang)}`).join(', ');
+// Plain-text Unicode description of every cell, in order. This is
+// what breaks the impossible loop: an unfamiliar cell renders
+// through the reader's current table as a wrong familiar letter,
+// but this text reads correctly in the reader's own system.
+export function dotsText(braille) {
+  return cellDescriptions(braille);
 }

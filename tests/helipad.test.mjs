@@ -130,10 +130,15 @@ test('language list generation covers grades 0-3', () => {
   assert.ok(data.tables.some((t) => t.file === 'ar-ar-g2.ctb'));
 });
 
-test('learn pages generated with dot numbers', () => {
+test('learn pages generated with Unicode descriptions', () => {
   const cs = fs.readFileSync(new URL('../learn/cs.html', import.meta.url), 'utf8');
   assert.ok(cs.includes('č'), 'Czech chart has č');
-  assert.ok(cs.includes('dots 1-4-6'), 'č dot numbers');
+  assert.ok(cs.includes('U+010D LATIN SMALL LETTER C WITH CARON'),
+    'č print Unicode name');
+  assert.ok(cs.includes('⠩ U+2829 BRAILLE PATTERN DOTS-146 (dots 1-4-6)'),
+    'č cell description');
+  assert.ok(cs.includes('aria-label="Sample in braille: Příliš'),
+    'sample labelled with print text');
   assert.ok(cs.includes('Příliš'), 'Czech sample');
   const ja = fs.readFileSync(new URL('../learn/ja-tenji.html', import.meta.url), 'utf8');
   assert.ok(ja.includes('ありがとう'));
@@ -199,4 +204,40 @@ test('PDF is offered in the UI and pdf.js is pinned', () => {
   assert.ok(PDFJS_URLS.lib.includes(PDFJS_VERSION));
   assert.ok(PDFJS_URLS.worker.includes(PDFJS_VERSION),
     'worker version matches library');
+});
+
+import { describeCell, describeCells, describePrintChar, braillePatternName }
+  from '../assets/js/unicode-describe.js';
+
+test('Unicode descriptions break the impossible loop', () => {
+  const names = JSON.parse(fs.readFileSync(
+    new URL('../tools/unicode-names.json', import.meta.url), 'utf8')).names;
+  // Blank and 6-dot cells.
+  assert.equal(describeCell('⠀'),
+    '⠀ U+2800 BRAILLE PATTERN BLANK (blank)');
+  assert.equal(describeCell('⠩'),
+    '⠩ U+2829 BRAILLE PATTERN DOTS-146 (dots 1-4-6)');
+  // 8-dot cell (kantenji-style): dots 7/8 in the pattern name.
+  assert.equal(braillePatternName('⣿'), 'BRAILLE PATTERN DOTS-12345678');
+  assert.equal(describeCell('⣿'),
+    '⣿ U+28FF BRAILLE PATTERN DOTS-12345678 (dots 1-2-3-4-5-6-7-8)');
+  // Multi-cell sequence describes each cell in order.
+  assert.equal(describeCells('⠁⠀⠃'),
+    '⠁ U+2801 BRAILLE PATTERN DOTS-1 (dots 1); ' +
+    '⠀ U+2800 BRAILLE PATTERN BLANK (blank); ' +
+    '⠃ U+2803 BRAILLE PATTERN DOTS-12 (dots 1-2)');
+  // Print names across scripts, from generated Unicode data.
+  assert.equal(describePrintChar('č', names),
+    'č U+010D LATIN SMALL LETTER C WITH CARON');
+  assert.equal(describePrintChar('α', names),
+    'α U+03B1 GREEK SMALL LETTER ALPHA');
+  assert.equal(describePrintChar('ж', names),
+    'ж U+0436 CYRILLIC SMALL LETTER ZHE');
+  assert.equal(describePrintChar('あ', names),
+    'あ U+3042 HIRAGANA LETTER A');
+  assert.equal(describePrintChar('漢', names),
+    '漢 U+6F22 CJK UNIFIED IDEOGRAPH-6F22');
+  // Unnamed/control codepoints are honest, never raw control bytes.
+  assert.equal(describePrintChar('\u0085', names),
+    'U+0085 (control character, no Unicode name)');
 });

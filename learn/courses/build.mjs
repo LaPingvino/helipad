@@ -4,7 +4,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { COURSES, KANTENJI } from './data/courses.mjs';
-import { brailleFor, cellFor, lessonChars, esc, dotsText, formatBrf, formatUnicode } from './lib.mjs';
+import { brailleFor, cellFor, lessonChars, esc, dotsText, printDescription, formatBrf, formatUnicode } from './lib.mjs';
 import { tableMasks, assignBytes, ascTable, encodeUnicode8 } from '../../assets/js/unicode8.mjs';
 
 const here = path.dirname(fileURLToPath(import.meta.url));
@@ -35,7 +35,7 @@ async function phraseHtml(course, p) {
   return `<li>
 <p lang="${course.lang}"><strong>${esc(p.print)}</strong>${p.translit ? ` (${esc(p.translit)})` : ''} — ${esc(p.en)}</p>
 <p class="braille" data-braille="${esc(braille)}" data-print="${esc(p.brailleInput || p.print)}" aria-label="Braille: ${esc(p.translit || p.print)}">${esc(braille)}</p>
-<details><summary>Dot numbers</summary><p>${esc(dotsText(braille))}</p></details>
+<details><summary>Cell descriptions (Unicode names and dot numbers)</summary><p>${esc(dotsText(braille))}</p></details>
 ${audio}${note}</li>`;
 }
 
@@ -56,11 +56,11 @@ for (const course of COURSES) {
     const rows = [];
     for (const ch of chars) {
       const cell = await cellFor(course, ch);
-      rows.push(`<tr><th scope="row" lang="${course.lang}">${esc(ch)}</th><td class="braille">${esc(cell)}</td><td>${esc(dotsText(cell))}</td></tr>`);
+      rows.push(`<tr><th scope="row" lang="${course.lang}">${esc(printDescription(ch))}</th><td class="braille"><span role="img" aria-label="Braille for ${esc(printDescription(ch))}: ${esc(dotsText(cell))}">${esc(cell)}</span></td><td>${esc(dotsText(cell))}</td></tr>`);
     }
     body += `<h3>New cells</h3>
-<table><caption>${esc(lesson.titleEn)}: character, braille, dot numbers</caption>
-<thead><tr><th scope="col">Character</th><th scope="col">Braille</th><th scope="col">Dots</th></tr></thead>
+<table><caption>${esc(lesson.titleEn)}: character with Unicode name, braille, cell descriptions</caption>
+<thead><tr><th scope="col">Character</th><th scope="col">Braille</th><th scope="col">Cell descriptions</th></tr></thead>
 <tbody>${rows.join('\n')}</tbody></table>
 <h3>Phrases</h3><ol>`;
     for (const p of lesson.phrases) {
@@ -86,9 +86,10 @@ for (const course of COURSES) {
       const braille = await brailleFor(course, answer);
       body += `<h3>Exercise: read this</h3>
 <p>${esc(ex.promptEn)}</p>
-<p class="braille" data-braille="${esc(braille)}" data-print="${esc(ex.answerBrailleInput || ex.answerPrint)}">${esc(braille)}</p>
+<p class="braille" data-braille="${esc(braille)}" data-print="${esc(ex.answerBrailleInput || ex.answerPrint)}" aria-label="Exercise braille, answer below">${esc(braille)}</p>
 <details><summary>Answer</summary>
-<p lang="${course.lang}">${esc(ex.answerPrint)}</p><p>${esc(ex.answerEn)}</p></details>`;
+<p lang="${course.lang}">${esc(ex.answerPrint)}</p><p>${esc(ex.answerEn)}</p>
+<p>Cell descriptions: ${esc(dotsText(braille))}</p></details>`;
     }
     body += '</section>';
     brfLines.push(''); txtLines.push('');
@@ -122,7 +123,7 @@ for (const course of COURSES) {
   for (const ex of KANTENJI.examples) {
     const braille = await brailleFor(kc, ex);
     exampleBraille.push(braille);
-    rows += `<tr><th scope="row" lang="ja">${esc(ex.print)}</th><td>${esc(ex.reading)}</td><td>${esc(ex.en)}</td><td class="braille" data-braille="${esc(braille)}" data-print="${esc(ex.print)}">${esc(braille)}</td><td>${ex.noteEn ? esc(ex.noteEn) : ''}</td></tr>\n`;
+    rows += `<tr><th scope="row" lang="ja">${[...ex.print].map((c) => esc(printDescription(c))).join('; ')}</th><td>${esc(ex.reading)}</td><td>${esc(ex.en)}</td><td class="braille" data-braille="${esc(braille)}" data-print="${esc(ex.print)}"><span role="img" aria-label="Kantenji for ${esc(ex.reading)} (${esc(ex.en)}): ${esc(dotsText(braille))}">${esc(braille)}</span><br>${esc(dotsText(braille))}</td><td>${ex.noteEn ? esc(ex.noteEn) : ''}</td></tr>\n`;
   }
   const body = `<h1>Dare to try? Kantenji — kanji in braille</h1>
 <p>This is an invitation, not a curriculum. Tenji — the kana braille
@@ -147,7 +148,7 @@ like it, not stairs you must climb.</p>
 <h2>Examples</h2>
 <p>Every cell below is generated with the liblouis table
 ja-kantenji.utb, the same one helipad uses — nothing hand-typed.</p>
-<table><caption>Kantenji examples: kanji, reading, meaning, kantenji, explanation</caption>
+<table><caption>Kantenji examples: kanji with Unicode name, reading, meaning, kantenji with cell descriptions, explanation</caption>
 <thead><tr><th scope="col">Kanji</th><th scope="col">Reading</th><th scope="col">Meaning</th><th scope="col">Kantenji</th><th scope="col">Explanation</th></tr></thead>
 <tbody>${rows}</tbody></table>
 <h2>Good news: your helicopter can already do this</h2>
@@ -182,8 +183,10 @@ this page keeps working either way.</p>
 
 const index = `<h1>🚁 Language courses in braille</h1>
 <p>Learn a language through braille, from lesson 1: every phrase in print,
-pronunciation, Unicode braille and as a BRF download, with dot numbers for
-new cells. Grade 1, so you read exactly how it is written.</p>
+pronunciation, Unicode braille and as a BRF download, with plain-text
+Unicode descriptions (codepoint, pattern name, dot numbers) for every
+cell — because an unfamiliar cell alone renders through your current
+table as a familiar wrong letter. Grade 1, so you read exactly how it is written.</p>
 <ul>${COURSES.map((c) => `<li><a href="${c.id}.html">${esc(c.titleEn)}</a> — ${esc(c.blurbEn)}</li>`).join('')}</ul>
 <p>And at the far end of the Japanese course, entirely optional:
 <a href="ja-kantenji.html">dare to try kantenji</a>, the 8-dot kanji braille.</p>`;

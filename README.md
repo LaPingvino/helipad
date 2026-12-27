@@ -26,9 +26,16 @@ a CDN. The file itself stays on your device.
 - BRF output uses the real capital and number signs from each
   language table — no dot-7/dot-8 device-table hacks.
 - Learn pages for every system (`learn/`), generated from the same
-  tables the converter uses: character chart with dot numbers,
-  contraction examples, sample sentence. Static HTML, readable
-  without JavaScript, with a screen reader or braille display.
+  tables the converter uses: character chart where every print
+  character carries its Unicode name and every braille cell a
+  plain-text Unicode description (codepoint, pattern name, dot
+  numbers — e.g. `⠩ U+2829 BRAILLE PATTERN DOTS-146`), contraction
+  examples, sample sentence. The descriptions break an impossible
+  loop: an unfamiliar system's cell renders through the reader's
+  current table as a familiar wrong letter, but the description is
+  ordinary text and reads correctly in the reader's own system.
+  Static HTML, readable without JavaScript, with a screen reader
+  or braille display.
   Learning a new language? Start with grade 1 (uncontracted);
   contractions are a later step. The converter has a learning
   preset button (grade 1, short lines).
@@ -36,8 +43,8 @@ a CDN. The file itself stays on your device.
 - Braille-first language courses (`learn/courses/`, the 🚁 link at
   the end of the learn index): learn Japanese through tenji, Czech
   through Czech braille (háčky first) or Esperanto, from lesson 1 in
-  grade 1 — phrases in print, transliteration and braille with dot
-  numbers, BRF/Unicode downloads, references to free online
+  grade 1 — phrases in print, transliteration and braille with
+  Unicode cell descriptions, BRF/Unicode downloads, references to free online
   materials. Plus an optional introduction to kantenji (8-dot kanji
   braille) for readers whose display has 8 dots, with a fake-BRF
   download pair (single-byte ANSI file + `.asc` device table) since
@@ -167,6 +174,7 @@ tables:
 
 ```sh
 node tools/generate.mjs        # regenerate languages.json + learn/
+node tools/make-unicode-names.mjs  # refresh print-char Unicode names (python3)
 node learn/courses/build.mjs   # regenerate courses (learn/courses/)
 node learn/courses/check.mjs   # verify course braille vs tables
 node tools/mixed-check.mjs     # verify mixed-document modes A/B/C
@@ -193,6 +201,9 @@ the generator. Favorites are curated in `tools/generate.mjs`.
 - PDF: PDF.js 4.2.67 (Apache-2.0, Mozilla), loaded from CDN only
   when a PDF is opened; not vendored. See
   `licenses/pdfjs-NOTICE.md`.
+- Unicode character names on learning pages: generated from the
+  Unicode Character Database (see `licenses/unicode-NOTICE.md`);
+  braille pattern names are algorithmic and derived in code.
 - Tenji implementation: our own, following the standard kana→tenji
   system (Braille Authority of Japan). The ra-row uses the standard
   cells (dots 1-5, 1-2-5, 1-4-5, 1-2-4-5, 2-4-5).
