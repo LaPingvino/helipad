@@ -242,6 +242,12 @@ the generator. Favorites are curated in `tools/generate.mjs`.
   system (Braille Authority of Japan). The ra-row uses the standard
   cells (dots 1-5, 1-2-5, 1-4-5, 1-2-4-5, 2-4-5).
 
+- Japanese JLPT N2 braille book (`ja-n2-book.*` downloads): data
+  from OpenJLPT (CC BY-SA 4.0; upstream JMdict/KANJIDIC2, Jonathan
+  Waller's JLPT lists, Tatoeba), pinned commit in
+  `licenses/openjlpt-NOTICE.md`. The book files are CC BY-SA 4.0
+  (ShareAlike); HELIPAD code remains MIT.
+
 Esperanto course audio: voice eo-gosia from
 [esperanto-voice](https://lapingvino.github.io/esperanto-voice/)
 (Piper voice based on pl_PL-gosia, CC0 1.0), pre-rendered to MP3.

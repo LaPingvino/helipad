@@ -114,6 +114,15 @@ Phrases only: <a href="downloads/${course.id}.brf" download>BRF (40 cells)</a> �
     brfLines.push(''); txtLines.push('');
   }
 
+  if (course.id === 'ja') {
+    const n2 = (f) => { try { return kb(fs.readFileSync(path.join(here, 'downloads', f), 'utf8')); } catch { return ''; } };
+    body += `<section><h2>JLPT N2 book in tenji</h2>
+<p>Studying for N2, or reading at that level? The whole OpenJLPT N2 set as a braille book for the road: 123 grammar points, 1,776 words and a 398-kanji appendix, Japanese in tenji from the kana readings, English meanings in UEB grade 1, switch markers between systems, contents with page numbers. Kanji appendix carries Unicode names and readings; kantenji cells are in the Unicode edition (eight dots cannot go in BRF).</p>
+<p><a href="downloads/ja-n2-book.brf" download>BRF book (${n2('ja-n2-book.brf')}, 40 cells, 809 pages)</a> ·
+<a href="downloads/ja-n2-book-unicode.txt" download>Unicode braille book (${n2('ja-n2-book-unicode.txt')}, with kantenji appendix)</a> ·
+<a href="downloads/ja-n2-book.txt" download>plain-text book (${n2('ja-n2-book.txt')})</a>.</p>
+<p>Data from <a href="https://github.com/evanclan/OpenJLPT">OpenJLPT</a> (CC BY-SA 4.0; upstream JMdict/KANJIDIC2, Jonathan Waller's JLPT lists, Tatoeba). This braille edition is likewise CC BY-SA 4.0.</p></section>`;
+  }
   if (course.id === 'ja') body += `<section><h2>Dare to try? Kantenji</h2>
 <p>Entirely optional, at the far end of this course: <a href="ja-kantenji.html">an introduction to kantenji</a>, the 8-dot kanji braille. Tenji stays fully supported; this is an invitation, not homework.</p></section>`;
   body += `<section><h2>Going further</h2><ul>${course.references.map((r) =>
