@@ -107,30 +107,33 @@ export async function runChecks() {
   // Mode A via buildOutputs: downloads decode back to the preview.
   const a = await buildOutputs(DEMO, 'A');
   eq(a.downloads.map((d) => d.name),
-    ['mixed.ansi', 'mixed.asc', 'mixed-manifest.json', 'mixed-manifest.txt'],
+    ['mixed-book.txt', 'mixed-book.asc', 'mixed-book-readme.txt'],
     'mode A download set');
   eq(a.manifest.escaped, [], 'demo needs no escapes');
-  eq(normalizeBraille(decodeComputer(byName(a.downloads, 'mixed.ansi'),
-      byName(a.downloads, 'mixed.asc'), a.manifest)),
+  eq(normalizeBraille(decodeComputer(byName(a.downloads, 'mixed-book.txt'),
+      byName(a.downloads, 'mixed-book.asc'), a.manifest)),
     normalizeBraille(normalizeCells(a.preview)),
     'mode A computer round-trip (normalised)');
-  ok(byName(a.downloads, 'mixed-manifest.txt').includes('patterns used:'),
-    'mode A manifest txt is human-readable');
+  ok(byName(a.downloads, 'mixed-book-readme.txt')
+      .includes('Load the table on the device, then open the book.'),
+    'mode A readme is plain language');
+  ok(!byName(a.downloads, 'mixed-book-readme.txt').includes('manifest'),
+    'mode A readme has no manifest jargon');
   console.log(`demo patterns: ${a.manifest.patterns}/250 usable bytes`);
 
   // Mode B: markers round-trip, incl. literal full-cell content, and
   // the marker text also rides the fake-BRF pair.
   const b = await buildOutputs(DEMO, 'B');
   eq(b.downloads.map((d) => d.name),
-    ['mixed-markers.txt', 'mixed-markers.ansi', 'mixed-markers.asc',
-     'mixed-markers-manifest.json', 'mixed-markers-manifest.txt'],
+    ['mixed-markers.txt', 'mixed-markers-book.txt', 'mixed-markers-book.asc',
+     'mixed-markers-readme.txt'],
     'mode B download set');
   eq(decodeMarkers(b.preview),
     native.map(({ system, braille }) =>
       ({ system, braille: normalizeCells(braille) })),
     'mode B marker round-trip');
-  eq(decodeMarkers(decodeComputer(byName(b.downloads, 'mixed-markers.ansi'),
-        byName(b.downloads, 'mixed-markers.asc'), b.manifest))
+  eq(decodeMarkers(decodeComputer(byName(b.downloads, 'mixed-markers-book.txt'),
+        byName(b.downloads, 'mixed-markers-book.asc'), b.manifest))
       .map((s) => ({ ...s, braille: s.braille.replaceAll('\n', '⠀') })),
     native.map(({ system, braille }) =>
       ({ system, braille: normalizeCells(braille) })),

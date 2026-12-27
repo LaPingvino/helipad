@@ -88,13 +88,13 @@ for (const course of COURSES) {
   const kc = { id: 'ja-kantenji', engine: 'liblouis', table: KANTENJI.table };
   const expected = [];
   for (const ex of KANTENJI.examples) expected.push(await brailleFor(kc, ex));
-  const ansi = fs.readFileSync(path.join(here, 'downloads', 'ja-kantenji-8dot.ansi'));
+  const ansi = fs.readFileSync(path.join(here, 'downloads', 'ja-kantenji-8dot.txt'));
   const decodedLines = [[]];
   for (let i = 0; i < ansi.length; i++) {
     const b = ansi[i];
     if (b === 13 && ansi[i + 1] === 10) { decodedLines.push([]); i++; continue; }
     if (b === 12) continue; // form feed
-    if (!table.has(b)) { failures.push(`ansi: byte ${b} not in .asc table`); continue; }
+    if (!table.has(b)) { failures.push(`codepage txt: byte ${b} not in .asc table`); continue; }
     decodedLines[decodedLines.length - 1]
       .push(String.fromCodePoint(0x2800 + table.get(b)));
   }
@@ -103,9 +103,9 @@ for (const course of COURSES) {
   checked++;
   const expectedLines = expected.map((s) => s.replace(/⠀/g, '⠀'));
   if (JSON.stringify(decoded.filter(Boolean)) !== JSON.stringify(expectedLines))
-    failures.push(`ansi: decoded ${JSON.stringify(decoded.filter(Boolean))} != examples`);
+    failures.push(`codepage txt: decoded ${JSON.stringify(decoded.filter(Boolean))} != examples`);
   for (const line of decoded)
-    if ([...line].length > 40) failures.push('ansi: line over 40 cells');
+    if ([...line].length > 40) failures.push('codepage txt: line over 40 cells');
   console.log(`unicode8: ${byteForMask.size} patterns, ${spareBytes.length} spare bytes, ` +
     `${unused.length} unrepresentable (flagged)`);
 }
@@ -139,7 +139,7 @@ for (const course of COURSES) {
     if (book.tocPages.some((pg) => pg < 1 || pg > book.pages.length))
       failures.push(`${course.id} book: contents page out of range`);
   }
-  // Kantenji book: unicode + plain + fake-BRF pair round-trip.
+  // Kantenji book: unicode + plain + codepage .txt/.asc pair round-trip.
   const kBook = await composeKantenjiBook(KANTENJI, deps);
   const kPag = paginateBook(kBook.braille);
   checked++;
@@ -154,12 +154,12 @@ for (const course of COURSES) {
   const kAsc = fs.readFileSync(path.join(here, 'downloads/ja-kantenji-book.asc'), 'utf8');
   if (kAsc !== ascTable(kAssign.byteForMask))
     failures.push('ja-kantenji-book.asc: differs from regenerated table');
-  const kAnsi = fs.readFileSync(path.join(here, 'downloads/ja-kantenji-book.ansi'));
+  const kAnsi = fs.readFileSync(path.join(here, 'downloads/ja-kantenji-book-codepage.txt'));
   const expectedAnsi = encodeUnicode8(kPag.pages.flat().join('\n'),
     kAssign.byteForMask, { width: 40, linesPerPage: 25 });
   checked++;
   if (!kAnsi.equals(Buffer.from(expectedAnsi, 'latin1')))
-    failures.push('ja-kantenji-book.ansi: differs from regenerated fake-BRF');
+    failures.push('ja-kantenji-book-codepage.txt: differs from regenerated codepage book');
 }
 
 if (process.argv.includes('--self-test')) {

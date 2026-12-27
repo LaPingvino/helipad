@@ -85,20 +85,31 @@ export async function deriveForMode(segments, mode, warnings = []) {
   return out;
 }
 
-function manifestText(manifest) {
+// Plain-language readme that travels with the two device files.
+// (Internally this data is the manifest; the user never sees that
+// word — two files and one instruction is the whole story.)
+function readmeText(manifest, bookName, tableName) {
   const lines = [
-    `mode: ${manifest.mode}`,
-    `patterns used: ${manifest.patterns} of ${manifest.usableBytes} usable bytes`,
+    'Two files for your braille reader:',
+    `  ${bookName}  — the ANSI book (.txt file, one character per cell)`,
+    `  ${tableName}  — its table`,
+    '',
+    'Load the table on the device, then open the book.',
+    'Keep the two files together; the book only reads correctly',
+    'with its own table active.',
+    '',
+    `Cell patterns used: ${manifest.patterns} of ${manifest.usableBytes} possible.`,
   ];
-  if (manifest.spareBytes !== undefined)
-    lines.push(`spare bytes: ${manifest.spareBytes}`);
   if (manifest.escaped?.length) {
-    lines.push(`direct patterns: ${manifest.directPatterns}`,
-      `escaped patterns (dots): ${manifest.escaped.join(' ')}`,
-      `escape cell (dots): ${manifest.escapeCell}`,
-      `cost: ${manifest.cost}`);
-  } else lines.push('escaped patterns: none');
-  lines.push('Keep this manifest with the .ansi + .asc pair.');
+    lines.push('',
+      'This book uses more patterns than one table can hold, so some',
+      'rare cells are written as two characters (a full cell first).',
+      'On a reader that does not know this trick those cells show as',
+      'two cells. The details, for whoever converts it back:',
+      `  direct patterns: ${manifest.directPatterns}`,
+      `  two-character patterns (dots): ${manifest.escaped.join(' ')}`,
+      `  first character of the pair (dots): ${manifest.escapeCell}`);
+  }
   return lines.join('\n') + '\n';
 }
 
@@ -133,31 +144,30 @@ export async function buildOutputsFromSegments(segments, mode) {
     const preview = derived.map((s) => s.braille).join('\n');
     const { ansi, asc, manifest } = encodeComputer(preview);
     return { preview, warnings, manifest,
-      info: `${manifest.patterns}/${manifest.usableBytes} patterns` +
-        (manifest.escaped.length
-          ? `, ${manifest.escaped.length} escaped (see manifest)` : ''),
+      info: 'two files for your device: ANSI book mixed-book.txt and its ' +
+        'table mixed-book.asc — load the table, then open the book',
       downloads: [
-        { name: 'mixed.ansi', data: ansi, type: 'application/octet-stream' },
-        { name: 'mixed.asc', data: asc, type: 'text/plain' },
-        { name: 'mixed-manifest.json',
-          data: JSON.stringify(manifest, null, 2) + '\n', type: 'application/json' },
-        { name: 'mixed-manifest.txt', data: manifestText(manifest), type: 'text/plain' },
+        { name: 'mixed-book.txt', data: ansi, type: 'application/octet-stream' },
+        { name: 'mixed-book.asc', data: asc, type: 'text/plain' },
+        { name: 'mixed-book-readme.txt',
+          data: readmeText(manifest, 'mixed-book.txt', 'mixed-book.asc'),
+          type: 'text/plain' },
       ] };
   }
   if (mode === 'B') {
     const preview = encodeMarkers(derived);
     const { ansi, asc, manifest } = encodeComputer(preview);
     return { preview, warnings, manifest,
-      info: `${manifest.patterns}/${manifest.usableBytes} patterns` +
-        (manifest.escaped.length
-          ? `, ${manifest.escaped.length} escaped (see manifest)` : ''),
+      info: 'two files for your device: ANSI book mixed-markers-book.txt and ' +
+        'its table mixed-markers-book.asc — load the table, then open the book',
       downloads: [
         { name: 'mixed-markers.txt', data: preview + '\n', type: 'text/plain;charset=utf-8' },
-        { name: 'mixed-markers.ansi', data: ansi, type: 'application/octet-stream' },
-        { name: 'mixed-markers.asc', data: asc, type: 'text/plain' },
-        { name: 'mixed-markers-manifest.json',
-          data: JSON.stringify(manifest, null, 2) + '\n', type: 'application/json' },
-        { name: 'mixed-markers-manifest.txt', data: manifestText(manifest), type: 'text/plain' },
+        { name: 'mixed-markers-book.txt', data: ansi, type: 'application/octet-stream' },
+        { name: 'mixed-markers-book.asc', data: asc, type: 'text/plain' },
+        { name: 'mixed-markers-readme.txt',
+          data: readmeText(manifest, 'mixed-markers-book.txt',
+            'mixed-markers-book.asc'),
+          type: 'text/plain' },
       ] };
   }
   if (mode === 'C') {

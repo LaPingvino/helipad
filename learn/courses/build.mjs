@@ -161,7 +161,7 @@ Phrases only: <a href="downloads/${course.id}.brf" download>BRF (40 cells)</a> �
     ascTable(kBookAssignment.byteForMask));
   const kAnsi = encodeUnicode8(kPaginated.pages.flat().join('\n'),
     kBookAssignment.byteForMask, { width: 40, linesPerPage: 25 });
-  fs.writeFileSync(path.join(here, 'downloads', 'ja-kantenji-book.ansi'), kAnsi);
+  fs.writeFileSync(path.join(here, 'downloads', 'ja-kantenji-book-codepage.txt'), kAnsi);
   const body = `<h1>Dare to try? Kantenji — kanji in braille</h1>
 <p>This is an invitation, not a curriculum. Tenji — the kana braille
 from the Japanese course — stays fully supported and is enough to read and
@@ -193,21 +193,21 @@ ja-kantenji.utb, the same one helipad uses — nothing hand-typed.</p>
 for you: this page in Unicode braille goes straight onto your display.
 Only a plain BRF file cannot carry it — BRF holds six dots per cell and
 dots 7 and 8 are lost there.</p>
-<p>We have a trick for that: a fake BRF. Download this pair:</p>
+<p>We have a trick for that: two plain files — an ANSI book (.txt file, as your device calls it), and its table. Load the table on the device, then open the book:</p>
 <ol>
 <li><a href="downloads/helipad-kantenji8.asc" download>helipad-kantenji8.asc</a>
 — a device table, like your Czech table, that hangs the right 8-dot cell
 on every character in the file below. Load this table on your display the
 way you load your other tables.</li>
-<li><a href="downloads/ja-kantenji-8dot.ansi" download>ja-kantenji-8dot.ansi</a>
+<li><a href="downloads/ja-kantenji-8dot.txt" download>ja-kantenji-8dot.txt</a>
 — the examples from this page as a text file with exactly one character
 per cell, 40 cells per line, just like BRF. With the table above active,
 your helicopter reads this as kantenji, all eight dots.</li>
 </ol>
 <p>Take it on the road as a book (explanations, examples and cell
 descriptions, ${kPaginated.pages.length} pages):
-<a href="downloads/ja-kantenji-book.ansi" download>fake-BRF book (${kb(kAnsi)})</a>
-with its own <a href="downloads/ja-kantenji-book.asc" download>.asc table</a> ·
+<a href="downloads/ja-kantenji-book-codepage.txt" download>ANSI book for your device, .txt file (${kb(kAnsi)})</a>
+with its own <a href="downloads/ja-kantenji-book.asc" download>.asc table</a> (load the table, then open the book) ·
 <a href="downloads/ja-kantenji-book-unicode.txt" download>Unicode braille book (${kb(kPaginated.text)})</a> ·
 <a href="downloads/ja-kantenji-book.txt" download>plain-text book (${kb(kPlain)})</a>.
 Plain BRF cannot carry kantenji, so there is no .brf book.</p>
@@ -218,11 +218,11 @@ this page keeps working either way.</p>
 <h2>Going further</h2>
 <ul>${KANTENJI.references.map((r) => `<li><a href="${esc(r.url)}">${esc(r.name)}</a> — ${esc(r.noteEn)}</li>`).join('')}</ul>
 <p><a href="ja.html">Back to Japanese in tenji</a></p>`;
-  fs.writeFileSync(path.join(here, 'downloads', 'ja-kantenji-8dot.ansi'),
+  fs.writeFileSync(path.join(here, 'downloads', 'ja-kantenji-8dot.txt'),
     encodeUnicode8(exampleBraille.join('\n'), assignment.byteForMask,
       { width: 40, linesPerPage: 25 }));
   fs.writeFileSync(path.join(here, 'ja-kantenji.html'), page('Kantenji', body));
-  console.log('ja-kantenji.html + downloads/{helipad-kantenji8.asc,ja-kantenji-8dot.ansi}');
+  console.log('ja-kantenji.html + downloads/{helipad-kantenji8.asc,ja-kantenji-8dot.txt}');
 }
 
 const index = `<h1>🚁 Language courses in braille</h1>

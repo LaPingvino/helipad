@@ -49,11 +49,13 @@ a CDN. The file itself stays on your device.
   grade 1 — phrases in print, transliteration and braille with
   Unicode cell descriptions, BRF/Unicode downloads, references to free online
   materials. Plus an optional introduction to kantenji (8-dot kanji
-  braille) for readers whose display has 8 dots, with a fake-BRF
-  download pair (single-byte ANSI file + `.asc` device table) since
-  plain BRF cannot carry dots 7/8. Each course also downloads as a
+  braille) for readers whose display has 8 dots, as two plain
+  files — an ANSI book (`.txt` file, one byte per cell, in the
+  device's own terminology) and its `.asc` table: load the table
+  on the device, then open the book.
+  Plain BRF cannot carry dots 7/8. Each course also downloads as a
   complete book for on-the-road learning (BRF, Unicode braille and
-  plain text; kantenji as fake-BRF pair + Unicode + plain text):
+  plain text; kantenji as ANSI book `.txt` + `.asc` table, plus Unicode + plain text):
   contents with page numbers, English explanations in UEB grade 1,
   native examples, cell descriptions. Course braille is generated
   from the same tables and checked (`learn/courses/check.mjs`).
@@ -73,8 +75,9 @@ a CDN. The file itself stays on your device.
   document's language pair), dialogues and exercises converts as
   one document; mode C (pure BRF with switch markers) round-trips
   it for the road. A Czech-lesson fixture in the tests pins this.
-  Three outputs: A computer-style direct 8-dot cells as fake-BRF
-  with a per-document generated `.asc` table; B exact cells with
+  Three outputs: A computer-style direct 8-dot cells as two files
+  (ANSI book `.txt` file + generated `.asc` table — load the
+  table on the device, then open the book); B exact cells with
   in-band language-switch markers a reader can feel; C pure 6-dot
   BRF for plain BRF readers, with switch markers and labelled
   transliteration approximations (romaji/pinyin) where a system
