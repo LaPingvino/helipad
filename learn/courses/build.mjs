@@ -31,12 +31,13 @@ ${body}
 
 async function phraseHtml(course, p) {
   const braille = await brailleFor(course, p);
+  const audio = p.audio ? `<p><audio controls preload="none" src="${esc(p.audio)}" aria-label="Listen: ${esc(p.print)}"></audio></p>` : '';
   const note = p.noteEn ? `<p>${esc(p.noteEn)} <span lang="nl">${esc(p.noteNl)}</span></p>` : '';
   return `<li>
 <p lang="${course.lang}"><strong>${esc(p.print)}</strong>${p.translit ? ` (${esc(p.translit)})` : ''} — ${esc(p.en)} / <span lang="nl">${esc(p.nl)}</span></p>
 <p class="braille" data-braille="${esc(braille)}" data-print="${esc(p.brailleInput || p.print)}" aria-label="Braille: ${esc(p.translit || p.print)}">${esc(braille)}</p>
 <details><summary>Dot numbers / puntnummers</summary><p>${esc(dotsText(braille))}</p></details>
-${note}</li>`;
+${audio}${note}</li>`;
 }
 
 for (const course of COURSES) {
@@ -51,7 +52,7 @@ for (const course of COURSES) {
 
   for (const lesson of course.lessons) {
     body += `\n<section id="${lesson.id}"><h2>${esc(lesson.titleEn)} <span lang="nl">/ ${esc(lesson.titleNl)}</span></h2>
-<p>${esc(lesson.introEn)}</p><p lang="nl">${esc(lesson.introNl)}</p>`;
+<p>${esc(lesson.introEn)}</p><p lang="nl">${esc(lesson.introNl)}</p>` + (lesson.audioIntro ? `<p lang="eo">${esc(lesson.audioIntro.textEo)}</p><p>${esc(lesson.audioIntro.textEn)}</p><p><audio controls preload="none" src="${esc(lesson.audioIntro.file)}" aria-label="Listen: introduction to Esperanto braille"></audio></p><p>Voice: eo-gosia from <a href="https://lapingvino.github.io/esperanto-voice/">esperanto-voice</a> (Piper voice based on pl_PL-gosia, CC0 1.0). More voices and a generator there.</p>` : '');
     // New cells chart
     const chars = lessonChars(lesson);
     const rows = [];
