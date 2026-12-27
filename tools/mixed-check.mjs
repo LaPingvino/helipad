@@ -1,6 +1,6 @@
 // Round-trip checks for mixed braille (modes A/B/C), adapted from
 // the mixed-braille design. Demo braille is derived with the same code
-// the page runs (assets/js/mixed-page.js buildOutputs/deriveForMode
+// the page runs (assets/js/mixed-convert.mjs buildOutputs/deriveForMode
 // over the helipad liblouis tables + tenji converter), never
 // hand-typed — except the music snippet, a documented quarter-note
 // subset mapping supplied as braille-kind cells, not verified against Music Braille Code and
@@ -226,18 +226,20 @@ export async function runChecks() {
   eq(patternMasks('⠁⠃').size, 3, 'pattern count incl blank');
   throws(() => patternMasks('abc'), 'non-braille flagged');
 
-  // Page wiring: mixed.html loads the vendor build + page module and
-  // its prefilled textarea parses to the demo segments.
-  const html = fs.readFileSync(new URL('../mixed.html', import.meta.url), 'utf8');
+  // Page wiring: mixed mode lives in the main converter now;
+  // mixed.html redirects there with the demo document.
+  const html = fs.readFileSync(new URL('../index.html', import.meta.url), 'utf8');
   ok(html.includes('vendor/liblouis/build-no-tables-utf32.js'),
-    'mixed.html loads vendor liblouis build');
-  ok(html.includes('assets/js/mixed-page.js'), 'mixed.html loads mixed-page.js');
+    'index.html loads vendor liblouis build');
+  ok(html.includes('id="mixed-segments"') && html.includes('id="mixed-suggestion"'),
+    'index.html has segment list + suggestion section');
   ok(html.includes('aria-live="polite"') && html.includes('role="alert"'),
-    'mixed.html has aria-live status + alert errors');
-  const prefill = html.match(/<textarea id="source"[^>]*>([\s\S]*?)<\/textarea>/)[1]
-    .replaceAll('&gt;', '>').replaceAll('&lt;', '<').replaceAll('&amp;', '&');
-  eq(parseSegments(prefill), segments, 'mixed.html prefill is the demo document');
-
+    'index.html has aria-live status + alert errors');
+  const redirect = fs.readFileSync(new URL('../mixed.html', import.meta.url), 'utf8');
+  ok(redirect.includes('index.html?demo=mixed#mixed'),
+    'mixed.html redirects to main converter demo');
+  const { DEMO_DOCUMENT } = await import('../assets/js/mixed-convert.mjs');
+  eq(parseSegments(DEMO_DOCUMENT), segments, 'demo document is the demo segments');
   return checks;
 }
 

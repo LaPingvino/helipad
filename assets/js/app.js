@@ -6,6 +6,9 @@ import { formatBrf, formatUnicode } from './braille-cells.js';
 import { extractFile } from './extract.js';
 import { ocrImage, diacriticsWarning } from './ocr.js';
 import { openPdf } from './pdf.js';
+import { assessMatch, splitIntoSegments } from './autosplit.mjs';
+import { buildOutputsFromSegments, DEMO_DOCUMENT } from './mixed-convert.mjs';
+import { parseSegments, SYSTEMS } from './mixed.mjs';
 
 const $ = (id) => document.getElementById(id);
 const els = {
@@ -16,6 +19,11 @@ const els = {
   status: $('status'), learnLink: $('learn-link'),
   downloadSjis: $('download-sjis'), downloadAsc: $('download-asc'),
   ocrRow: $('ocr-row'), ocrLang: $('ocr-lang'), ocrRun: $('ocr-run'),
+  mixedSuggestion: $('mixed-suggestion'),
+  mixedSuggestionText: $('mixed-suggestion-text'),
+  mixedSection: $('mixed'), mixedSegmentsBox: $('mixed-segments'),
+  mixedStatus: $('mixed-status'), mixedErrors: $('mixed-errors'),
+  mixedPreview: $('mixed-preview'), mixedDownloads: $('mixed-downloads'),
 };
 
 const STRINGS = {
@@ -139,6 +147,7 @@ async function convert() {
   if (!text.trim()) {
     els.output.value = ''; els.counts.textContent = '';
     els.warnings.textContent = ''; currentBraille = '';
+    els.mixedSuggestion.hidden = true;
     return;
   }
   els.status.textContent = t('converting');
@@ -172,6 +181,7 @@ async function convert() {
   if (brf.lostDots78) warns.push(t('dots78Warn', brf.lostDots78));
   els.warnings.textContent = warns.join(' ');
   els.status.textContent = els.counts.textContent;
+  checkMixedSuggestion(text);
 }
 
 function scheduleConvert() {
@@ -214,6 +224,7 @@ async function init() {
   buildSystemList(els.search.value);
   els.system.value = params.get('table') || draft.system || 'cs.tbl';
   await convert();
+  initMixed();
 
   els.search.addEventListener('input', () => buildSystemList(els.search.value));
   els.system.addEventListener('change', convert);
@@ -341,6 +352,257 @@ async function init() {
     download('helipad-tenji-sjis.txt',
       new Blob([r.bytes], { type: 'text/plain;charset=shift_jis' }));
   });
+}
+
+// ---------- mixed document (integrated) ----------
+// Segment list UI over the shared mixed core. Auto-match only ever
+// *suggests*; accepting is one click, dismissing keeps the single
+// system, and every suggested section stays editable.
+let mixedSegments = [];
+let pendingSuggestion = null; // {key, segments}
+let dismissedSuggestionKey = null;
+let mixedDownloads = [];
+
+function chosenMixedCode() {
+  const file = els.system.value;
+  if (file === 'ja-tenji') return 'ja';
+  if (file === 'ja-kantenji.utb') return 'kan';
+  const lang = byFile.get(file)?.language || 'en';
+  return lang.split('-')[0];
+}
+
+function checkMixedSuggestion(text) {
+  if (!els.mixedSection.hidden) return; // already in mixed mode
+  const code = chosenMixedCode();
+  const result = assessMatch(text, { chosenSystem: code,
+    braille: currentBraille, warnings: currentWarnings });
+  const key = code + '\n' + text;
+  if (result.clean || key === dismissedSuggestionKey) {
+    els.mixedSuggestion.hidden = true;
+    pendingSuggestion = null;
+    return;
+  }
+  pendingSuggestion = { key, segments: result.segments };
+  const systemsList = result.segments
+    .map((s) => s.system + (s.uncertain ? '?' : '')).join(', ');
+  els.mixedSuggestionText.textContent =
+    'This text mixes scripts/languages — split into sections? ' +
+    `Why: ${result.reasons.join('; ')}. ` +
+    `Suggested ${result.segments.length} section(s): ${systemsList} ` +
+    '(? = please check). Your single-system conversion above stays as it is until you accept.';
+  els.mixedSuggestion.hidden = false;
+}
+
+function syncSegmentsFromDom() {
+  const boxes = els.mixedSegmentsBox.querySelectorAll('fieldset[data-index]');
+  if (!boxes.length) return;
+  mixedSegments = [...boxes].map((box) => {
+    const get = (cls) => box.querySelector('.' + cls);
+    const seg = {
+      system: get('seg-system').value,
+      kind: get('seg-kind').value,
+      text: get('seg-text').value,
+      reason: box.dataset.reason || '',
+      uncertain: box.dataset.uncertain === '1',
+    };
+    const approxType = get('seg-approx-type').value;
+    if (approxType) seg.approx = { type: approxType,
+      target: get('seg-approx-target').value,
+      transliteration: get('seg-approx-text').value };
+    return seg;
+  });
+}
+
+function systemOptions(selected) {
+  return Object.entries(SYSTEMS).map(([code, label]) =>
+    `<option value="${code}"${code === selected ? ' selected' : ''}>` +
+    `${label} (${code})</option>`).join('');
+}
+
+function renderSegments() {
+  els.mixedSegmentsBox.textContent = '';
+  mixedSegments.forEach((seg, i) => {
+    const fs = document.createElement('fieldset');
+    fs.dataset.index = i;
+    fs.dataset.reason = seg.reason || '';
+    fs.dataset.uncertain = seg.uncertain ? '1' : '';
+    const legend = document.createElement('legend');
+    legend.textContent = `Section ${i + 1}: ${SYSTEMS[seg.system] || seg.system}` +
+      (seg.uncertain ? ' (please check)' : '');
+    fs.append(legend);
+    if (seg.reason) {
+      const p = document.createElement('p');
+      p.textContent = 'Suggested because: ' + seg.reason;
+      fs.append(p);
+    }
+    const mk = (html) => {
+      const div = document.createElement('div');
+      div.innerHTML = html;
+      fs.append(div);
+      return div;
+    };
+    mk(`<label>System <select class="seg-system" aria-label="Section ${i + 1} system">${systemOptions(seg.system)}</select></label>
+        <label>Kind <select class="seg-kind" aria-label="Section ${i + 1} kind">
+          <option value="print"${seg.kind === 'print' ? ' selected' : ''}>print text</option>
+          <option value="braille"${seg.kind === 'braille' ? ' selected' : ''}>Unicode braille cells</option>
+        </select></label>`);
+    const textDiv = mk(`<label>Section ${i + 1} text ` +
+      `<textarea class="seg-text" rows="4" cols="60"></textarea></label>`);
+    textDiv.querySelector('textarea').value = seg.text;
+    const approx = seg.approx || {};
+    const approxDiv = mk(
+      `<label>Mode C approximation <select class="seg-approx-type" aria-label="Section ${i + 1} approximation type">
+         <option value="">none (native cells)</option>
+         ${['romaji', 'pinyin', 'spelled', 'transliteration'].map((t) =>
+           `<option value="${t}"${approx.type === t ? ' selected' : ''}>${t}</option>`).join('')}
+       </select></label>
+       <label>in system <select class="seg-approx-target" aria-label="Section ${i + 1} approximation target">${systemOptions(approx.target || 'en')}</select></label>
+       <label>transliteration <input class="seg-approx-text" type="text" aria-label="Section ${i + 1} transliteration"></label>`);
+    approxDiv.querySelector('.seg-approx-text').value =
+      approx.transliteration || '';
+    const btnRow = document.createElement('p');
+    const btn = (label, fn, disabled = false) => {
+      const b = document.createElement('button');
+      b.type = 'button';
+      b.textContent = label;
+      b.disabled = disabled;
+      b.setAttribute('aria-label', `Section ${i + 1}: ${label}`);
+      b.addEventListener('click', () => { syncSegmentsFromDom(); fn(); });
+      btnRow.append(b);
+    };
+    btn('Merge with previous', () => {
+      mixedSegments[i - 1].text += '\n' + mixedSegments[i].text;
+      mixedSegments.splice(i, 1);
+      renderSegments();
+    }, i === 0);
+    btn('Split at cursor', () => {
+      const ta = fs.querySelector('.seg-text');
+      const at = ta.selectionStart;
+      const text = mixedSegments[i].text;
+      if (!at || at >= text.length) {
+        els.mixedStatus.textContent =
+          'Put the cursor inside the section text first, then split.';
+        return;
+      }
+      mixedSegments.splice(i, 1,
+        { ...mixedSegments[i], text: text.slice(0, at).trim() },
+        { ...mixedSegments[i], text: text.slice(at).trim(),
+          reason: 'split manually — please check', uncertain: true });
+      renderSegments();
+    });
+    btn('Move up', () => {
+      [mixedSegments[i - 1], mixedSegments[i]] =
+        [mixedSegments[i], mixedSegments[i - 1]];
+      renderSegments();
+    }, i === 0);
+    btn('Move down', () => {
+      [mixedSegments[i + 1], mixedSegments[i]] =
+        [mixedSegments[i], mixedSegments[i + 1]];
+      renderSegments();
+    }, i === mixedSegments.length - 1);
+    btn('Remove section', () => {
+      mixedSegments.splice(i, 1);
+      renderSegments();
+    }, mixedSegments.length === 1);
+    fs.append(btnRow);
+    els.mixedSegmentsBox.append(fs);
+  });
+}
+
+function renderMixedDownloads() {
+  els.mixedDownloads.textContent = '';
+  if (!mixedDownloads.length) {
+    els.mixedDownloads.textContent =
+      'Convert first; download buttons will appear here.';
+    return;
+  }
+  for (const d of mixedDownloads) {
+    const b = document.createElement('button');
+    b.type = 'button';
+    b.textContent = 'Download ' + d.name;
+    b.addEventListener('click', () =>
+      download(d.name, new Blob([d.data], { type: d.type })));
+    els.mixedDownloads.append(b);
+  }
+}
+
+async function convertMixed() {
+  syncSegmentsFromDom();
+  const mode = document.querySelector(
+    'input[name="mixed-mode"]:checked')?.value || 'B';
+  els.mixedStatus.textContent = 'Converting mixed document…';
+  els.mixedErrors.textContent = '';
+  try {
+    const r = await buildOutputsFromSegments(
+      mixedSegments.filter((s) => s.text.trim()), mode);
+    els.mixedPreview.value = r.preview;
+    mixedDownloads = r.downloads;
+    renderMixedDownloads();
+    const warn = r.warnings.length
+      ? ` Warnings: ${r.warnings.map((w) =>
+          `${w.system}: ${JSON.stringify(w.char)} not converted`).join('; ')}.`
+      : '';
+    els.mixedStatus.textContent =
+      `Done — mode ${mode}: ${r.info}. Downloads: ` +
+      r.downloads.map((d) => d.name).join(', ') + '.' + warn;
+  } catch (e) {
+    mixedDownloads = [];
+    renderMixedDownloads();
+    els.mixedPreview.value = '';
+    els.mixedErrors.textContent = 'Error: ' + (e?.message || String(e));
+    els.mixedStatus.textContent = els.mixedErrors.textContent;
+  }
+}
+
+function openMixed(segments, { focus = true } = {}) {
+  mixedSegments = segments.length ? segments
+    : [{ system: chosenMixedCode(), kind: 'print', text: els.input.value }];
+  els.mixedSection.hidden = false;
+  els.mixedSuggestion.hidden = true;
+  renderSegments();
+  renderMixedDownloads();
+  if (focus) {
+    const h = $('mixed-h');
+    h.tabIndex = -1;
+    h.focus();
+  }
+  convertMixed();
+}
+
+function initMixed() {
+  $('mixed-accept').addEventListener('click', () => {
+    if (pendingSuggestion) openMixed(pendingSuggestion.segments);
+  });
+  $('mixed-dismiss').addEventListener('click', () => {
+    dismissedSuggestionKey = pendingSuggestion?.key || null;
+    pendingSuggestion = null;
+    els.mixedSuggestion.hidden = true;
+    els.status.textContent =
+      'Kept the single system. Mixed sections are still available below.';
+  });
+  const openFromText = () => openMixed(splitIntoSegments(els.input.value,
+    { defaultSystem: chosenMixedCode() }));
+  const openDemo = () => openMixed(parseSegments(DEMO_DOCUMENT));
+  $('mixed-open').addEventListener('click', openFromText);
+  $('mixed-open-demo').addEventListener('click', openDemo);
+  $('mixed-demo').addEventListener('click', openDemo);
+  $('mixed-add').addEventListener('click', () => {
+    syncSegmentsFromDom();
+    mixedSegments.push({ system: 'en', kind: 'print', text: '',
+      reason: 'added manually', uncertain: true });
+    renderSegments();
+  });
+  $('mixed-close').addEventListener('click', () => {
+    els.mixedSection.hidden = true;
+    els.input.focus();
+    checkMixedSuggestion(els.input.value);
+  });
+  $('mixed-convert').addEventListener('click', convertMixed);
+  document.querySelectorAll('input[name="mixed-mode"]').forEach((r) =>
+    r.addEventListener('change', convertMixed));
+  const params = new URLSearchParams(location.search);
+  if (params.get('demo') === 'mixed') openDemo();
+  else if (location.hash === '#mixed') openFromText();
 }
 
 init().catch((e) => { els.status.textContent = String(e.message || e); });

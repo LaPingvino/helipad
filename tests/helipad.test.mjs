@@ -241,3 +241,162 @@ test('Unicode descriptions break the impossible loop', () => {
   assert.equal(describePrintChar('\u0085', names),
     'U+0085 (control character, no Unicode name)');
 });
+
+import { splitIntoSegments, assessMatch, detectLatin }
+  from '../assets/js/autosplit.mjs';
+import { buildOutputs, buildOutputsFromSegments, DEMO_DOCUMENT }
+  from '../assets/js/mixed-convert.mjs';
+import { parseSegments, serializeSegments } from '../assets/js/mixed.mjs';
+
+test('auto-split: Dutch paragraph quoting Czech', () => {
+  const segs = splitIntoSegments(
+    'Goedemorgen, dit is een Nederlandse zin met het woord ijzer. ' +
+    'Příliš žluťoučký kůň úpěl ďábelské ódy.', { defaultSystem: 'cs' });
+  assert.deepEqual(segs.map((s) => s.system), ['nl', 'cs']);
+  assert.ok(segs.every((s) => !s.uncertain));
+});
+
+test('auto-split: kana and kanji runs, kanji flagged uncertain', () => {
+  const segs = splitIntoSegments('おはようございます。今日はいい天気です。');
+  assert.deepEqual(segs.map((s) => s.system),
+    ['ja', 'kan', 'ja', 'kan', 'ja']);
+  assert.ok(segs.filter((s) => s.system === 'kan')
+    .every((s) => s.uncertain));
+});
+
+test('auto-split: Cyrillic + Latin, Esperanto + English', () => {
+  assert.deepEqual(splitIntoSegments(
+    'Hello world, this is English. Привет мир, как дела?')
+    .map((s) => s.system), ['en', 'ru']);
+  assert.deepEqual(splitIntoSegments(
+    'Saluton, mi parolas Esperanton kaj ĝi estas bela lingvo. ' +
+    'This sentence is English and it is here.')
+    .map((s) => s.system), ['eo', 'en']);
+  // Ukrainian distinctive letters beat the Russian default.
+  assert.equal(splitIntoSegments('Привіт, як справи?')[0].system, 'uk');
+});
+
+test('auto-split: numbers and punctuation stay with their section', () => {
+  const segs = splitIntoSegments(
+    'Praha 123, cena 45,60 Kč! Další věta (test) — 789.',
+    { defaultSystem: 'cs' });
+  assert.equal(segs.length, 1);
+  assert.equal(segs[0].system, 'cs');
+  assert.ok(segs[0].text.includes('45,60'));
+  assert.deepEqual(splitIntoSegments('123 456'), [
+    { system: 'en', kind: 'print', text: '123 456', uncertain: true,
+      reason: 'Latin, no language evidence; kept en — please check' }]);
+});
+
+test('auto-match: clean single system, mixed text suggested', () => {
+  const cs = 'Příliš žluťoučký kůň úpěl ďábelské ódy.';
+  assert.equal(assessMatch(cs, { chosenSystem: 'cs' }).clean, true);
+  const mixed = assessMatch(
+    'Goedemorgen, dit is Nederlands. ' + cs, { chosenSystem: 'cs' });
+  assert.equal(mixed.clean, false);
+  assert.deepEqual(mixed.segments.map((s) => s.system), ['nl', 'cs']);
+  const script = assessMatch('Hello. Привет мир.', { chosenSystem: 'en' });
+  assert.equal(script.clean, false);
+  assert.ok(script.reasons.some((r) => r.includes('Cyrillic')));
+  const kanji = assessMatch('今日は', { chosenSystem: 'ja',
+    braille: '⠿⠿⠿', warnings: [{ char: '今' }, { char: '日' }] });
+  assert.equal(kanji.clean, false);
+  assert.equal(detectLatin(cs)[0].system, 'cs');
+});
+
+test('mixed in main converter: demo outputs unchanged, segments round-trip', async () => {
+  const segments = parseSegments(DEMO_DOCUMENT);
+  // Edited segments (as the segment list UI produces) round-trip
+  // through the interchange format exactly.
+  const edited = segments.map((s) => ({ ...s }));
+  edited[0].text = 'Good evening, this is a mixed document.';
+  assert.deepEqual(parseSegments(serializeSegments(edited)), edited);
+  // Segment-list conversion is byte-identical to interchange input.
+  for (const mode of ['A', 'B', 'C']) {
+    const viaText = await buildOutputs(DEMO_DOCUMENT, mode);
+    const viaSegments = await buildOutputsFromSegments(segments, mode);
+    assert.equal(viaSegments.preview, viaText.preview, `mode ${mode} preview`);
+    assert.deepEqual(
+      viaSegments.downloads.map((d) => [d.name, [...new Uint8Array(
+        typeof d.data === 'string'
+          ? new TextEncoder().encode(d.data) : d.data)]]),
+      viaText.downloads.map((d) => [d.name, [...new Uint8Array(
+        typeof d.data === 'string'
+          ? new TextEncoder().encode(d.data) : d.data)]]),
+      `mode ${mode} downloads byte-identical`);
+  }
+  const b = await buildOutputsFromSegments(segments, 'B');
+  assert.ok(b.preview.startsWith('⠀⣿⠑⠝⣿⠀⠠⠛⠕⠕⠙'),
+    'mode B demo starts with en marker + Good');
+  const c = await buildOutputsFromSegments(segments, 'C');
+  assert.equal(c.downloads[0].data.length, 168, 'mode C demo BRF bytes');
+});
+
+test('mixed UI is in index.html, mixed.html redirects to it', () => {
+  const html = fs.readFileSync(new URL('../index.html', import.meta.url), 'utf8');
+  assert.ok(html.includes('id="mixed-suggestion"'), 'suggestion section');
+  assert.ok(html.includes('Split into sections'), 'accept button');
+  assert.ok(html.includes('id="mixed-segments"'), 'segment list');
+  assert.ok(html.includes('name="mixed-mode"'), 'mode radios');
+  assert.ok(html.includes('aria-live="polite"'), 'aria-live status');
+  const mixed = fs.readFileSync(new URL('../mixed.html', import.meta.url), 'utf8');
+  assert.ok(mixed.includes('index.html?demo=mixed#mixed'),
+    'mixed.html redirects to main converter demo');
+});
+
+import { deriveForMode } from '../assets/js/mixed-convert.mjs';
+import { encodePureBrf, decodePureBrf, normalizeCells }
+  from '../assets/js/mixed.mjs';
+
+const TEXTBOOK = `Lesson 1: Greetings
+In this lesson you will learn how to say hello in Czech.
+
+Dobrý den! Jak se máte?
+
+Vocabulary:
+kůň — horse
+pes — dog
+dům — house
+voda — water
+
+Dialogue:
+Anna: Dobrý den, jak se máš?
+Ben: I am well, thank you. And you?
+
+Exercise: translate the words kůň, pes and dům.`;
+
+test('auto-split: language-learning textbook alternates consistently', () => {
+  const segs = splitIntoSegments(TEXTBOOK, { defaultSystem: 'en' });
+  assert.deepEqual(segs.map((s) => s.system), [
+    'en', 'cs', 'en',
+    'cs', 'en', 'cs', 'en', 'cs', 'en', 'cs', 'en', // vocabulary pairs
+    'cs', 'en', // dialogue; exercise prompt merges into the
+    // English section (target words inside it, see limits)
+  ]);
+  // pes/voda have no diacritic evidence: the vocabulary column and
+  // the document language pair (en/cs) classify them, not a default.
+  const pes = segs.find((s) => s.text.startsWith('pes'));
+  assert.equal(pes.system, 'cs');
+  assert.equal(pes.uncertain, false);
+  assert.ok(pes.reason.includes('vocabulary'));
+  // A textbook is not a clean single-system match.
+  assert.equal(assessMatch(TEXTBOOK, { chosenSystem: 'en' }).clean, false);
+});
+
+test('textbook round-trips in mode C pure BRF for the road', async () => {
+  const segs = splitIntoSegments(TEXTBOOK, { defaultSystem: 'en' });
+  const derived = await deriveForMode(segs, 'C');
+  const brf = encodePureBrf(derived);
+  // Strict Braille ASCII: printable ASCII + CRLF/form feed only.
+  assert.ok([...brf].every((b) =>
+    b === 13 || b === 10 || b === 12 || (b >= 32 && b <= 95)));
+  const back = decodePureBrf(brf);
+  assert.deepEqual(back.map((s) => s.system), segs.map((s) => s.system),
+    'switch markers survive the round-trip in order');
+  const words = (t) => t.split(/[\s⠀]+/).filter(Boolean).join('⠀');
+  assert.deepEqual(back.map((s) => s.braille),
+    derived.map((s) => words(normalizeCells(s.braille))),
+    'cells survive word-for-word');
+  assert.ok(new TextDecoder().decode(brf).includes('=CS='));
+  assert.ok(new TextDecoder().decode(brf).includes('=EN='));
+});

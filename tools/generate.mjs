@@ -418,7 +418,7 @@ display even before you know the system: an unfamiliar cell alone
 would render through your current table as a familiar wrong letter.</p>
 <p>Learning a new language or system? Start with grade 1 (uncontracted): the letter mapping is transparent. Contractions (grade 2/3) are a later step.</p>
 <p>🚁 <a href="courses/index.html">Language courses in braille</a> — learn a language through braille from lesson 1 (Japanese in tenji, Czech, Esperanto), with an introduction to kantenji for whoever dares.</p>
-<p><a href="../mixed.html">Mixed document</a> — several languages and systems in one file, with switch markers.</p>
+<p><a href="../index.html#mixed">Mixed document</a> — several languages and systems in one file, in the main converter, with switch markers.</p>
 <h2>Favorites</h2>
 <ul>${favLinks}</ul>
 <h2>All systems</h2>

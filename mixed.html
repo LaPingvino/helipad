@@ -4,94 +4,20 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>HELIPAD — mixed braille</title>
-<meta name="description" content="HELIPAD mixed braille: one document in several braille systems (Dutch, Czech, Japanese tenji/kantenji, music, English, Esperanto, German, computer braille), converted in your browser. Your text never leaves your device.">
+<meta name="description" content="HELIPAD mixed braille now lives in the main converter: one document in several braille systems, converted in your browser.">
+<meta http-equiv="refresh" content="0; url=index.html?demo=mixed#mixed">
 <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
-<header>
-  <h1>HELIPAD</h1>
-  <p>One document, several braille systems. Let your braille take off straight up!</p>
-  <p>
-<a href="index.html">Back to the regular converter</a>
-  </p>
-  <p><strong>Privacy:</strong> everything happens in your browser. Your text is sent nowhere.</p>
-</header>
-
 <main>
-<section aria-labelledby="source-h">
-  <h2 id="source-h">Document (interchange format)</h2>
-  <div>
-    <label for="source">Segments in the helipad-mixed format</label>
-    <textarea id="source" rows="16" cols="60" aria-describedby="format-h"># helipad-mixed 1
-:: en print
-Good morning, this is a mixed document.
-:: cs print
-Příliš žluťoučký kůň úpěl ďábelské ódy.
-:: ja print approx romaji&gt;en
-おはようございます
-~ ohayou gozaimasu
-:: kan print approx romaji&gt;en
-木林森
-~ ki hayashi mori
-:: mus braille
-⠐⠙⠑⠋⠛⠓⠊⠚
-</textarea>
-  </div>
-
-  <h3 id="format-h">Format help</h3>
-  <p>First line: # helipad-mixed 1. Then per segment a header line :: system kind, followed by the text. Kind is print (braille is derived here) or braille (Unicode cells, already converted).</p>
-  <p>Systems: nl Dutch (nl-NL-g0), cs Czech, ja Japanese tenji, kan Japanese kantenji (8-dot), mus music braille (braille kind only; cells are not generated or verified), en English UEB grade 1, eo Esperanto, de German grade 1, comp8 computer braille (braille kind only).</p>
-  <p>Approximation (mode C only): header :: ja print approx romaji>en with a line ~ ohayou gozaimasu below it. Types: romaji, pinyin, spelled, transliteration; after > comes the target system whose braille the transliteration is converted in. Modes A and B always use the original and ignore the approximation.</p>
-  <p>Example: :: cs print / Příliš žluťoučký kůň … — or :: mus braille with Unicode cells below it.</p>
-</section>
-
-<section aria-labelledby="mode-h">
-  <h2 id="mode-h">Choose a mode</h2>
-  <fieldset>
-    <legend>Output mode</legend>
-    <p>
-      <label><input type="radio" name="mode" value="A">
-        <span>A — computer-style: exact 8-dot cells, systems mixed freely, no labels.</span></label>
-    </p>
-    <p>Loss: no cells, but the reader cannot see where the system switches (feel/guess). Device output is an .ansi + .asc pair with a per-document table, plus a manifest; keep them together. Over 250 patterns: escape cells, which show as two cells (full + wrong) without escape support — the manifest explains this.</p>
-    <p>
-      <label><input type="radio" name="mode" value="B" checked>
-        <span>B — switch markers: exact 8-dot cells, each segment labelled in a way you can feel.</span></label>
-    </p>
-    <p>Loss: no cells. Cost: 6–8 cells per switch (blank, full cell, system code, full cell, blank), visible to the reader — that is the point. A literal full cell in the text is doubled. Output: Unicode text with markers, plus the same as an .ansi + .asc pair (with manifest).</p>
-    <p>
-      <label><input type="radio" name="mode" value="C">
-        <span>C — pure BRF: one .brf file, 6-dot Braille ASCII only, readable on any BRF device with a US table.</span></label>
-    </p>
-    <p>Approximation: segments with approx become transliteration in the target system, labelled in the marker (e.g. =JA-R@EN=); the original (kanji identity, kana spelling) is then not in the BRF, but stays in your source text above. Native 8-dot cells without an approximation produce a text error — they are never silently folded to 6-dot. Markers look like =EN= (native) and =KAN-R@EN= (approximation).</p>
-  </fieldset>
-  <p><button type="button" id="convert">Convert</button></p>
-  <p id="status" aria-live="polite"></p>
-  <p id="errors" role="alert"></p>
-  <div id="warnings" aria-live="polite"></div>
-</section>
-
-<section aria-labelledby="preview-h">
-  <h2 id="preview-h">Output preview</h2>
-  <div>
-    <label for="preview">Output (Unicode braille, markers or BRF text, depending on the mode)</label>
-    <textarea id="preview" rows="12" cols="60" readonly class="braille"></textarea>
-  </div>
-</section>
-
-<section aria-labelledby="downloads-h">
-  <h2 id="downloads-h">Downloads</h2>
-  <div id="downloads"></div>
-</section>
+<h1>HELIPAD — mixed braille</h1>
+<p>The mixed converter has moved into the main converter, with the
+demo document loaded. If you are not redirected automatically,
+<a href="index.html?demo=mixed#mixed">open the mixed document in the
+main converter</a>.</p>
 </main>
-
-<footer>
-  <p>HELIPAD · liblouis 3.40.0 (LGPL-2.1) ·
-  <a href="https://github.com/liblouis/liblouis">liblouis</a> ·
-  <span>made for braille readers and their helicopters</span></p>
-</footer>
-
-<script src="vendor/liblouis/build-no-tables-utf32.js"></script>
-<script type="module" src="assets/js/mixed-page.js"></script>
+<script>
+location.replace('index.html?demo=mixed#mixed');
+</script>
 </body>
 </html>

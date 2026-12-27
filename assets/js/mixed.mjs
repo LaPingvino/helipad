@@ -37,6 +37,12 @@ export const SYSTEMS = {
   nl: 'Dutch (nl-NL-g0)', cs: 'Czech', ja: 'Japanese tenji',
   kan: 'Japanese kantenji (8-dot)', mus: 'Music braille (subset)',
   en: 'English UEB', eo: 'Esperanto', de: 'German', comp8: 'Computer braille 8-dot',
+  fr: 'French', es: 'Spanish', pt: 'Portuguese', it: 'Italian',
+  pl: 'Polish', tr: 'Turkish', ru: 'Russian', uk: 'Ukrainian',
+  bg: 'Bulgarian', sr: 'Serbian', mk: 'Macedonian', el: 'Greek',
+  ar: 'Arabic', fa: 'Persian', he: 'Hebrew', ko: 'Korean',
+  zh: 'Chinese (Mandarin, with tones)', hy: 'Armenian',
+  ka: 'Georgian', hi: 'Hindi', th: 'Thai',
 };
 const LETTER = {};
 'abcdefghijklmnopqrstuvwxyz'.split('').forEach((c, i) => {

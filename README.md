@@ -57,8 +57,22 @@ a CDN. The file itself stays on your device.
   contents with page numbers, English explanations in UEB grade 1,
   native examples, cell descriptions. Course braille is generated
   from the same tables and checked (`learn/courses/check.mjs`).
-- Mixed documents (`mixed.html`): several languages/systems in one
-  document, segments labelled in a plain-text interchange format.
+- Mixed documents (in the main converter; `mixed.html` redirects
+  there with the demo): several languages/systems in one document.
+  Paste mixed text and, if the chosen system does not fit, HELIPAD
+  suggests splitting it into sections — auto-split by script runs
+  and, inside Latin text, diacritic/stopword language clues per
+  sentence, uncertain sections flagged "please check", never
+  switched silently. Sections stay editable (system, kind,
+  merge/split/move/remove, mode-C transliteration approximation),
+  and the plain-text interchange format still round-trips them.
+  Multilingual textbooks are the natural shape for this: a
+  language-learning book alternating explanation and target
+  language paragraph by paragraph, vocabulary lists (word —
+  translation lines, split per line, columns classified from the
+  document's language pair), dialogues and exercises converts as
+  one document; mode C (pure BRF with switch markers) round-trips
+  it for the road. A Czech-lesson fixture in the tests pins this.
   Three outputs: A computer-style direct 8-dot cells as fake-BRF
   with a per-document generated `.asc` table; B exact cells with
   in-band language-switch markers a reader can feel; C pure 6-dot
