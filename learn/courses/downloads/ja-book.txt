@@ -1,0 +1,251 @@
+Japanese in tenji
+A braille-first course book from HELIPAD, for learning on the road.
+
+Learn Japanese through braille: kana only, no kanji. Tenji writes the sound, so you read exactly what you say. The particles は and へ are written in tenji as pronounced: wa and e. Words are spaced, as in real tenji texts.
+
+How to use this book: explanations are in English braille (UEB grade 1). Examples are in the braille system you are learning. New cells are described in words, with dot numbers, so nothing depends on seeing the cell.
+
+Contents
+Lesson 1 — Greetings ... page 2
+Lesson 2 — Introducing yourself ... page 7
+Lesson 3 — Counting 1 to 10 ... page 13
+Lesson 4 — Music words and a little dialogue ... page 17
+
+Lesson 1 — Greetings
+
+Vowels live top-left in the cell: a dots 1, i 1-2, u 1-4, e 1-2-4, o 2-4. Consonants add dots 3, 5 and/or 6. Note こんにちは: printed with は, in tenji with わ, because that is how it sounds.
+
+New cells:
+こ U+3053 HIRAGANA LETTER KO | ⠪ | ⠪ U+282A BRAILLE PATTERN DOTS-246 (dots 2-4-6)
+ん U+3093 HIRAGANA LETTER N | ⠴ | ⠴ U+2834 BRAILLE PATTERN DOTS-356 (dots 3-5-6)
+に U+306B HIRAGANA LETTER NI | ⠇ | ⠇ U+2807 BRAILLE PATTERN DOTS-123 (dots 1-2-3)
+ち U+3061 HIRAGANA LETTER TI | ⠗ | ⠗ U+2817 BRAILLE PATTERN DOTS-1235 (dots 1-2-3-5)
+わ U+308F HIRAGANA LETTER WA | ⠄ | ⠄ U+2804 BRAILLE PATTERN DOTS-3 (dots 3)
+お U+304A HIRAGANA LETTER O | ⠊ | ⠊ U+280A BRAILLE PATTERN DOTS-24 (dots 2-4)
+は U+306F HIRAGANA LETTER HA | ⠥ | ⠥ U+2825 BRAILLE PATTERN DOTS-136 (dots 1-3-6)
+よ U+3088 HIRAGANA LETTER YO | ⠜ | ⠜ U+281C BRAILLE PATTERN DOTS-345 (dots 3-4-5)
+う U+3046 HIRAGANA LETTER U | ⠒ | ⠒ U+2812 BRAILLE PATTERN DOTS-25 (dots 2-5)
+ご U+3054 HIRAGANA LETTER GO | ⠐⠪ | ⠐ U+2810 BRAILLE PATTERN DOTS-5 (dots 5); ⠪ U+282A BRAILLE PATTERN DOTS-246 (dots 2-4-6)
+ざ U+3056 HIRAGANA LETTER ZA | ⠐⠱ | ⠐ U+2810 BRAILLE PATTERN DOTS-5 (dots 5); ⠱ U+2831 BRAILLE PATTERN DOTS-156 (dots 1-5-6)
+い U+3044 HIRAGANA LETTER I | ⠃ | ⠃ U+2803 BRAILLE PATTERN DOTS-12 (dots 1-2)
+ま U+307E HIRAGANA LETTER MA | ⠵ | ⠵ U+2835 BRAILLE PATTERN DOTS-1356 (dots 1-3-5-6)
+す U+3059 HIRAGANA LETTER SU | ⠹ | ⠹ U+2839 BRAILLE PATTERN DOTS-1456 (dots 1-4-5-6)
+ば U+3070 HIRAGANA LETTER BA | ⠐⠥ | ⠐ U+2810 BRAILLE PATTERN DOTS-5 (dots 5); ⠥ U+2825 BRAILLE PATTERN DOTS-136 (dots 1-3-6)
+さ U+3055 HIRAGANA LETTER SA | ⠱ | ⠱ U+2831 BRAILLE PATTERN DOTS-156 (dots 1-5-6)
+な U+306A HIRAGANA LETTER NA | ⠅ | ⠅ U+2805 BRAILLE PATTERN DOTS-13 (dots 1-3)
+ら U+3089 HIRAGANA LETTER RA | ⠑ | ⠑ U+2811 BRAILLE PATTERN DOTS-15 (dots 1-5)
+あ U+3042 HIRAGANA LETTER A | ⠁ | ⠁ U+2801 BRAILLE PATTERN DOTS-1 (dots 1)
+り U+308A HIRAGANA LETTER RI | ⠓ | ⠓ U+2813 BRAILLE PATTERN DOTS-125 (dots 1-2-5)
+が U+304C HIRAGANA LETTER GA | ⠐⠡ | ⠐ U+2810 BRAILLE PATTERN DOTS-5 (dots 5); ⠡ U+2821 BRAILLE PATTERN DOTS-16 (dots 1-6)
+と U+3068 HIRAGANA LETTER TO | ⠞ | ⠞ U+281E BRAILLE PATTERN DOTS-2345 (dots 2-3-4-5)
+み U+307F HIRAGANA LETTER MI | ⠷ | ⠷ U+2837 BRAILLE PATTERN DOTS-12356 (dots 1-2-3-5-6)
+せ U+305B HIRAGANA LETTER SE | ⠻ | ⠻ U+283B BRAILLE PATTERN DOTS-12456 (dots 1-2-4-5-6)
+え U+3048 HIRAGANA LETTER E | ⠋ | ⠋ U+280B BRAILLE PATTERN DOTS-124 (dots 1-2-4)
+
+Phrases:
+こんにちは (konnichiwa) — Hello / good day
+⠪⠴⠇⠗⠄
+おはよう ございます (ohayō gozaimasu) — Good morning (polite)
+⠊⠥⠜⠒⠀⠐⠪⠐⠱⠃⠵⠹
+Note: Long ō takes the chōon sign (dots 2-5) in tenji, not an extra う.
+こんばんは (konbanwa) — Good evening
+⠪⠴⠐⠥⠴⠄
+さようなら (sayōnara) — Goodbye
+⠱⠜⠒⠅⠑
+ありがとう ございます (arigatō gozaimasu) — Thank you very much
+⠁⠓⠐⠡⠞⠒⠀⠐⠪⠐⠱⠃⠵⠹
+Note: が is か with a dakuten prefix cell (dot 5) before it: voicing is an extra cell, not a new letter.
+すみません (sumimasen) — Excuse me / sorry
+⠹⠷⠵⠻⠴
+はい (hai) — Yes
+⠥⠃
+いいえ (iie) — No
+⠃⠃⠋
+
+Exercise: Read in braille and say what it means:
+⠁⠓⠐⠡⠞⠒
+Answer: arigatō — thank you
+
+Lesson 2 — Introducing yourself
+
+わたし は … です: "I am …". The particle は sounds wa and is written わ in tenji. Fill in your own name in romaji or kana.
+
+New cells:
+わ U+308F HIRAGANA LETTER WA | ⠄ | ⠄ U+2804 BRAILLE PATTERN DOTS-3 (dots 3)
+た U+305F HIRAGANA LETTER TA | ⠕ | ⠕ U+2815 BRAILLE PATTERN DOTS-135 (dots 1-3-5)
+し U+3057 HIRAGANA LETTER SI | ⠳ | ⠳ U+2833 BRAILLE PATTERN DOTS-1256 (dots 1-2-5-6)
+ア U+30A2 KATAKANA LETTER A | ⠁ | ⠁ U+2801 BRAILLE PATTERN DOTS-1 (dots 1)
+ン U+30F3 KATAKANA LETTER N | ⠴ | ⠴ U+2834 BRAILLE PATTERN DOTS-356 (dots 3-5-6)
+ナ U+30CA KATAKANA LETTER NA | ⠅ | ⠅ U+2805 BRAILLE PATTERN DOTS-13 (dots 1-3)
+で U+3067 HIRAGANA LETTER DE | ⠐⠟ | ⠐ U+2810 BRAILLE PATTERN DOTS-5 (dots 5); ⠟ U+281F BRAILLE PATTERN DOTS-12345 (dots 1-2-3-4-5)
+す U+3059 HIRAGANA LETTER SU | ⠹ | ⠹ U+2839 BRAILLE PATTERN DOTS-1456 (dots 1-4-5-6)
+お U+304A HIRAGANA LETTER O | ⠊ | ⠊ U+280A BRAILLE PATTERN DOTS-24 (dots 2-4)
+ん U+3093 HIRAGANA LETTER N | ⠴ | ⠴ U+2834 BRAILLE PATTERN DOTS-356 (dots 3-5-6)
+が U+304C HIRAGANA LETTER GA | ⠐⠡ | ⠐ U+2810 BRAILLE PATTERN DOTS-5 (dots 5); ⠡ U+2821 BRAILLE PATTERN DOTS-16 (dots 1-6)
+く U+304F HIRAGANA LETTER KU | ⠩ | ⠩ U+2829 BRAILLE PATTERN DOTS-146 (dots 1-4-6)
+か U+304B HIRAGANA LETTER KA | ⠡ | ⠡ U+2821 BRAILLE PATTERN DOTS-16 (dots 1-6)
+に U+306B HIRAGANA LETTER NI | ⠇ | ⠇ U+2807 BRAILLE PATTERN DOTS-123 (dots 1-2-3)
+ほ U+307B HIRAGANA LETTER HO | ⠮ | ⠮ U+282E BRAILLE PATTERN DOTS-2346 (dots 2-3-4-6)
+き U+304D HIRAGANA LETTER KI | ⠣ | ⠣ U+2823 BRAILLE PATTERN DOTS-126 (dots 1-2-6)
+ご U+3054 HIRAGANA LETTER GO | ⠐⠪ | ⠐ U+2810 BRAILLE PATTERN DOTS-5 (dots 5); ⠪ U+282A BRAILLE PATTERN DOTS-246 (dots 2-4-6)
+を U+3092 HIRAGANA LETTER WO | ⠔ | ⠔ U+2814 BRAILLE PATTERN DOTS-35 (dots 3-5)
+べ U+3079 HIRAGANA LETTER BE | ⠐⠯ | ⠐ U+2810 BRAILLE PATTERN DOTS-5 (dots 5); ⠯ U+282F BRAILLE PATTERN DOTS-12346 (dots 1-2-3-4-6)
+う U+3046 HIRAGANA LETTER U | ⠒ | ⠒ U+2812 BRAILLE PATTERN DOTS-25 (dots 2-5)
+て U+3066 HIRAGANA LETTER TE | ⠟ | ⠟ U+281F BRAILLE PATTERN DOTS-12345 (dots 1-2-3-4-5)
+い U+3044 HIRAGANA LETTER I | ⠃ | ⠃ U+2803 BRAILLE PATTERN DOTS-12 (dots 1-2)
+ま U+307E HIRAGANA LETTER MA | ⠵ | ⠵ U+2835 BRAILLE PATTERN DOTS-1356 (dots 1-3-5-6)
+よ U+3088 HIRAGANA LETTER YO | ⠜ | ⠜ U+281C BRAILLE PATTERN DOTS-345 (dots 3-4-5)
+ろ U+308D HIRAGANA LETTER RO | ⠚ | ⠚ U+281A BRAILLE PATTERN DOTS-245 (dots 2-4-5)
+ね U+306D HIRAGANA LETTER NE | ⠏ | ⠏ U+280F BRAILLE PATTERN DOTS-1234 (dots 1-2-3-4)
+な U+306A HIRAGANA LETTER NA | ⠅ | ⠅ U+2805 BRAILLE PATTERN DOTS-13 (dots 1-3)
+え U+3048 HIRAGANA LETTER E | ⠋ | ⠋ U+280B BRAILLE PATTERN DOTS-124 (dots 1-2-4)
+
+Phrases:
+わたし は アンナ です (watashi wa Anna desu) — I am Anna
+⠄⠕⠳⠀⠄⠀⠁⠴⠅⠀⠐⠟⠹
+Note: Foreign names in katakana; in tenji it makes no difference, same cells.
+おんがくか です (ongakuka desu) — I am a musician
+⠊⠴⠐⠡⠩⠡⠀⠐⠟⠹
+にほん が すき です (nihon ga suki desu) — I like Japan
+⠇⠮⠴⠀⠐⠡⠀⠹⠣⠀⠐⠟⠹
+にほんご を べんきょう しています (nihongo o benkyō shite imasu) — I am studying Japanese
+⠇⠮⠴⠐⠪⠀⠔⠀⠐⠯⠴⠈⠪⠒⠀⠳⠟⠃⠵⠹
+Note: を sounds o but stays を (dots 3-5) in tenji: the one exception.
+よろしく おねがいします (yoroshiku onegaishimasu) — Pleased to meet you / please treat me well
+⠜⠚⠳⠩⠀⠊⠏⠐⠡⠃⠳⠵⠹
+おなまえ は なん です か (onamae wa nan desu ka) — What is your name?
+⠊⠅⠵⠋⠀⠄⠀⠅⠴⠀⠐⠟⠹⠀⠡
+
+Exercise: Read and translate:
+⠊⠴⠐⠡⠩⠡⠀⠐⠟⠹
+Answer: ongakuka desu — I am a musician
+
+Lesson 3 — Counting 1 to 10
+
+Digits in tenji: number sign (dots 3-4-5-6) then a=1, b=2 … as internationally. But counting words are words; note 4, 7 and 9 with two readings.
+
+New cells:
+い U+3044 HIRAGANA LETTER I | ⠃ | ⠃ U+2803 BRAILLE PATTERN DOTS-12 (dots 1-2)
+ち U+3061 HIRAGANA LETTER TI | ⠗ | ⠗ U+2817 BRAILLE PATTERN DOTS-1235 (dots 1-2-3-5)
+に U+306B HIRAGANA LETTER NI | ⠇ | ⠇ U+2807 BRAILLE PATTERN DOTS-123 (dots 1-2-3)
+さ U+3055 HIRAGANA LETTER SA | ⠱ | ⠱ U+2831 BRAILLE PATTERN DOTS-156 (dots 1-5-6)
+ん U+3093 HIRAGANA LETTER N | ⠴ | ⠴ U+2834 BRAILLE PATTERN DOTS-356 (dots 3-5-6)
+よ U+3088 HIRAGANA LETTER YO | ⠜ | ⠜ U+281C BRAILLE PATTERN DOTS-345 (dots 3-4-5)
+ご U+3054 HIRAGANA LETTER GO | ⠐⠪ | ⠐ U+2810 BRAILLE PATTERN DOTS-5 (dots 5); ⠪ U+282A BRAILLE PATTERN DOTS-246 (dots 2-4-6)
+ろ U+308D HIRAGANA LETTER RO | ⠚ | ⠚ U+281A BRAILLE PATTERN DOTS-245 (dots 2-4-5)
+く U+304F HIRAGANA LETTER KU | ⠩ | ⠩ U+2829 BRAILLE PATTERN DOTS-146 (dots 1-4-6)
+な U+306A HIRAGANA LETTER NA | ⠅ | ⠅ U+2805 BRAILLE PATTERN DOTS-13 (dots 1-3)
+は U+306F HIRAGANA LETTER HA | ⠥ | ⠥ U+2825 BRAILLE PATTERN DOTS-136 (dots 1-3-6)
+き U+304D HIRAGANA LETTER KI | ⠣ | ⠣ U+2823 BRAILLE PATTERN DOTS-126 (dots 1-2-6)
+う U+3046 HIRAGANA LETTER U | ⠒ | ⠒ U+2812 BRAILLE PATTERN DOTS-25 (dots 2-5)
+じ U+3058 HIRAGANA LETTER ZI | ⠐⠳ | ⠐ U+2810 BRAILLE PATTERN DOTS-5 (dots 5); ⠳ U+2833 BRAILLE PATTERN DOTS-1256 (dots 1-2-5-6)
+
+Phrases:
+いち (ichi) — one (1)
+⠃⠗
+に (ni) — two (2)
+⠇
+さん (san) — three (3)
+⠱⠴
+よん (yon) — four (4), also shi
+⠜⠴
+ご (go) — five (5)
+⠐⠪
+ろく (roku) — six (6)
+⠚⠩
+なな (nana) — seven (7), also shichi
+⠅⠅
+はち (hachi) — eight (8)
+⠥⠗
+きゅう (kyū) — nine (9), also ku
+⠈⠩⠒
+Note: きゅ is き with a yōon prefix (dot 4): one sound, two cells.
+じゅう (jū) — ten (10)
+⠘⠹⠒
+
+Exercise: Which number do you read?
+⠱⠴
+Answer: san — three
+
+Lesson 4 — Music words and a little dialogue
+
+Words for the lesson and the stage. ゆっくり and もういちど are gold in any music lesson.
+
+New cells:
+お U+304A HIRAGANA LETTER O | ⠊ | ⠊ U+280A BRAILLE PATTERN DOTS-24 (dots 2-4)
+ん U+3093 HIRAGANA LETTER N | ⠴ | ⠴ U+2834 BRAILLE PATTERN DOTS-356 (dots 3-5-6)
+が U+304C HIRAGANA LETTER GA | ⠐⠡ | ⠐ U+2810 BRAILLE PATTERN DOTS-5 (dots 5); ⠡ U+2821 BRAILLE PATTERN DOTS-16 (dots 1-6)
+く U+304F HIRAGANA LETTER KU | ⠩ | ⠩ U+2829 BRAILLE PATTERN DOTS-146 (dots 1-4-6)
+う U+3046 HIRAGANA LETTER U | ⠒ | ⠒ U+2812 BRAILLE PATTERN DOTS-25 (dots 2-5)
+た U+305F HIRAGANA LETTER TA | ⠕ | ⠕ U+2815 BRAILLE PATTERN DOTS-135 (dots 1-3-5)
+ピ U+30D4 KATAKANA LETTER PI | ⠠⠧ | ⠠ U+2820 BRAILLE PATTERN DOTS-6 (dots 6); ⠧ U+2827 BRAILLE PATTERN DOTS-1236 (dots 1-2-3-6)
+ア U+30A2 KATAKANA LETTER A | ⠁ | ⠁ U+2801 BRAILLE PATTERN DOTS-1 (dots 1)
+ノ U+30CE KATAKANA LETTER NO | ⠎ | ⠎ U+280E BRAILLE PATTERN DOTS-234 (dots 2-3-4)
+ギ U+30AE KATAKANA LETTER GI | ⠐⠣ | ⠐ U+2810 BRAILLE PATTERN DOTS-5 (dots 5); ⠣ U+2823 BRAILLE PATTERN DOTS-126 (dots 1-2-6)
+タ U+30BF KATAKANA LETTER TA | ⠕ | ⠕ U+2815 BRAILLE PATTERN DOTS-135 (dots 1-3-5)
+ー U+30FC KATAKANA-HIRAGANA PROLONGED SOUND MARK | ⠒ | ⠒ U+2812 BRAILLE PATTERN DOTS-25 (dots 2-5)
+れ U+308C HIRAGANA LETTER RE | ⠛ | ⠛ U+281B BRAILLE PATTERN DOTS-1245 (dots 1-2-4-5)
+し U+3057 HIRAGANA LETTER SI | ⠳ | ⠳ U+2833 BRAILLE PATTERN DOTS-1256 (dots 1-2-5-6)
+ゆ U+3086 HIRAGANA LETTER YU | ⠬ | ⠬ U+282C BRAILLE PATTERN DOTS-346 (dots 3-4-6)
+り U+308A HIRAGANA LETTER RI | ⠓ | ⠓ U+2813 BRAILLE PATTERN DOTS-125 (dots 1-2-5)
+ね U+306D HIRAGANA LETTER NE | ⠏ | ⠏ U+280F BRAILLE PATTERN DOTS-1234 (dots 1-2-3-4)
+い U+3044 HIRAGANA LETTER I | ⠃ | ⠃ U+2803 BRAILLE PATTERN DOTS-12 (dots 1-2)
+ま U+307E HIRAGANA LETTER MA | ⠵ | ⠵ U+2835 BRAILLE PATTERN DOTS-1356 (dots 1-3-5-6)
+す U+3059 HIRAGANA LETTER SU | ⠹ | ⠹ U+2839 BRAILLE PATTERN DOTS-1456 (dots 1-4-5-6)
+も U+3082 HIRAGANA LETTER MO | ⠾ | ⠾ U+283E BRAILLE PATTERN DOTS-23456 (dots 2-3-4-5-6)
+ち U+3061 HIRAGANA LETTER TI | ⠗ | ⠗ U+2817 BRAILLE PATTERN DOTS-1235 (dots 1-2-3-5)
+ど U+3069 HIRAGANA LETTER DO | ⠐⠞ | ⠐ U+2810 BRAILLE PATTERN DOTS-5 (dots 5); ⠞ U+281E BRAILLE PATTERN DOTS-2345 (dots 2-3-4-5)
+き U+304D HIRAGANA LETTER KI | ⠣ | ⠣ U+2823 BRAILLE PATTERN DOTS-126 (dots 1-2-6)
+て U+3066 HIRAGANA LETTER TE | ⠟ | ⠟ U+281F BRAILLE PATTERN DOTS-12345 (dots 1-2-3-4-5)
+だ U+3060 HIRAGANA LETTER DA | ⠐⠕ | ⠐ U+2810 BRAILLE PATTERN DOTS-5 (dots 5); ⠕ U+2815 BRAILLE PATTERN DOTS-135 (dots 1-3-5)
+さ U+3055 HIRAGANA LETTER SA | ⠱ | ⠱ U+2831 BRAILLE PATTERN DOTS-156 (dots 1-5-6)
+に U+306B HIRAGANA LETTER NI | ⠇ | ⠇ U+2807 BRAILLE PATTERN DOTS-123 (dots 1-2-3)
+こ U+3053 HIRAGANA LETTER KO | ⠪ | ⠪ U+282A BRAILLE PATTERN DOTS-246 (dots 2-4-6)
+わ U+308F HIRAGANA LETTER WA | ⠄ | ⠄ U+2804 BRAILLE PATTERN DOTS-3 (dots 3)
+か U+304B HIRAGANA LETTER KA | ⠡ | ⠡ U+2821 BRAILLE PATTERN DOTS-16 (dots 1-6)
+で U+3067 HIRAGANA LETTER DE | ⠐⠟ | ⠐ U+2810 BRAILLE PATTERN DOTS-5 (dots 5); ⠟ U+281F BRAILLE PATTERN DOTS-12345 (dots 1-2-3-4-5)
+は U+306F HIRAGANA LETTER HA | ⠥ | ⠥ U+2825 BRAILLE PATTERN DOTS-136 (dots 1-3-6)
+を U+3092 HIRAGANA LETTER WO | ⠔ | ⠔ U+2814 BRAILLE PATTERN DOTS-35 (dots 3-5)
+ひ U+3072 HIRAGANA LETTER HI | ⠧ | ⠧ U+2827 BRAILLE PATTERN DOTS-1236 (dots 1-2-3-6)
+
+Phrases:
+おんがく (ongaku) — music
+⠊⠴⠐⠡⠩
+うた (uta) — song / singing
+⠒⠕
+ピアノ (piano) — piano
+⠠⠧⠁⠎
+ギター (gitā) — guitar
+⠐⠣⠕⠒
+れんしゅう (renshū) — practice / rehearsal
+⠛⠴⠈⠹⠒
+ゆっくり おねがいします (yukkuri onegaishimasu) — Slowly, please
+⠬⠂⠩⠓⠀⠊⠏⠐⠡⠃⠳⠵⠹
+Note: The small っ doubles the next consonant: yu-kkuri.
+もう いちど おねがいします (mō ichido onegaishimasu) — Once more, please
+⠾⠒⠀⠃⠗⠐⠞⠀⠊⠏⠐⠡⠃⠳⠵⠹
+きいて ください (kiite kudasai) — Please listen
+⠣⠃⠟⠀⠩⠐⠕⠱⠃
+いっしょに うたいましょう (issho ni utaimashō) — Let us sing together
+⠃⠂⠈⠺⠇⠀⠒⠕⠃⠵⠈⠺⠒
+
+Dialogue:
+A: こんにちは。おんがくか です か。 (Konnichiwa. Ongakuka desu ka.) — Hello. Are you a musician?
+⠪⠴⠇⠗⠄⠲⠊⠴⠐⠡⠩⠡⠀⠐⠟⠹⠀⠡⠲
+B: はい、ピアノ を ひきます。 (Hai, piano o hikimasu.) — Yes, I play the piano.
+⠰⠠⠃⠒⠀⠥⠃⠰⠠⠧⠁⠎⠀⠔⠀⠧⠣⠵⠹⠲
+A: ゆっくり ひいて ください。 (Yukkuri hiite kudasai.) — Please play slowly.
+⠰⠠⠁⠒⠀⠬⠂⠩⠓⠀⠧⠃⠟⠀⠩⠐⠕⠱⠃⠲
+B: はい、もう いちど ひきます。 (Hai, mō ichido hikimasu.) — All right, I will play it once more.
+⠰⠠⠃⠒⠀⠥⠃⠰⠾⠒⠀⠃⠗⠐⠞⠀⠧⠣⠵⠹⠲
+
+Exercise: Read and translate:
+⠒⠕
+Answer: uta — song
+
+Going further:
+NHK WORLD-JAPAN — Easy Japanese (48 lessons, free audio + text downloads) — https://nihongo-e-na.com/eng/site/id954.html
+Tatoeba — example sentences (CC BY 2.0 FR, part CC0) — https://tatoeba.org/en/downloads
+Japanese braille — overview of the tenji system (Wikipedia, CC BY-SA) — https://en.wikipedia.org/wiki/Japanese_braille
+
+Generated by HELIPAD from the same tables as the web course. Let your braille take off straight up!

@@ -35,7 +35,10 @@ a CDN. The file itself stays on your device.
   current table as a familiar wrong letter, but the description is
   ordinary text and reads correctly in the reader's own system.
   Static HTML, readable without JavaScript, with a screen reader
-  or braille display.
+  or braille display (JAWS does the work at the computer: table text
+  and aria-labels, no visual-only tooltips). Every chart also
+  downloads as plain text (`.txt`) with the same descriptions, to
+  take on the road or convert to BRF in a familiar system.
   Learning a new language? Start with grade 1 (uncontracted);
   contractions are a later step. The converter has a learning
   preset button (grade 1, short lines).
@@ -48,8 +51,12 @@ a CDN. The file itself stays on your device.
   materials. Plus an optional introduction to kantenji (8-dot kanji
   braille) for readers whose display has 8 dots, with a fake-BRF
   download pair (single-byte ANSI file + `.asc` device table) since
-  plain BRF cannot carry dots 7/8. Course braille is generated from
-  the same tables and checked (`learn/courses/check.mjs`).
+  plain BRF cannot carry dots 7/8. Each course also downloads as a
+  complete book for on-the-road learning (BRF, Unicode braille and
+  plain text; kantenji as fake-BRF pair + Unicode + plain text):
+  contents with page numbers, English explanations in UEB grade 1,
+  native examples, cell descriptions. Course braille is generated
+  from the same tables and checked (`learn/courses/check.mjs`).
 - Mixed documents (`mixed.html`): several languages/systems in one
   document, segments labelled in a plain-text interchange format.
   Three outputs: A computer-style direct 8-dot cells as fake-BRF

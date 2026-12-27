@@ -1,0 +1,241 @@
+Czech in braille
+A braille-first course book from HELIPAD, for learning on the road.
+
+Czech braille is grade 1: one cell per letter, including every háček and čárka. Nothing is lost — č, ř, š, ž, ď, ť, ň, á, é, í, ó, ú, ý, ě and ů each have their own cell. Stress always on the first syllable.
+
+How to use this book: explanations are in English braille (UEB grade 1). Examples are in the braille system you are learning. New cells are described in words, with dot numbers, so nothing depends on seeing the cell.
+
+Contents
+Lesson 1 — Greetings and the háčky ... page 2
+Lesson 2 — Introducing yourself ... page 7
+Lesson 3 — Counting 1 to 10 ... page 11
+Lesson 4 — Music words and a little dialogue ... page 15
+
+Lesson 1 — Greetings and the háčky
+
+Pronunciation: č = ch in church, š = sh, ž = zh (as in measure), c = ts, j = y, ch = throaty h (German ch in Bach), ř = r and zh at once (the famous one; no English equivalent), ď/ť/ň soft, like dy/ty/ny run together. Slavic Cyrillic equivalents: č = ч, š = ш, ž = ж, c = ц, j = й, ch = х. A čárka (á) lengthens a vowel, a háček (č) makes a new consonant, ě sounds ye, ů long oo.
+
+New cells:
+d U+0064 LATIN SMALL LETTER D | ⠙ | ⠙ U+2819 BRAILLE PATTERN DOTS-145 (dots 1-4-5)
+o U+006F LATIN SMALL LETTER O | ⠕ | ⠕ U+2815 BRAILLE PATTERN DOTS-135 (dots 1-3-5)
+b U+0062 LATIN SMALL LETTER B | ⠃ | ⠃ U+2803 BRAILLE PATTERN DOTS-12 (dots 1-2)
+r U+0072 LATIN SMALL LETTER R | ⠗ | ⠗ U+2817 BRAILLE PATTERN DOTS-1235 (dots 1-2-3-5)
+ý U+00FD LATIN SMALL LETTER Y WITH ACUTE | ⠯ | ⠯ U+282F BRAILLE PATTERN DOTS-12346 (dots 1-2-3-4-6)
+e U+0065 LATIN SMALL LETTER E | ⠑ | ⠑ U+2811 BRAILLE PATTERN DOTS-15 (dots 1-5)
+n U+006E LATIN SMALL LETTER N | ⠝ | ⠝ U+281D BRAILLE PATTERN DOTS-1345 (dots 1-3-4-5)
+é U+00E9 LATIN SMALL LETTER E WITH ACUTE | ⠜ | ⠜ U+281C BRAILLE PATTERN DOTS-345 (dots 3-4-5)
+á U+00E1 LATIN SMALL LETTER A WITH ACUTE | ⠡ | ⠡ U+2821 BRAILLE PATTERN DOTS-16 (dots 1-6)
+v U+0076 LATIN SMALL LETTER V | ⠧ | ⠧ U+2827 BRAILLE PATTERN DOTS-1236 (dots 1-2-3-6)
+č U+010D LATIN SMALL LETTER C WITH CARON | ⠩ | ⠩ U+2829 BRAILLE PATTERN DOTS-146 (dots 1-4-6)
+a U+0061 LATIN SMALL LETTER A | ⠁ | ⠁ U+2801 BRAILLE PATTERN DOTS-1 (dots 1)
+h U+0068 LATIN SMALL LETTER H | ⠓ | ⠓ U+2813 BRAILLE PATTERN DOTS-125 (dots 1-2-5)
+j U+006A LATIN SMALL LETTER J | ⠚ | ⠚ U+281A BRAILLE PATTERN DOTS-245 (dots 2-4-5)
+s U+0073 LATIN SMALL LETTER S | ⠎ | ⠎ U+280E BRAILLE PATTERN DOTS-234 (dots 2-3-4)
+l U+006C LATIN SMALL LETTER L | ⠇ | ⠇ U+2807 BRAILLE PATTERN DOTS-123 (dots 1-2-3)
+u U+0075 LATIN SMALL LETTER U | ⠥ | ⠥ U+2825 BRAILLE PATTERN DOTS-136 (dots 1-3-6)
+ě U+011B LATIN SMALL LETTER E WITH CARON | ⠣ | ⠣ U+2823 BRAILLE PATTERN DOTS-126 (dots 1-2-6)
+k U+006B LATIN SMALL LETTER K | ⠅ | ⠅ U+2805 BRAILLE PATTERN DOTS-13 (dots 1-3)
+i U+0069 LATIN SMALL LETTER I | ⠊ | ⠊ U+280A BRAILLE PATTERN DOTS-24 (dots 2-4)
+p U+0070 LATIN SMALL LETTER P | ⠏ | ⠏ U+280F BRAILLE PATTERN DOTS-1234 (dots 1-2-3-4)
+í U+00ED LATIN SMALL LETTER I WITH ACUTE | ⠌ | ⠌ U+280C BRAILLE PATTERN DOTS-34 (dots 3-4)
+m U+006D LATIN SMALL LETTER M | ⠍ | ⠍ U+280D BRAILLE PATTERN DOTS-134 (dots 1-3-4)
+
+Phrases:
+Dobrý den (dobree den) — Good day
+⠠⠙⠕⠃⠗⠯⠀⠙⠑⠝
+Note: ý is long ee; capitals take the capital sign (dot 6) before them.
+Dobré ráno (dobreh rah-no) — Good morning
+⠠⠙⠕⠃⠗⠜⠀⠗⠡⠝⠕
+Dobrý večer (dobree vecher) — Good evening
+⠠⠙⠕⠃⠗⠯⠀⠧⠑⠩⠑⠗
+Ahoj (ahoy) — Hi (informal)
+⠠⠁⠓⠕⠚
+Na shledanou (na-skhle-da-noh) — Goodbye
+⠠⠝⠁⠀⠎⠓⠇⠑⠙⠁⠝⠕⠥
+Děkuji (dye-koo-yi) — Thank you
+⠠⠙⠣⠅⠥⠚⠊
+Note: ě after d sounds ye: soft ďe-, written dě.
+Prosím (pro-seem) — Please / you are welcome
+⠠⠏⠗⠕⠎⠌⠍
+Ano (ano) — Yes
+⠠⠁⠝⠕
+Ne (ne) — No
+⠠⠝⠑
+
+Exercise: Read in braille and say what it means:
+⠠⠙⠣⠅⠥⠚⠊
+Answer: děkuji — thank you
+
+Lesson 2 — Introducing yourself
+
+Jmenuji se … = my name is …; jsem = I am. Note ř in přátelé and long ů in domů.
+
+New cells:
+j U+006A LATIN SMALL LETTER J | ⠚ | ⠚ U+281A BRAILLE PATTERN DOTS-245 (dots 2-4-5)
+m U+006D LATIN SMALL LETTER M | ⠍ | ⠍ U+280D BRAILLE PATTERN DOTS-134 (dots 1-3-4)
+e U+0065 LATIN SMALL LETTER E | ⠑ | ⠑ U+2811 BRAILLE PATTERN DOTS-15 (dots 1-5)
+n U+006E LATIN SMALL LETTER N | ⠝ | ⠝ U+281D BRAILLE PATTERN DOTS-1345 (dots 1-3-4-5)
+u U+0075 LATIN SMALL LETTER U | ⠥ | ⠥ U+2825 BRAILLE PATTERN DOTS-136 (dots 1-3-6)
+i U+0069 LATIN SMALL LETTER I | ⠊ | ⠊ U+280A BRAILLE PATTERN DOTS-24 (dots 2-4)
+s U+0073 LATIN SMALL LETTER S | ⠎ | ⠎ U+280E BRAILLE PATTERN DOTS-234 (dots 2-3-4)
+a U+0061 LATIN SMALL LETTER A | ⠁ | ⠁ U+2801 BRAILLE PATTERN DOTS-1 (dots 1)
+h U+0068 LATIN SMALL LETTER H | ⠓ | ⠓ U+2813 BRAILLE PATTERN DOTS-125 (dots 1-2-5)
+d U+0064 LATIN SMALL LETTER D | ⠙ | ⠙ U+2819 BRAILLE PATTERN DOTS-145 (dots 1-4-5)
+b U+0062 LATIN SMALL LETTER B | ⠃ | ⠃ U+2803 BRAILLE PATTERN DOTS-12 (dots 1-2)
+c U+0063 LATIN SMALL LETTER C | ⠉ | ⠉ U+2809 BRAILLE PATTERN DOTS-14 (dots 1-4)
+l U+006C LATIN SMALL LETTER L | ⠇ | ⠇ U+2807 BRAILLE PATTERN DOTS-123 (dots 1-2-3)
+v U+0076 LATIN SMALL LETTER V | ⠧ | ⠧ U+2827 BRAILLE PATTERN DOTS-1236 (dots 1-2-3-6)
+í U+00ED LATIN SMALL LETTER I WITH ACUTE | ⠌ | ⠌ U+280C BRAILLE PATTERN DOTS-34 (dots 3-4)
+g U+0067 LATIN SMALL LETTER G | ⠛ | ⠛ U+281B BRAILLE PATTERN DOTS-1245 (dots 1-2-4-5)
+k U+006B LATIN SMALL LETTER K | ⠅ | ⠅ U+2805 BRAILLE PATTERN DOTS-13 (dots 1-3)
+y U+0079 LATIN SMALL LETTER Y | ⠽ | ⠽ U+283D BRAILLE PATTERN DOTS-13456 (dots 1-3-4-5-6)
+č U+010D LATIN SMALL LETTER C WITH CARON | ⠩ | ⠩ U+2829 BRAILLE PATTERN DOTS-146 (dots 1-4-6)
+t U+0074 LATIN SMALL LETTER T | ⠞ | ⠞ U+281E BRAILLE PATTERN DOTS-2345 (dots 2-3-4-5)
+ě U+011B LATIN SMALL LETTER E WITH CARON | ⠣ | ⠣ U+2823 BRAILLE PATTERN DOTS-126 (dots 1-2-6)
+š U+0161 LATIN SMALL LETTER S WITH CARON | ⠱ | ⠱ U+2831 BRAILLE PATTERN DOTS-156 (dots 1-5-6)
+
+Phrases:
+Jmenuji se Anna (y-meh-noo-yi se Anna) — My name is Anna
+⠠⠚⠍⠑⠝⠥⠚⠊⠀⠎⠑⠀⠠⠁⠝⠝⠁
+Jsem hudebnice (ysem hoo-deb-nyee-tse) — I am a musician (female)
+⠠⠚⠎⠑⠍⠀⠓⠥⠙⠑⠃⠝⠊⠉⠑
+Mluvím anglicky (mlooveem anglitski) — I speak English
+⠠⠍⠇⠥⠧⠌⠍⠀⠁⠝⠛⠇⠊⠉⠅⠽
+Učím se česky (oo-cheem se cheski) — I am learning Czech
+⠠⠥⠩⠌⠍⠀⠎⠑⠀⠩⠑⠎⠅⠽
+Note: č at the start of česky: dots 1-4-6.
+Těší mě (tye-shee mnye) — Pleased to meet you
+⠠⠞⠣⠱⠌⠀⠍⠣
+Jak se jmenujete? (yak se y-meh-noo-ye-te) — What is your name?
+⠠⠚⠁⠅⠀⠎⠑⠀⠚⠍⠑⠝⠥⠚⠑⠞⠑⠢
+Mluvíte anglicky? (mloo-vee-te anglitski) — Do you speak English?
+⠠⠍⠇⠥⠧⠌⠞⠑⠀⠁⠝⠛⠇⠊⠉⠅⠽⠢
+
+Exercise: Read and translate:
+⠠⠥⠩⠌⠍⠀⠎⠑⠀⠩⠑⠎⠅⠽
+Answer: učím se česky — I am learning Czech
+
+Lesson 3 — Counting 1 to 10
+
+Digits: number sign (dots 3-4-5-6) plus a=1 … j=0. Counting words are ordinary words, with háčky in tři, čtyři and pět.
+
+New cells:
+j U+006A LATIN SMALL LETTER J | ⠚ | ⠚ U+281A BRAILLE PATTERN DOTS-245 (dots 2-4-5)
+e U+0065 LATIN SMALL LETTER E | ⠑ | ⠑ U+2811 BRAILLE PATTERN DOTS-15 (dots 1-5)
+d U+0064 LATIN SMALL LETTER D | ⠙ | ⠙ U+2819 BRAILLE PATTERN DOTS-145 (dots 1-4-5)
+n U+006E LATIN SMALL LETTER N | ⠝ | ⠝ U+281D BRAILLE PATTERN DOTS-1345 (dots 1-3-4-5)
+a U+0061 LATIN SMALL LETTER A | ⠁ | ⠁ U+2801 BRAILLE PATTERN DOTS-1 (dots 1)
+v U+0076 LATIN SMALL LETTER V | ⠧ | ⠧ U+2827 BRAILLE PATTERN DOTS-1236 (dots 1-2-3-6)
+t U+0074 LATIN SMALL LETTER T | ⠞ | ⠞ U+281E BRAILLE PATTERN DOTS-2345 (dots 2-3-4-5)
+ř U+0159 LATIN SMALL LETTER R WITH CARON | ⠺ | ⠺ U+283A BRAILLE PATTERN DOTS-2456 (dots 2-4-5-6)
+i U+0069 LATIN SMALL LETTER I | ⠊ | ⠊ U+280A BRAILLE PATTERN DOTS-24 (dots 2-4)
+č U+010D LATIN SMALL LETTER C WITH CARON | ⠩ | ⠩ U+2829 BRAILLE PATTERN DOTS-146 (dots 1-4-6)
+y U+0079 LATIN SMALL LETTER Y | ⠽ | ⠽ U+283D BRAILLE PATTERN DOTS-13456 (dots 1-3-4-5-6)
+p U+0070 LATIN SMALL LETTER P | ⠏ | ⠏ U+280F BRAILLE PATTERN DOTS-1234 (dots 1-2-3-4)
+ě U+011B LATIN SMALL LETTER E WITH CARON | ⠣ | ⠣ U+2823 BRAILLE PATTERN DOTS-126 (dots 1-2-6)
+š U+0161 LATIN SMALL LETTER S WITH CARON | ⠱ | ⠱ U+2831 BRAILLE PATTERN DOTS-156 (dots 1-5-6)
+s U+0073 LATIN SMALL LETTER S | ⠎ | ⠎ U+280E BRAILLE PATTERN DOTS-234 (dots 2-3-4)
+m U+006D LATIN SMALL LETTER M | ⠍ | ⠍ U+280D BRAILLE PATTERN DOTS-134 (dots 1-3-4)
+o U+006F LATIN SMALL LETTER O | ⠕ | ⠕ U+2815 BRAILLE PATTERN DOTS-135 (dots 1-3-5)
+
+Phrases:
+jedna (jedna) — one (1)
+⠚⠑⠙⠝⠁
+dva (dva) — two (2)
+⠙⠧⠁
+tři (tr-zhi) — three (3)
+⠞⠺⠊
+Note: ř at its finest: dots 2-4-5-6.
+čtyři (chtir-zhi) — four (4)
+⠩⠞⠽⠺⠊
+pět (pyet) — five (5)
+⠏⠣⠞
+šest (shest) — six (6)
+⠱⠑⠎⠞
+sedm (sedm) — seven (7)
+⠎⠑⠙⠍
+osm (osm) — eight (8)
+⠕⠎⠍
+devět (devyet) — nine (9)
+⠙⠑⠧⠣⠞
+deset (deset) — ten (10)
+⠙⠑⠎⠑⠞
+
+Exercise: Which number do you read?
+⠞⠺⠊
+Answer: tři — three
+
+Lesson 4 — Music words and a little dialogue
+
+Hudba is music, píseň is song. Pomalu, prosím and ještě jednou save every lesson.
+
+New cells:
+h U+0068 LATIN SMALL LETTER H | ⠓ | ⠓ U+2813 BRAILLE PATTERN DOTS-125 (dots 1-2-5)
+u U+0075 LATIN SMALL LETTER U | ⠥ | ⠥ U+2825 BRAILLE PATTERN DOTS-136 (dots 1-3-6)
+d U+0064 LATIN SMALL LETTER D | ⠙ | ⠙ U+2819 BRAILLE PATTERN DOTS-145 (dots 1-4-5)
+b U+0062 LATIN SMALL LETTER B | ⠃ | ⠃ U+2803 BRAILLE PATTERN DOTS-12 (dots 1-2)
+a U+0061 LATIN SMALL LETTER A | ⠁ | ⠁ U+2801 BRAILLE PATTERN DOTS-1 (dots 1)
+p U+0070 LATIN SMALL LETTER P | ⠏ | ⠏ U+280F BRAILLE PATTERN DOTS-1234 (dots 1-2-3-4)
+í U+00ED LATIN SMALL LETTER I WITH ACUTE | ⠌ | ⠌ U+280C BRAILLE PATTERN DOTS-34 (dots 3-4)
+s U+0073 LATIN SMALL LETTER S | ⠎ | ⠎ U+280E BRAILLE PATTERN DOTS-234 (dots 2-3-4)
+e U+0065 LATIN SMALL LETTER E | ⠑ | ⠑ U+2811 BRAILLE PATTERN DOTS-15 (dots 1-5)
+ň U+0148 LATIN SMALL LETTER N WITH CARON | ⠫ | ⠫ U+282B BRAILLE PATTERN DOTS-1246 (dots 1-2-4-6)
+k U+006B LATIN SMALL LETTER K | ⠅ | ⠅ U+2805 BRAILLE PATTERN DOTS-13 (dots 1-3)
+l U+006C LATIN SMALL LETTER L | ⠇ | ⠇ U+2807 BRAILLE PATTERN DOTS-123 (dots 1-2-3)
+v U+0076 LATIN SMALL LETTER V | ⠧ | ⠧ U+2827 BRAILLE PATTERN DOTS-1236 (dots 1-2-3-6)
+r U+0072 LATIN SMALL LETTER R | ⠗ | ⠗ U+2817 BRAILLE PATTERN DOTS-1235 (dots 1-2-3-5)
+y U+0079 LATIN SMALL LETTER Y | ⠽ | ⠽ U+283D BRAILLE PATTERN DOTS-13456 (dots 1-3-4-5-6)
+t U+0074 LATIN SMALL LETTER T | ⠞ | ⠞ U+281E BRAILLE PATTERN DOTS-2345 (dots 2-3-4-5)
+c U+0063 LATIN SMALL LETTER C | ⠉ | ⠉ U+2809 BRAILLE PATTERN DOTS-14 (dots 1-4)
+i U+0069 LATIN SMALL LETTER I | ⠊ | ⠊ U+280A BRAILLE PATTERN DOTS-24 (dots 2-4)
+č U+010D LATIN SMALL LETTER C WITH CARON | ⠩ | ⠩ U+2829 BRAILLE PATTERN DOTS-146 (dots 1-4-6)
+m U+006D LATIN SMALL LETTER M | ⠍ | ⠍ U+280D BRAILLE PATTERN DOTS-134 (dots 1-3-4)
+o U+006F LATIN SMALL LETTER O | ⠕ | ⠕ U+2815 BRAILLE PATTERN DOTS-135 (dots 1-3-5)
+j U+006A LATIN SMALL LETTER J | ⠚ | ⠚ U+281A BRAILLE PATTERN DOTS-245 (dots 2-4-5)
+š U+0161 LATIN SMALL LETTER S WITH CARON | ⠱ | ⠱ U+2831 BRAILLE PATTERN DOTS-156 (dots 1-5-6)
+ě U+011B LATIN SMALL LETTER E WITH CARON | ⠣ | ⠣ U+2823 BRAILLE PATTERN DOTS-126 (dots 1-2-6)
+n U+006E LATIN SMALL LETTER N | ⠝ | ⠝ U+281D BRAILLE PATTERN DOTS-1345 (dots 1-3-4-5)
+z U+007A LATIN SMALL LETTER Z | ⠵ | ⠵ U+2835 BRAILLE PATTERN DOTS-1356 (dots 1-3-5-6)
+ý U+00FD LATIN SMALL LETTER Y WITH ACUTE | ⠯ | ⠯ U+282F BRAILLE PATTERN DOTS-12346 (dots 1-2-3-4-6)
+ř U+0159 LATIN SMALL LETTER R WITH CARON | ⠺ | ⠺ U+283A BRAILLE PATTERN DOTS-2456 (dots 2-4-5-6)
+
+Phrases:
+hudba (hoodba) — music
+⠓⠥⠙⠃⠁
+píseň (pee-seny) — song
+⠏⠌⠎⠑⠫
+Note: ň at the end: soft, dots 1-2-4-6.
+klavír (kla-veer) — piano
+⠅⠇⠁⠧⠌⠗
+kytara (ki-ta-ra) — guitar
+⠅⠽⠞⠁⠗⠁
+cvičím (tsvi-cheem) — I practise
+⠉⠧⠊⠩⠌⠍
+Pomalu, prosím (pomalu pro-seem) — Slowly, please
+⠠⠏⠕⠍⠁⠇⠥⠂⠀⠏⠗⠕⠎⠌⠍
+Ještě jednou, prosím (yeshtye yed-noh pro-seem) — Once more, please
+⠠⠚⠑⠱⠞⠣⠀⠚⠑⠙⠝⠕⠥⠂⠀⠏⠗⠕⠎⠌⠍
+Poslouchejte, prosím (pos-loo-khey-te pro-seem) — Please listen
+⠠⠏⠕⠎⠇⠕⠥⠉⠓⠑⠚⠞⠑⠂⠀⠏⠗⠕⠎⠌⠍
+Zpívejme spolu (zpee-vey-me spolu) — Let us sing together
+⠠⠵⠏⠌⠧⠑⠚⠍⠑⠀⠎⠏⠕⠇⠥
+
+Dialogue:
+A: Dobrý den. Jste hudebnice? (Dobree den. Yste hoo-deb-nyee-tse?) — Good day. Are you a musician?
+⠠⠁⠒⠀⠠⠙⠕⠃⠗⠯⠀⠙⠑⠝⠄⠀⠠⠚⠎⠞⠑⠀⠓⠥⠙⠑⠃⠝⠊⠉⠑⠢
+B: Ano, hraji na klavír. (Ano, hra-yi na kla-veer.) — Yes, I play the piano.
+⠠⠃⠒⠀⠠⠁⠝⠕⠂⠀⠓⠗⠁⠚⠊⠀⠝⠁⠀⠅⠇⠁⠧⠌⠗⠄
+A: Hrajte pomalu, prosím. (Hray-te pomalu, pro-seem.) — Play slowly, please.
+⠠⠁⠒⠀⠠⠓⠗⠁⠚⠞⠑⠀⠏⠕⠍⠁⠇⠥⠂⠀⠏⠗⠕⠎⠌⠍⠄
+B: Dobře, ještě jednou. (Dobrzhe, yeshtye yed-noh.) — All right, once more.
+⠠⠃⠒⠀⠠⠙⠕⠃⠺⠑⠂⠀⠚⠑⠱⠞⠣⠀⠚⠑⠙⠝⠕⠥⠄
+
+Exercise: Read and translate:
+⠏⠌⠎⠑⠫
+Answer: píseň — song
+
+Going further:
+Mluvte česky / Czech Online (Masaryk University, free, 114 lessons A1–A2+) — https://www.czechonline.org/en/
+Tatoeba — example sentences (CC BY 2.0 FR, part CC0) — https://tatoeba.org/en/downloads
+
+Generated by HELIPAD from the same tables as the web course. Let your braille take off straight up!

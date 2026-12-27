@@ -4,7 +4,11 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { COURSES, KANTENJI } from './data/courses.mjs';
-import { brailleFor, cellFor, lessonChars, esc, dotsText, printDescription, formatBrf, formatUnicode } from './lib.mjs';
+import { brailleFor, cellFor, lessonChars, esc, dotsText, printDescription, enBraille, formatBrf, formatUnicode } from './lib.mjs';
+import { buildCourseBook, composeKantenjiBook, paginateBook } from './book.mjs';
+
+const bookDeps = { brailleFor, cellFor, lessonChars, enBraille, dotsText, printDescription };
+const kb = (text) => Math.max(1, Math.round(Buffer.byteLength(text) / 1024)) + ' KB';
 import { tableMasks, assignBytes, ascTable, encodeUnicode8 } from '../../assets/js/unicode8.mjs';
 
 const here = path.dirname(fileURLToPath(import.meta.url));
@@ -41,9 +45,24 @@ ${audio}${note}</li>`;
 
 for (const course of COURSES) {
   const brfLines = []; const txtLines = [];
+  // Complete course book for on-the-road learning (no JAWS out there:
+  // headings, contents with page numbers, English explanations,
+  // native examples, cell descriptions — all in the file).
+  const book = await buildCourseBook(course, bookDeps);
+  if (book.lostDots78) throw new Error(
+    `${course.id} book: BRF would lose ${book.lostDots78} dot-7/8 cells`);
+  const bookPlain = book.plain.join('\n') + '\n';
+  fs.writeFileSync(path.join(here, 'downloads', `${course.id}-book.brf`), book.brfText);
+  fs.writeFileSync(path.join(here, 'downloads', `${course.id}-book-unicode.txt`), book.text);
+  fs.writeFileSync(path.join(here, 'downloads', `${course.id}-book.txt`), bookPlain);
   let body = `<h1>${esc(course.titleEn)}</h1>
 <p>${esc(course.blurbEn)}</p>
-<p>Download the whole course: <a href="downloads/${course.id}.brf" download>BRF (40 cells)</a> ·
+<p>Take the whole course on the road as a book (all lessons, contents
+with page numbers, English explanations, examples):
+<a href="downloads/${course.id}-book.brf" download>BRF book (${kb(book.brfText)}, 40 cells, ${book.pages.length} pages)</a> ·
+<a href="downloads/${course.id}-book-unicode.txt" download>Unicode braille book (${kb(book.text)})</a> ·
+<a href="downloads/${course.id}-book.txt" download>plain-text book (${kb(bookPlain)})</a>.
+Phrases only: <a href="downloads/${course.id}.brf" download>BRF (40 cells)</a> ·
 <a href="downloads/${course.id}.txt" download>Unicode braille text</a></p>
 <nav aria-label="Lessons"><ol>${course.lessons.map((l) =>
     `<li><a href="#${l.id}">${esc(l.titleEn)}</a></li>`).join('')}</ol></nav>`;
@@ -106,7 +125,7 @@ for (const course of COURSES) {
   fs.writeFileSync(path.join(here, 'downloads', `${course.id}.brf`), brf.text);
   fs.writeFileSync(path.join(here, 'downloads', `${course.id}.txt`),
     txtLines.join('\n') + '\n\n' + formatUnicode(brfLines.join('\n')).text);
-  console.log(`${course.id}.html + downloads/${course.id}.{brf,txt}`);
+  console.log(`${course.id}.html + downloads/${course.id}.{brf,txt} + book (${book.pages.length} pages)`);
 }
 
 
@@ -125,6 +144,24 @@ for (const course of COURSES) {
     exampleBraille.push(braille);
     rows += `<tr><th scope="row" lang="ja">${[...ex.print].map((c) => esc(printDescription(c))).join('; ')}</th><td>${esc(ex.reading)}</td><td>${esc(ex.en)}</td><td class="braille" data-braille="${esc(braille)}" data-print="${esc(ex.print)}"><span role="img" aria-label="Kantenji for ${esc(ex.reading)} (${esc(ex.en)}): ${esc(dotsText(braille))}">${esc(braille)}</span><br>${esc(dotsText(braille))}</td><td>${ex.noteEn ? esc(ex.noteEn) : ''}</td></tr>\n`;
   }
+  const kBook = await composeKantenjiBook(KANTENJI, bookDeps);
+  const kPaginated = paginateBook(kBook.braille);
+  const kPlain = kBook.plain.join('\n') + '\n';
+  fs.writeFileSync(path.join(here, 'downloads', 'ja-kantenji-book.txt'), kPlain);
+  fs.writeFileSync(path.join(here, 'downloads', 'ja-kantenji-book-unicode.txt'), kPaginated.text);
+  // Fake-BRF book: same paginated cells, one byte per cell. The
+  // kantenji table alone cannot carry the English explanation cells,
+  // so the book gets a per-document .asc table from the patterns it
+  // actually uses (the mixed-document trick).
+  const kMasks = new Set();
+  for (const line of kPaginated.pages.flat())
+    for (const cell of line) kMasks.add(cell.codePointAt(0) - 0x2800);
+  const kBookAssignment = assignBytes(kMasks);
+  fs.writeFileSync(path.join(here, 'downloads', 'ja-kantenji-book.asc'),
+    ascTable(kBookAssignment.byteForMask));
+  const kAnsi = encodeUnicode8(kPaginated.pages.flat().join('\n'),
+    kBookAssignment.byteForMask, { width: 40, linesPerPage: 25 });
+  fs.writeFileSync(path.join(here, 'downloads', 'ja-kantenji-book.ansi'), kAnsi);
   const body = `<h1>Dare to try? Kantenji — kanji in braille</h1>
 <p>This is an invitation, not a curriculum. Tenji — the kana braille
 from the Japanese course — stays fully supported and is enough to read and
@@ -167,6 +204,13 @@ way you load your other tables.</li>
 per cell, 40 cells per line, just like BRF. With the table above active,
 your helicopter reads this as kantenji, all eight dots.</li>
 </ol>
+<p>Take it on the road as a book (explanations, examples and cell
+descriptions, ${kPaginated.pages.length} pages):
+<a href="downloads/ja-kantenji-book.ansi" download>fake-BRF book (${kb(kAnsi)})</a>
+with its own <a href="downloads/ja-kantenji-book.asc" download>.asc table</a> ·
+<a href="downloads/ja-kantenji-book-unicode.txt" download>Unicode braille book (${kb(kPaginated.text)})</a> ·
+<a href="downloads/ja-kantenji-book.txt" download>plain-text book (${kb(kPlain)})</a>.
+Plain BRF cannot carry kantenji, so there is no .brf book.</p>
 <p>Honestly: this pair has not yet been tested on a real display. If cells
 go missing or look odd, tell us — then we know which characters your
 device eats along the way and we adjust the table. The Unicode braille on

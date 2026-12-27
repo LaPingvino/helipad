@@ -7,7 +7,10 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { COURSES, KANTENJI } from './data/courses.mjs';
-import { brailleFor, formatBrf } from './lib.mjs';
+import { brailleFor, cellFor, lessonChars, enBraille, dotsText,
+  printDescription, formatBrf } from './lib.mjs';
+import { buildCourseBook, composeKantenjiBook, paginateBook }
+  from './book.mjs';
 import { tableMasks, assignBytes, ascTable, parseAsc, encodeUnicode8,
   dotsOfMask, EXCLUDED_BYTES } from '../../assets/js/unicode8.mjs';
 
@@ -105,6 +108,58 @@ for (const course of COURSES) {
     if ([...line].length > 40) failures.push('ansi: line over 40 cells');
   console.log(`unicode8: ${byteForMask.size} patterns, ${spareBytes.length} spare bytes, ` +
     `${unused.length} unrepresentable (flagged)`);
+}
+
+// Course books: regenerated from course data must match downloads
+// byte for byte; BRF strict Braille ASCII, paginated, page numbers.
+{
+  const deps = { brailleFor, cellFor, lessonChars, enBraille, dotsText,
+    printDescription };
+  for (const course of COURSES) {
+    const book = await buildCourseBook(course, deps);
+    const files = {
+      [`${course.id}-book.brf`]: book.brfText,
+      [`${course.id}-book-unicode.txt`]: book.text,
+      [`${course.id}-book.txt`]: book.plain.join('\n') + '\n',
+    };
+    for (const [name, expected] of Object.entries(files)) {
+      checked++;
+      const actual = fs.readFileSync(path.join(here, 'downloads', name), 'utf8');
+      if (actual !== expected) failures.push(`${name}: differs from regenerated book`);
+    }
+    checked++;
+    if (book.lostDots78) failures.push(`${course.id} book: ${book.lostDots78} dot-7/8 cells`);
+    if (!/^[\x20-\x7e\r\n\f]*$/.test(book.brfText))
+      failures.push(`${course.id} book BRF: non-Braille-ASCII bytes`);
+    for (const line of book.brfText.split('\r\n'))
+      if (line.replace('\f', '').length > 40)
+        failures.push(`${course.id} book BRF: line over 40 cells`);
+    if (!book.brfText.includes('\f'))
+      failures.push(`${course.id} book BRF: no page breaks`);
+    if (book.tocPages.some((pg) => pg < 1 || pg > book.pages.length))
+      failures.push(`${course.id} book: contents page out of range`);
+  }
+  // Kantenji book: unicode + plain + fake-BRF pair round-trip.
+  const kBook = await composeKantenjiBook(KANTENJI, deps);
+  const kPag = paginateBook(kBook.braille);
+  checked++;
+  if (fs.readFileSync(path.join(here, 'downloads/ja-kantenji-book-unicode.txt'), 'utf8') !== kPag.text)
+    failures.push('ja-kantenji-book-unicode.txt: differs from regenerated');
+  if (fs.readFileSync(path.join(here, 'downloads/ja-kantenji-book.txt'), 'utf8') !== kBook.plain.join('\n') + '\n')
+    failures.push('ja-kantenji-book.txt: differs from regenerated');
+  const kMasks = new Set();
+  for (const line of kPag.pages.flat())
+    for (const cell of line) kMasks.add(cell.codePointAt(0) - 0x2800);
+  const kAssign = assignBytes(kMasks);
+  const kAsc = fs.readFileSync(path.join(here, 'downloads/ja-kantenji-book.asc'), 'utf8');
+  if (kAsc !== ascTable(kAssign.byteForMask))
+    failures.push('ja-kantenji-book.asc: differs from regenerated table');
+  const kAnsi = fs.readFileSync(path.join(here, 'downloads/ja-kantenji-book.ansi'));
+  const expectedAnsi = encodeUnicode8(kPag.pages.flat().join('\n'),
+    kAssign.byteForMask, { width: 40, linesPerPage: 25 });
+  checked++;
+  if (!kAnsi.equals(Buffer.from(expectedAnsi, 'latin1')))
+    failures.push('ja-kantenji-book.ansi: differs from regenerated fake-BRF');
 }
 
 if (process.argv.includes('--self-test')) {

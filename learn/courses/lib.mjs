@@ -26,6 +26,9 @@ export const UNICODE_NAMES = JSON.parse(fs.readFileSync(
 export const printDescription = (ch) => describePrintChar(ch, UNICODE_NAMES);
 export const cellDescriptions = (braille) => describeCells(braille, UNICODE_NAMES);
 
+// English explanations for course books: en UEB grade 1.
+export const enBraille = (text) => translate('en-ueb-g1.ctb', text);
+
 export async function brailleFor(course, phrase) {
   const input = phrase.brailleInput || phrase.print;
   if (course.engine === 'tenji') {

@@ -1,0 +1,14 @@
+Taiwanese bopomofo braille
+language cmn · type: literary · liblouis table zh-tw.ctb
+
+Character chart with Unicode descriptions. An unfamiliar cell
+renders through your current table as a familiar wrong letter;
+these descriptions are ordinary text and read correctly in your
+own system. Convert this file to BRF in a system you already
+read to take it on the road.
+
+Sample:  123
+Sample braille: 
+
+
+Generated from the liblouis tables (LGPL-2.1) by HELIPAD.

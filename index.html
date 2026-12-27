@@ -19,7 +19,26 @@
 </header>
 
 <main>
-<form id="converter">
+<section aria-labelledby="start-h">
+  <h2 id="start-h">Start here</h2>
+  <ol>
+    <li><strong>Paste your text</strong> in the text box below, or
+    <strong>open a file</strong> (.txt, .docx, .epub, .pdf, a photo
+    or scan for OCR, and more).</li>
+    <li><strong>Choose the language / braille system.</strong>
+    Favorites are listed first; Czech is chosen for you to start.
+    Grade 1 (uncontracted) is clearest while learning.</li>
+    <li><strong>Download .brf</strong> and put it on your braille
+    reader. That is all — the settings below already have sensible
+    defaults (40 cells per line, 25 lines per page).</li>
+  </ol>
+  <p>Learning a language in braille? The
+  <a href="learn/courses/index.html">language courses</a> have
+  downloadable course books (BRF and text) to take on the road, and
+  every <a href="learn/index.html">system chart</a> can be downloaded
+  as plain text with Unicode descriptions of every cell.</p>
+</section>
+<form id="converter" aria-label="Text to braille converter">
   <div>
     <label for="system">Language / braille system</label>
     <input type="search" id="system-search"
