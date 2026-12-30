@@ -1,4 +1,6 @@
-// Dot-7 diagnostic kit: BRF.asc loaded (or not?) and dot 7 still
+// Dot-7 diagnostic kit (fallback): first fix is the device's
+// 6-dot braille option, turned on. Only if there is no such
+// option, or dot 7 stays: BRF.asc loaded (or not?) and dot 7 still
 // on every letter. Three variants, try in order, report which one
 // removes dot 7 — each isolates one hypothesis:
 //   A brf-test.txt + brf-test.asc
@@ -48,7 +50,12 @@ export async function buildDot7Test() {
   const sample = brfLines.join('\r\n') + '\r\n\f';
   const lowerSample = sample.replace(/[A-Z]/g, (c) => c.toLowerCase());
   const checklist = [
-    'Dot 7 on every letter? Three tests, in order.',
+    'Dot 7 on every letter? First check the device settings',
+    'for a 6-dot braille option and turn it on, then reopen',
+    'the book. On an 8-dot display this is the usual fix.',
+    'If dot 7 is gone, you are done — no tests needed.',
+    '',
+    'No 6-dot option, or dot 7 stays? Three tests, in order.',
     '',
     'Every sample should read exactly:',
     ...SAMPLE_LINES.map((l) => '  ' + l),

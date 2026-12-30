@@ -25,17 +25,21 @@ generic version.</p>
 
 <section>
 <h2>Troubleshooting: dot 7 on every letter</h2>
-<p><strong>Every letter has dot 7, as if capitals?</strong> The
-device is reading the BRF as computer-braille text (uppercase
-Braille-ASCII bytes = capitals with dot 7). Switch the device table
-to US/BRF mode (the setting that worked before), or turn on the
-dot-7 filter if offered; then reopen the file. Or download
+<p><strong>Every letter has dot 7, as if capitals?</strong>
+First check your device settings for a <strong>6-dot braille
+option</strong> and turn it on, then reopen the file — on an 8-dot
+display this is the usual fix, and it makes BRF books read exactly
+as prepared. If that removes dot 7, you are done; no test files
+needed. No such option, or dot 7 stays? The device is reading the
+BRF as computer-braille text (uppercase Braille-ASCII bytes =
+capitals with dot 7): switch the device table to US/BRF mode, or
+turn on the dot-7 filter if offered, then reopen the file. Or download
 <a href="../../BRF.asc" download>BRF.asc</a>: add it as a
 codepage on the device, then select it as the active table
 (adding alone does nothing), and only then open the .brf book in
 ANSI/codepage mode. If the
 device insists on .txt, rename a copy of the book to .txt.</p>
-<p><strong>Still dot 7, even with BRF.asc?</strong> Three small
+<p><strong>Still dot 7 — no 6-dot option, and BRF.asc did not fix it?</strong> Three small
 tests, in order — each isolates one possible cause. Every sample
 should read exactly: “dot seven test / row 1 hello world / row 2
 capital A / row 3 numbers 123 / row 4 a, b. c; d: / no dot seven
@@ -205,7 +209,7 @@ is submitted — this page only builds the text for you.</p>
 <label>notes <input name="n6" type="text"></label></p>
 <p><label>7 Unicode braille: <select name="t7"><option value="">not tried</option><option>works</option><option>partly</option><option>no</option></select></label>
 <label>notes <input name="n7" type="text"></label></p>
-<p><label>8 Dot-7 tests A/B/C: <select name="t8"><option value="">not tried</option><option>A works</option><option>B works</option><option>C works</option><option>none removes dot 7</option></select></label>
+<p><label>8 Dot-7 tests A/B/C: <select name="t8"><option value="">not tried</option><option>6-dot option works</option><option>A works</option><option>B works</option><option>C works</option><option>none removes dot 7</option></select></label>
 <label>notes <input name="n8" type="text"></label></p>
 <p><label for="feedback-text">Your feedback text:</label><br>
 <textarea id="feedback-text" rows="10" cols="60" readonly></textarea></p>

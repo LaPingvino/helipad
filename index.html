@@ -33,11 +33,14 @@
     reader. That is all — the settings below already have sensible
     defaults (40 cells per line, 25 lines per page).</li>
   </ol>
-  <p><strong>Every letter has dot 7, as if capitals?</strong> The
-device is reading the BRF as computer-braille text (uppercase
-Braille-ASCII bytes = capitals with dot 7). Switch the device table
-to US/BRF mode (the setting that worked before), or turn on the
-dot-7 filter if offered; then reopen the file. Or download
+  <p><strong>Every letter has dot 7, as if capitals?</strong>
+First check your device settings for a <strong>6-dot braille
+option</strong> and turn it on, then reopen the file — on an 8-dot
+display this is the usual fix, and it makes BRF books read exactly
+as prepared. No such option, or dot 7 stays? The device is reading
+the BRF as computer-braille text (uppercase Braille-ASCII bytes =
+capitals with dot 7): switch the device table to US/BRF mode, or
+turn on the dot-7 filter if offered, then reopen the file. Or download
 <a href="BRF.asc" download>BRF.asc</a>: add it as a codepage
 on the device, then select it as the active table (adding alone
 does nothing), and only then open the .brf book in ANSI/codepage

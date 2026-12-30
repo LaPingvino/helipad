@@ -1,4 +1,9 @@
-Dot 7 on every letter? Three tests, in order.
+Dot 7 on every letter? First check the device settings
+for a 6-dot braille option and turn it on, then reopen
+the book. On an 8-dot display this is the usual fix.
+If dot 7 is gone, you are done — no tests needed.
+
+No 6-dot option, or dot 7 stays? Three tests, in order.
 
 Every sample should read exactly:
   dot seven test
