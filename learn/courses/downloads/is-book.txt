@@ -13,28 +13,28 @@
 =EN= page 20: Unit 01 04 Ætla 1
 =EN= page 24: Unit 01 05 Greetings
 =EN= page 29: Unit 02 01 Ætla 2
-=EN= page 33: Unit 02 02 Yes
-=EN= page 37: Unit 02 03 Vita
-=EN= page 39: Unit 02 04 Kunna
+=EN= page 32: Unit 02 02 Yes
+=EN= page 36: Unit 02 03 Vita
+=EN= page 38: Unit 02 04 Kunna
 =EN= page 39: Unit 02 05 Hérna
 =EN= page 41: Unit 02 06 Búa
 =EN= page 42: Unit 03 01 Ordering food
-=EN= page 47: Unit 03 02 Difficult
-=EN= page 48: Unit 03 03 Langar
-=EN= page 50: Unit 03 04 Why?
-=EN= page 51: Unit 04 01 Introduction kona
-=EN= page 55: Unit 04 02 To own
-=EN= page 57: Unit 04 03 Future
-=EN= page 58: Unit 04 04 In an hour
-=EN= page 60: Unit 04 05 Mig
-=EN= page 61: Unit 05 01 The
-=EN= page 64: Unit 05 02 My 1
-=EN= page 64: Unit 05 03 My 2
-=EN= page 66: Unit 05 04 Was
-=EN= page 66: Unit 06 01 The neuter
-=EN= page 67: Unit 06 02 The feminine
-=EN= page 68: Unit 06 03 My feminine neuter
-=EN= page 70: Unit 07 01 Second case of the definite article
+=EN= page 46: Unit 03 02 Difficult
+=EN= page 47: Unit 03 03 Langar
+=EN= page 49: Unit 03 04 Why?
+=EN= page 50: Unit 04 01 Introduction kona
+=EN= page 54: Unit 04 02 To own
+=EN= page 56: Unit 04 03 Future
+=EN= page 57: Unit 04 04 In an hour
+=EN= page 59: Unit 04 05 Mig
+=EN= page 60: Unit 05 01 The
+=EN= page 63: Unit 05 02 My 1
+=EN= page 63: Unit 05 03 My 2
+=EN= page 65: Unit 05 04 Was
+=EN= page 65: Unit 06 01 The neuter
+=EN= page 66: Unit 06 02 The feminine
+=EN= page 67: Unit 06 03 My feminine neuter
+=EN= page 69: Unit 07 01 Second case of the definite article
 
 
 =EN= Unit 01 01 How are you

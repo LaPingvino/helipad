@@ -14,7 +14,7 @@ import { fileURLToPath } from 'node:url';
 import { translate } from '../assets/js/liblouis-wrapper.js';
 import { markerForBrf } from '../assets/js/mixed.mjs';
 import { detectLatin } from '../assets/js/autosplit.mjs';
-import { paginateBook, sanitizeForEn } from '../learn/courses/book.mjs';
+import { paginateBook, sanitizeForEn, normalizePunctuation } from '../learn/courses/book.mjs';
 import { printDescription } from '../learn/courses/lib.mjs';
 import { wrapBraille } from '../assets/js/braille-cells.js';
 
@@ -241,6 +241,7 @@ async function compose(book, pages, tocPages = []) {
   const plainMark = { [book.lang]: `=${book.lang.toUpperCase()}=`,
     [book.medium]: `=${book.medium.toUpperCase()}=` };
   const sanitize = (code, text) => {
+    text = normalizePunctuation(text);
     // Greek question mark (;) maps to a dot-7 cell in el.ctb;
     // the 6-dot book uses the question-mark cell instead.
     if (code === 'el') text = text.replace(/[;\u037e]/g, '?');
@@ -340,6 +341,8 @@ function checkBook(book) {
   for (const needle of [book.title, 'Preface', 'Contents',
     `=${book.lang.toUpperCase()}=`, `=${book.medium.toUpperCase()}=`])
     if (!txt.includes(needle)) failures.push(`plain missing ${needle}`);
+  if (/EM DASH|EN DASH|\[em dash\]|\[en dash\]|\.<[A-Z ]*DASH\.>/.test(brf + uni + txt))
+    failures.push('dash placeholder literal survives');
   if (!uni.includes('⠿')) failures.push('no switch marker cells');
   console.log(`${book.file} check: ${pages} BRF pages, ${brf.length} bytes`);
   if (failures.length) throw new Error(book.id + ': ' + failures.join('; '));

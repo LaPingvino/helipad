@@ -10,22 +10,22 @@
 =EN= page 3: Introduction
 =EN= page 6: 1
 =EN= page 14: 2
-=EN= page 21: 3
+=EN= page 20: 3
 =EN= page 25: 4
-=EN= page 31: 5
+=EN= page 30: 5
 =EN= page 36: 6
-=EN= page 41: 7
+=EN= page 40: 7
 =EN= page 44: 8
 =EN= page 48: 9
-=EN= page 53: 10
-=EN= page 58: 11
-=EN= page 74: 1
-=EN= page 79: 2
-=EN= page 86: 3
-=EN= page 93: 4
-=EN= page 99: 5
-=EN= page 104: 6
-=EN= page 113: Common phrases
+=EN= page 52: 10
+=EN= page 57: 11
+=EN= page 71: 1
+=EN= page 75: 2
+=EN= page 82: 3
+=EN= page 87: 4
+=EN= page 93: 5
+=EN= page 97: 6
+=EN= page 103: Common phrases
 
 
 =EN= Introduction

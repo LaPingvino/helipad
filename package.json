@@ -9,6 +9,6 @@
     "generate": "node tools/generate.mjs",
     "test": "node --test tests/helipad.test.mjs",
     "serve": "python3 -m http.server 8000",
-    "check": "node learn/courses/build.mjs && node learn/courses/check.mjs && node learn/courses/check.mjs --self-test && node tools/mixed-check.mjs && node tools/mixed-check.mjs --self-test && node --test tests/helipad.test.mjs && node tools/build-openjlpt-n2.mjs --check && node tools/build-reality-czech.mjs --check && node tools/build-device-test.mjs --check && node tools/build-wishlist-books.mjs --check"
+    "check": "node learn/courses/build.mjs && node learn/courses/check.mjs && node learn/courses/check.mjs --self-test && node tools/mixed-check.mjs && node tools/mixed-check.mjs --self-test && node --test tests/helipad.test.mjs && node tools/build-openjlpt-n2.mjs --check && node tools/build-reality-czech.mjs --check && node tools/build-device-test.mjs --check && node tools/build-wishlist-books.mjs --check && node tools/build-brf-asc.mjs --check"
   }
 }

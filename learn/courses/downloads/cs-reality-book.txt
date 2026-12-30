@@ -9,15 +9,15 @@
 
 =EN= Contents
 =EN= page 3: Unit 1: About Yourself / O sobě
-=EN= page 78: Unit 2: Family and Acquaintances / Rodina a známí
-=EN= page 137: Unit 3: Food and Drink / Jídlo a pití
-=EN= page 209: Unit 4: Weather and Clothing / Počasí a oblečení
-=EN= page 275: Unit 5: Health / Zdraví
-=EN= page 353: Unit 6: Sports and Hobbies / Sport a koníčky
-=EN= page 431: Unit 7: Daily Schedule / Denní program
-=EN= page 501: Unit 8: Studies and Life in the City / Studium a život ve městě
-=EN= page 581: Unit 9: Holidays and Celebrations / Svátky a oslavy
-=EN= page 640: Unit 10: Travel and Transport / Cestování a doprava
+=EN= page 76: Unit 2: Family and Acquaintances / Rodina a známí
+=EN= page 133: Unit 3: Food and Drink / Jídlo a pití
+=EN= page 204: Unit 4: Weather and Clothing / Počasí a oblečení
+=EN= page 269: Unit 5: Health / Zdraví
+=EN= page 346: Unit 6: Sports and Hobbies / Sport a koníčky
+=EN= page 423: Unit 7: Daily Schedule / Denní program
+=EN= page 493: Unit 8: Studies and Life in the City / Studium a život ve městě
+=EN= page 571: Unit 9: Holidays and Celebrations / Svátky a oslavy
+=EN= page 630: Unit 10: Travel and Transport / Cestování a doprava
 
 
 =EN= Unit 1: About Yourself / O sobě

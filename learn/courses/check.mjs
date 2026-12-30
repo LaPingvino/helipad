@@ -162,6 +162,19 @@ for (const course of COURSES) {
     failures.push('ja-kantenji-book-codepage.txt: differs from regenerated codepage book');
 }
 
+// No bracketed Unicode-name placeholder (".<EM DASH.>") may survive
+// in any book download, BRF, Unicode or plain.
+{
+  const dl = path.join(here, 'downloads');
+  for (const name of fs.readdirSync(dl)) {
+    if (!/book.*\.(brf|txt)$/.test(name)) continue;
+    const content = fs.readFileSync(path.join(dl, name), 'utf8');
+    checked++;
+    if (/EM DASH|EN DASH|\[em dash\]|\[en dash\]|\.<[A-Z ]*DASH\.>/.test(content))
+      failures.push(`${name}: dash placeholder literal survives`);
+  }
+}
+
 if (process.argv.includes('--self-test')) {
   const course = COURSES[0];
   const good = await brailleFor(course, { print: 'こんにちわ' });

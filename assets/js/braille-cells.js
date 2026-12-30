@@ -105,3 +105,21 @@ export function formatUnicode(brailleText, { width = 40, linesPerPage = 25 } = {
   }
   return { text: pages.join('\r\n\f') + '\r\n', lineCount: lines.length, pageCount: pages.length };
 }
+
+// BRF.asc: device table (.asc) mapping every Braille-ASCII byte
+// (space..underscore) to its 6-dot cell, for readers in ANSI /
+// codepage mode that would otherwise show uppercase BRF bytes as
+// capitals with dot 7. CRLF/FF stay structural (not in the table).
+// Letter field: literal A-Z/a-z, else decimal byte (device format).
+export function brfAscTable() {
+  const lines = ['Code Letter'];
+  const entries = NABCC.map((ch, mask) => ({ ch, mask }))
+    .sort((a, b) => a.ch.charCodeAt(0) - b.ch.charCodeAt(0));
+  for (const { ch, mask } of entries) {
+    const dots = [1,2,3,4,5,6].filter((d) => mask & (1 << (d-1))).join('');
+    const byte = ch.charCodeAt(0);
+    const letter = /[A-Za-z]/.test(ch) ? ch : String(byte);
+    lines.push(`${dots} ${letter}`.trim());
+  }
+  return lines.join('\r\n') + '\r\n';
+}

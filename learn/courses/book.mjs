@@ -18,8 +18,21 @@ export const BOOK_LINES = 25; // incl. page-number line
 // braille book they become their Unicode name in brackets; braille
 // glyphs in description text are dropped (the pattern name follows).
 // Plain-text book keeps the original characters.
+// Typographic punctuation has a plain braille equivalent in every
+// system; without this, sanitize brackets it by Unicode name and
+// the book literally reads ".<EM DASH.>" instead of a dash.
+export function normalizePunctuation(text) {
+  return text
+    .replace(/[\u2010-\u2015\u2212]/g, '-')
+    .replace(/\u2026/g, '...')
+    .replace(/[\u2018\u2019]/g, "'")
+    .replace(/[\u201c\u201d]/g, '"')
+    .replace(/\u2192/g, '->')
+    .replace(/\u00a0/g, ' ');
+}
+
 export function sanitizeForEn(text, printDescription) {
-  return [...text].map((ch) => {
+  return [...normalizePunctuation(text)].map((ch) => {
     const cp = ch.codePointAt(0);
     if (cp >= 0x2800 && cp <= 0x28ff) return '';
     if (cp > 0x24f) {

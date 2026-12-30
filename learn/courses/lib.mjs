@@ -37,7 +37,8 @@ export async function brailleFor(course, phrase) {
       `${course.id}: tenji warnings for "${input}": ${JSON.stringify(warnings)}`);
     return braille;
   }
-  return translate(course.table, input);
+  return translate(course.table,
+    input.replace(/[\u2010-\u2015\u2212]/g, '-'));
 }
 
 export async function cellFor(course, ch) {

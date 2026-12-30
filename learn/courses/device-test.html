@@ -24,6 +24,18 @@ Exact menu names differ per device; the steps on each card are the
 generic version.</p>
 
 <section>
+<h2>Troubleshooting: dot 7 on every letter</h2>
+<p><strong>Every letter has dot 7, as if capitals?</strong> The
+device is reading the BRF as computer-braille text (uppercase
+Braille-ASCII bytes = capitals with dot 7). Switch the device table
+to US/BRF mode (the setting that worked before), or turn on the
+dot-7 filter if offered; then reopen the file. Or download
+<a href="../../BRF.asc" download>BRF.asc</a>: load that table on
+the device, then open the .brf book in ANSI/codepage mode. If the
+device insists on .txt, rename a copy of the book to .txt.</p>
+</section>
+
+<section>
 <h2>1. Native BRF, 6-dot</h2>
 <ol><li>Download device-test-native.brf.</li><li>Put it on your reader.</li><li>Open it as a book.</li><li>Read row a and row b.</li><li>Note the result below.</li></ol>
 <p><strong>What it tests:</strong> the baseline — a plain BRF book in

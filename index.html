@@ -33,7 +33,15 @@
     reader. That is all — the settings below already have sensible
     defaults (40 cells per line, 25 lines per page).</li>
   </ol>
-  <p>Have an 8-dot braille reader? <a href="learn/courses/device-test.html">Stress test your device</a> with the full 256-byte table kit and format candidates — the result decides how HELIPAD prepares 8-dot books for the road.</p>
+  <p><strong>Every letter has dot 7, as if capitals?</strong> The
+device is reading the BRF as computer-braille text (uppercase
+Braille-ASCII bytes = capitals with dot 7). Switch the device table
+to US/BRF mode (the setting that worked before), or turn on the
+dot-7 filter if offered; then reopen the file. Or download
+<a href="BRF.asc" download>BRF.asc</a>: load that table on the
+device, then open the .brf book in ANSI/codepage mode. If the
+device insists on .txt, rename a copy of the book to .txt.</p>
+<p>Have an 8-dot braille reader? <a href="learn/courses/device-test.html">Stress test your device</a> with the full 256-byte table kit and format candidates — the result decides how HELIPAD prepares 8-dot books for the road.</p>
   <p>Text in several languages or scripts? Paste it anyway: if the
   chosen system does not fit, HELIPAD suggests splitting it into
   sections, each in its own system, and you decide. That includes
@@ -115,6 +123,7 @@
     </p>
     <p>
       <button type="button" id="download-brf">Download .brf</button>
+      <button type="button" id="download-brf-asc">Download BRF.asc table</button>
       <button type="button" id="download-unicode">Download Unicode braille .txt</button>
       <button type="button" id="download-sjis" hidden>Download legacy Shift_JIS .txt</button>
       <a id="download-asc" href="downloads/helipad-tenji.asc" download hidden

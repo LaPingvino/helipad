@@ -2,7 +2,7 @@
 import { translateText } from './liblouis-wrapper.js';
 import { convertTenji } from './tenji.js';
 import { encodeLegacySjis } from './legacy-sjis.js';
-import { formatBrf, formatUnicode } from './braille-cells.js';
+import { formatBrf, formatUnicode, brfAscTable } from './braille-cells.js';
 import { extractFile } from './extract.js';
 import { ocrImage, diacriticsWarning } from './ocr.js';
 import { openPdf } from './pdf.js';
@@ -359,6 +359,9 @@ async function init() {
       linesPerPage: Number(els.lines.value) || 25,
     });
     download('helipad.brf', brf.text);
+  });
+  $('download-brf-asc').addEventListener('click', () => {
+    download('BRF.asc', brfAscTable());
   });
   $('download-unicode').addEventListener('click', () => {
     const uni = formatUnicode(currentBraille, {

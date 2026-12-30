@@ -6,7 +6,7 @@ import fs from 'node:fs';
 import { translate, liblouisVersion } from '../assets/js/liblouis-wrapper.js';
 import { convertTenji, romajiToKana } from '../assets/js/tenji.js';
 import { encodeLegacySjis, tenjiAscTable } from '../assets/js/legacy-sjis.js';
-import { formatBrf, formatUnicode, cellToBrf, cellFromDots, wrapBraille }
+import { formatBrf, formatUnicode, cellToBrf, cellFromDots, wrapBraille, brfAscTable, NABCC }
   from '../assets/js/braille-cells.js';
 import { diacriticsWarning } from '../assets/js/ocr.js';
 import { extractMarkdown } from '../assets/js/extract.js';
@@ -57,6 +57,26 @@ test('NABCC mapping matches vendored en-us-brf.dis', () => {
     checked++;
   }
   assert.equal(checked, 64);
+});
+
+test('BRF.asc maps all 64 Braille-ASCII bytes to 6-dot cells', () => {
+  const rows = brfAscTable().trim().split('\r\n');
+  assert.equal(rows[0], 'Code Letter');
+  assert.equal(rows.length, 65);
+  const byByte = new Map(rows.slice(1).map((r) => {
+    const [dots, letter] = r.includes(' ') ? r.split(' ') : ['', r];
+    const byte = /^[A-Za-z]$/.test(letter) ? letter.charCodeAt(0) : Number(letter);
+    return [byte, dots];
+  }));
+  NABCC.forEach((ch, mask) => {
+    const dots = [1,2,3,4,5,6].filter((d) => mask & (1 << (d-1))).join('');
+    assert.equal(byByte.get(ch.charCodeAt(0)), dots, `byte ${ch}`);
+  });
+  // Fixture: 'A' byte = dot 1 (no dot 7), ',' = dot 6 capital sign.
+  assert.equal(byByte.get(65), '1');
+  assert.equal(byByte.get(44), '6');
+  assert.equal(fs.readFileSync(new URL('../BRF.asc', import.meta.url), 'utf8'),
+    brfAscTable());
 });
 
 test('BRF line width, CRLF and page breaks', () => {

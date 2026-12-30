@@ -8,18 +8,18 @@
 
 =EN= Contents
 =EN= page 2: Introduction
-=EN= page 10: Aakkoset
-=EN= page 15: Phrases
-=EN= page 15: Time
-=EN= page 18: Hyvää päivää
-=EN= page 22: Nimet ja kansalaisuudet
-=EN= page 29: Dialogue 1
-=EN= page 43: Grammar-Vowel harmony
-=EN= page 49: Grammar-Cases
-=EN= page 73: Grammar-Verbs
-=EN= page 81: Grammar-Suffixes
-=EN= page 88: Grammar-Conditional
-=EN= page 98: Appendix A
+=EN= page 9: Aakkoset
+=EN= page 13: Phrases
+=EN= page 13: Time
+=EN= page 16: Hyvää päivää
+=EN= page 20: Nimet ja kansalaisuudet
+=EN= page 26: Dialogue 1
+=EN= page 39: Grammar-Vowel harmony
+=EN= page 44: Grammar-Cases
+=EN= page 68: Grammar-Verbs
+=EN= page 76: Grammar-Suffixes
+=EN= page 83: Grammar-Conditional
+=EN= page 92: Appendix A
 
 
 =EN= Introduction

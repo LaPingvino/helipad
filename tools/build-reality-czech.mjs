@@ -27,7 +27,7 @@ import { fileURLToPath } from 'node:url';
 import { translate } from '../assets/js/liblouis-wrapper.js';
 import { markerForBrf } from '../assets/js/mixed.mjs';
 import { detectLatin } from '../assets/js/autosplit.mjs';
-import { paginateBook, sanitizeForEn }
+import { paginateBook, sanitizeForEn, normalizePunctuation }
   from '../learn/courses/book.mjs';
 import { printDescription } from '../learn/courses/lib.mjs';
 
@@ -102,7 +102,7 @@ async function braille(table, text) {
 }
 const enBraille = (text) =>
   braille('en-ueb-g1.ctb', sanitizeForEn(text, printDescription));
-const csBraille = (text) => braille('cs.tbl', text);
+const csBraille = (text) => braille('cs.tbl', normalizePunctuation(text));
 
 const MARK = { cs: markerForBrf({ system: 'cs' }),
   en: markerForBrf({ system: 'en' }) };
@@ -226,6 +226,8 @@ function checkDownloads() {
     'CC BY-SA', 'Unit 10', 'háček', 'Dobrý den'])
     if (!txt.includes(needle)) failures.push(`plain text missing ${needle}`);
   // Czech háčky cell check: č is dots 1-4-6 in cs.tbl.
+  if (/EM DASH|EN DASH|\[em dash\]|\[en dash\]|\.<[A-Z ]*DASH\.>/.test(brf + uni + txt))
+    failures.push('dash placeholder literal survives');
   if (!uni.includes('⠩')) failures.push('no č cell (dots 1-4-6) in Unicode book');
   console.log(`cs-reality-book check: ${pages} BRF pages, ` +
     `${brf.length} BRF bytes, ${uni.length} Unicode chars, ` +

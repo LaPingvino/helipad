@@ -243,6 +243,8 @@ function checkDownloads() {
     if (!txt.includes(needle)) failures.push(`plain text missing ${needle}`);
   // Tenji re-derivation sample: first vocab reading must appear as
   // marker + tenji cells in the Unicode edition.
+  if (/EM DASH|EN DASH|\[em dash\]|\[en dash\]|\.<[A-Z ]*DASH\.>/.test(brf + uni + txt))
+    failures.push('dash placeholder literal survives');
   const sample = tenji('あいかわらず');
   if (!uni.replace(/[\r\n\f]/g, '').includes(sample))
     failures.push('tenji sample not in Unicode book');

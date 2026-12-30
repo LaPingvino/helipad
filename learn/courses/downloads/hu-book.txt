@@ -13,14 +13,14 @@
 =DE= page 4: Dialoge 12 - Einkaufen und Dienstleistungen
 =DE= page 4: Dialoge 24 - Im Taxi
 =DE= page 4: Die Fälle im Überblick
-=DE= page 30: Akkusativ
-=DE= page 156: Dativ
-=DE= page 195: Causal
-=DE= page 208: Futur
-=DE= page 222: Instrumentalis
-=DE= page 228: Komparativ und Superlativ
-=DE= page 388: Potentialis
-=DE= page 512: Fragen Fragewörter und Fragepartikel
+=DE= page 27: Akkusativ
+=DE= page 147: Dativ
+=DE= page 184: Causal
+=DE= page 195: Futur
+=DE= page 208: Instrumentalis
+=DE= page 214: Komparativ und Superlativ
+=DE= page 348: Potentialis
+=DE= page 469: Fragen Fragewörter und Fragepartikel
 
 
 =DE= Dialoge 1 - Meine Familie
