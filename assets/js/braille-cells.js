@@ -111,14 +111,26 @@ export function formatUnicode(brailleText, { width = 40, linesPerPage = 25 } = {
 // codepage mode that would otherwise show uppercase BRF bytes as
 // capitals with dot 7. CRLF/FF stay structural (not in the table).
 // Letter field: literal A-Z/a-z, else decimal byte (device format).
-export function brfAscTable() {
+// Diagnostic variants (dot 7 still showing — which door is shut?):
+//   lowercase: also map a-z bytes to the same cells as A-Z, for a
+//     sample book whose A-Z bytes are lowercased, in case the device
+//     adds dot 7 for uppercase bytes before table lookup.
+//   literal: literal punctuation in the Letter field instead of
+//     decimal codes, in case decimal codes are rejected. Space and
+//     digit bytes stay decimal: a literal space is invisible and a
+//     literal digit is indistinguishable from a decimal code.
+export function brfAscTable({ lowercase = false, literal = false } = {}) {
   const lines = ['Code Letter'];
-  const entries = NABCC.map((ch, mask) => ({ ch, mask }))
-    .sort((a, b) => a.ch.charCodeAt(0) - b.ch.charCodeAt(0));
+  const entries = NABCC.map((ch, mask) => ({ ch, mask }));
+  if (lowercase)
+    for (const { ch, mask } of [...entries])
+      if (/[A-Z]/.test(ch)) entries.push({ ch: ch.toLowerCase(), mask });
+  entries.sort((a, b) => a.ch.charCodeAt(0) - b.ch.charCodeAt(0));
   for (const { ch, mask } of entries) {
     const dots = [1,2,3,4,5,6].filter((d) => mask & (1 << (d-1))).join('');
     const byte = ch.charCodeAt(0);
-    const letter = /[A-Za-z]/.test(ch) ? ch : String(byte);
+    const letter = /[A-Za-z]/.test(ch) ||
+      (literal && ch !== ' ' && !/[0-9]/.test(ch)) ? ch : String(byte);
     lines.push(`${dots} ${letter}`.trim());
   }
   return lines.join('\r\n') + '\r\n';

@@ -1,0 +1,43 @@
+Dot 7 on every letter? Three tests, in order.
+
+Every sample should read exactly:
+  dot seven test
+  row 1 hello world
+  row 2 capital A
+  row 3 numbers 123
+  row 4 a, b. c; d:
+  no dot seven here
+with no dot 7 anywhere. Row 2 has the capital sign (dot 6)
+before the a — that one is supposed to be there.
+
+First, the basics: a .asc file is a codepage. It must be
+added to the device codepage list, and then selected as the
+active table, before opening the book. Adding alone does
+nothing; selecting is the step that counts.
+
+Test A — baseline pair:
+1. Put brf-test.txt and brf-test.asc on the device.
+2. Add brf-test.asc as a codepage, then select it as the
+   active table (ANSI/codepage mode).
+3. Open brf-test.txt and read the rows.
+If dot 7 is gone, the earlier table was added but not
+selected (or not added). Done — tell us "A works".
+
+Test B — lowercase bytes (only if A still shows dot 7):
+1. Put lower-test.txt and lower-test.asc on the device.
+2. Add lower-test.asc as a codepage, select it as the active
+   table, then open lower-test.txt.
+If dot 7 is gone here, the device adds dot 7 for uppercase
+bytes itself, before any table. Tell us "B works" — books can
+then be prepared lowercase for your device.
+
+Test C — literal table (only if A and B still show dot 7):
+1. Put brf-letter.txt and brf-letter.asc on the device.
+2. Add brf-letter.asc as a codepage, select it as the active
+   table, then open brf-letter.txt.
+This table writes punctuation as literal characters instead
+of decimal codes. If dot 7 is gone, decimal codes were the
+problem. Tell us "C works".
+
+If none removes dot 7, tell us that too, and whether the rows
+otherwise read correctly — that narrows it down further.

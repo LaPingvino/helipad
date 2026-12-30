@@ -79,6 +79,38 @@ test('BRF.asc maps all 64 Braille-ASCII bytes to 6-dot cells', () => {
     brfAscTable());
 });
 
+test('BRF.asc diagnostic variants: lowercase + literal', () => {
+  const parse = (t) => new Map(t.trim().split('\r\n').slice(1).map((r) => {
+    const [dots, letter] = r.includes(' ') ? r.split(' ') : ['', r];
+    const byte = letter.length === 1 && !/[0-9]/.test(letter)
+      ? letter.charCodeAt(0) : Number(letter);
+    return [byte, dots];
+  }));
+  const lower = parse(brfAscTable({ lowercase: true }));
+  assert.equal(lower.size, 90, '64 Braille-ASCII + 26 lowercase');
+  // 'a' byte maps to the same cell as 'A' byte: dot 1, no dot 7.
+  assert.equal(lower.get(97), '1');
+  assert.equal(lower.get(65), '1');
+  NABCC.forEach((ch, mask) => {
+    const dots = [1,2,3,4,5,6].filter((d) => mask & (1 << (d-1))).join('');
+    assert.equal(lower.get(ch.charCodeAt(0)), dots, `byte ${ch}`);
+    if (/[A-Z]/.test(ch))
+      assert.equal(lower.get(ch.toLowerCase().charCodeAt(0)), dots,
+        `lowercase byte ${ch.toLowerCase()}`);
+  });
+  const literal = brfAscTable({ literal: true });
+  assert.ok(literal.includes('\r\n6 ,\r\n'),
+    'capital-sign byte written as literal comma, not decimal 44');
+  assert.ok(!literal.trim().split('\r\n').slice(1).some((r) => {
+    const letter = r.split(' ').at(-1);
+    return /^[0-9]+$/.test(letter) &&
+      letter !== '32' && !(Number(letter) >= 48 && Number(letter) <= 57);
+  }), 'no decimal punctuation codes remain');
+  assert.ok(literal.includes('\r\n32\r\n'), 'space stays decimal 32');
+  assert.ok(literal.includes('\r\n356 48\r\n'),
+    'digit byte 0 stays decimal 48');
+});
+
 test('BRF line width, CRLF and page breaks', () => {
   const braille = Array(30).fill('⠁⠃⠉⠙').join('⠀');
   const { text, pageCount } = formatBrf(braille, { width: 10, linesPerPage: 2 });

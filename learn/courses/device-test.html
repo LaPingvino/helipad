@@ -30,9 +30,40 @@ device is reading the BRF as computer-braille text (uppercase
 Braille-ASCII bytes = capitals with dot 7). Switch the device table
 to US/BRF mode (the setting that worked before), or turn on the
 dot-7 filter if offered; then reopen the file. Or download
-<a href="../../BRF.asc" download>BRF.asc</a>: load that table on
-the device, then open the .brf book in ANSI/codepage mode. If the
+<a href="../../BRF.asc" download>BRF.asc</a>: add it as a
+codepage on the device, then select it as the active table
+(adding alone does nothing), and only then open the .brf book in
+ANSI/codepage mode. If the
 device insists on .txt, rename a copy of the book to .txt.</p>
+<p><strong>Still dot 7, even with BRF.asc?</strong> Three small
+tests, in order — each isolates one possible cause. Every sample
+should read exactly: “dot seven test / row 1 hello world / row 2
+capital A / row 3 numbers 123 / row 4 a, b. c; d: / no dot seven
+here”, with no dot 7 anywhere (row 2's capital sign, dot 6 before
+the a, belongs there). Report which test first removes dot 7 —
+“A works”, “B works”, “C works”, or none.</p>
+<ol>
+<li><strong>Test A, baseline pair:</strong> download
+<a href="downloads/brf-test.txt" download>brf-test.txt</a> +
+<a href="downloads/brf-test.asc" download>brf-test.asc</a>, put
+both on the device, add brf-test.asc as a codepage, select it as
+the active table, then open brf-test.txt. If dot 7 is gone, the
+earlier table was added but not selected (or not added).</li>
+<li><strong>Test B, lowercase bytes</strong> (only if A still
+shows dot 7): <a href="downloads/lower-test.txt" download>lower-test.txt</a>
++ <a href="downloads/lower-test.asc" download>lower-test.asc</a>.
+Add lower-test.asc as a codepage, select it, then open lower-test.txt. Same sample with the capital bytes lowercased. If dot 7 is gone
+here, the device adds dot 7 for uppercase bytes itself, before
+any table — books can then be prepared lowercase for it.</li>
+<li><strong>Test C, literal table</strong> (only if A and B still
+show dot 7): <a href="downloads/brf-letter.txt" download>brf-letter.txt</a>
++ <a href="downloads/brf-letter.asc" download>brf-letter.asc</a>.
+Add brf-letter.asc as a codepage, select it, then open brf-letter.txt. This table writes punctuation as literal characters instead of
+decimal codes. If dot 7 is gone, decimal codes were the
+problem.</li>
+</ol>
+<p>Plain-text version:
+<a href="downloads/dot7-checklist.txt" download>dot7-checklist.txt</a>.</p>
 </section>
 
 <section>
@@ -174,6 +205,8 @@ is submitted — this page only builds the text for you.</p>
 <label>notes <input name="n6" type="text"></label></p>
 <p><label>7 Unicode braille: <select name="t7"><option value="">not tried</option><option>works</option><option>partly</option><option>no</option></select></label>
 <label>notes <input name="n7" type="text"></label></p>
+<p><label>8 Dot-7 tests A/B/C: <select name="t8"><option value="">not tried</option><option>A works</option><option>B works</option><option>C works</option><option>none removes dot 7</option></select></label>
+<label>notes <input name="n8" type="text"></label></p>
 <p><label for="feedback-text">Your feedback text:</label><br>
 <textarea id="feedback-text" rows="10" cols="60" readonly></textarea></p>
 <p><button type="button" id="feedback-copy">Copy feedback</button>
@@ -182,7 +215,7 @@ is submitted — this page only builds the text for you.</p>
 </form>
 <script>
 const labels = ['1 BRF','2 ANSI 256 probe','3 Kantenji pair',
-  '4 Eurobraille','5 NABCC','6 PEF','7 Unicode braille'];
+  '4 Eurobraille','5 NABCC','6 PEF','7 Unicode braille','8 Dot-7 tests A/B/C'];
 const form = document.getElementById('feedback-form');
 const out = document.getElementById('feedback-text');
 function update() {
