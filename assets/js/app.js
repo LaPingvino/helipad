@@ -7,6 +7,8 @@ import { extractFile } from './extract.js';
 import { ocrImage, diacriticsWarning } from './ocr.js';
 import { openPdf } from './pdf.js';
 import { assessMatch, splitIntoSegments } from './autosplit.mjs';
+import { isEightDotSystem, visibleSystems, visibleCodes,
+  visibleOutputModes } from './sixdot.mjs';
 import { buildOutputsFromSegments, DEMO_DOCUMENT } from './mixed-convert.mjs';
 import { parseSegments, parseDocument, serializeSegments, SYSTEMS }
   from './mixed.mjs';
@@ -21,6 +23,7 @@ const els = {
   system: $('system'), search: $('system-search'), input: $('input'),
   output: $('output'), file: $('file'), width: $('width'), lines: $('lines'),
   noContractions: $('no-contractions'), tenjiOptions: $('tenji-options'),
+  sixDot: $('six-dot-display'),
   tenjiLong: $('tenji-long'), counts: $('counts'), warnings: $('warnings'),
   status: $('status'), learnLink: $('learn-link'),
   downloadSjis: $('download-sjis'), downloadAsc: $('download-asc'),
@@ -107,7 +110,8 @@ function buildSystemList(filter = '') {
   allGroup.label = t('all');
   const favSet = new Set([...(preferences?.languages || [])
     .map((l) => l.system), ...systems.favorites]);
-  for (const s of [systems.tenji, ...systems.tables]) {
+  for (const s of visibleSystems([systems.tenji, ...systems.tables],
+      preferences?.sixDotDisplay)) {
     if (!match(s)) continue;
     const opt = document.createElement('option');
     opt.value = s.file;
@@ -148,7 +152,7 @@ async function convert() {
   const isTenji = system === 'ja-tenji';
   els.tenjiOptions.hidden = !isTenji;
   els.downloadSjis.hidden = !isTenji;
-  els.downloadAsc.hidden = !isTenji;
+  els.downloadAsc.hidden = !isTenji || !!preferences?.sixDotDisplay;
   const slug = system.replace(/\.(tbl|ctb|utb)$/, '');
   els.learnLink.href = `learn/${slug}.html`;
   saveDraft();
@@ -222,7 +226,10 @@ async function init() {
   const draft = JSON.parse(localStorage.getItem('helipad.draft') || '{}');
   buildSystemList();
   els.system.value = params.get('table') || draft.system || 'cs.tbl';
-  if (!els.system.value) els.system.value = 'cs.tbl';
+  if (!els.system.value ||
+      (preferences.sixDotDisplay &&
+       isEightDotSystem(byFile.get(els.system.value))))
+    els.system.value = 'cs.tbl';
   els.input.value = draft.text || '';
   els.width.value = draft.width || 40;
   els.lines.value = draft.lines || 25;
@@ -400,7 +407,8 @@ function savePreferences(status) {
   if (status) $('pref-status').textContent = status;
 }
 function systemChoicesFor(code, current) {
-  const all = [systems.tenji, ...systems.tables];
+  const all = visibleSystems([systems.tenji, ...systems.tables],
+    preferences?.sixDotDisplay);
   const matches = all.filter((x) =>
     (x.language || '').split('-')[0] === code ||
     (code === 'kan' && x.file === 'ja-kantenji.utb'));
@@ -508,6 +516,8 @@ function renderPreferences() {
   const addSelect = $('pref-add-language');
   addSelect.textContent = '';
   for (const [code, label] of Object.entries(SYSTEMS)) {
+    if (preferences.sixDotDisplay &&
+        !visibleCodes([code], true).length) continue;
     if (preferences.languages.some((l) => l.code === code)) continue;
     const opt = document.createElement('option');
     opt.value = code;
@@ -517,12 +527,53 @@ function renderPreferences() {
   $('pref-output-mode').value = preferences.outputMode;
 }
 
+// 6-dot display mode: hide 8-dot systems/outputs, keep BRF,
+// Unicode and plain text. Remembered in preferences.
+function applySixDotDisplay(announce = false) {
+  const on = !!preferences.sixDotDisplay;
+  els.sixDot.checked = on;
+  for (const el of document.querySelectorAll('[data-eight-dot]'))
+    el.hidden = on;
+  for (const opt of $('pref-output-mode').options)
+    opt.disabled = on && !visibleOutputModes(on).includes(opt.value);
+  if (on) {
+    $('pref-output-mode').value = 'C';
+    setMixedMode('C');
+    // A selected 8-dot system falls back to a 6-dot one.
+    if (isEightDotSystem(byFile.get(els.system.value))) {
+      const lang = byFile.get(els.system.value)?.language;
+      const fallback = visibleSystems(systems.tables, true)
+        .find((x) => x.language === lang) || byFile.get('cs.tbl');
+      if (fallback) els.system.value = fallback.file;
+    }
+    mixedSegments = mixedSegments.map((seg) =>
+      seg.system === 'kan' ? { ...seg, system: 'ja' }
+        : seg.system === 'comp8' ? { ...seg, system: 'en' } : seg);
+  }
+  buildSystemList(els.search.value);
+  if (on && isEightDotSystem(byFile.get(els.system.value)))
+    els.system.value = 'cs.tbl';
+  renderPreferences();
+  if (!els.mixedSection.hidden) { renderSegments(); convertMixed(); }
+  convert();
+  if (announce) els.status.textContent = on
+    ? '6-dot display on: 8-dot options hidden, BRF and Unicode stay.'
+    : '6-dot display off: all options shown.';
+}
+
 function initPreferences() {
   try {
     const stored = localStorage.getItem(PREFERENCES_KEY);
     preferences = stored ? parsePreferences(stored) : defaultPreferences();
   } catch { preferences = defaultPreferences(); }
   renderPreferences();
+  els.sixDot.addEventListener('change', () => {
+    preferences.sixDotDisplay = els.sixDot.checked;
+    savePreferences(els.sixDot.checked
+      ? '6-dot display on.' : '6-dot display off.');
+    applySixDotDisplay(true);
+  });
+  applySixDotDisplay();
   $('pref-add').addEventListener('click', () => {
     const code = $('pref-add-language').value;
     if (!code) return;
@@ -549,7 +600,7 @@ function initPreferences() {
       savePreferences('Preferences imported: ' +
         preferences.languages.map((l) => l.code).join(', ') + '.');
       renderPreferences();
-      buildSystemList(els.search.value);
+      applySixDotDisplay();
     } catch (err) {
       $('pref-status').textContent = 'Import failed: ' + err.message;
     }
@@ -560,7 +611,7 @@ function initPreferences() {
     savePreferences('Preferences reset to defaults: ' +
       preferences.languages.map((l) => l.code).join(', ') + '.');
     renderPreferences();
-    buildSystemList(els.search.value);
+    applySixDotDisplay();
   });
   initFileSetup();
 }
@@ -751,7 +802,10 @@ function syncSegmentsFromDom() {
 }
 
 function systemOptions(selected) {
-  return Object.entries(SYSTEMS).map(([code, label]) =>
+  const codes = visibleCodes(Object.keys(SYSTEMS),
+    preferences?.sixDotDisplay);
+  return Object.entries(SYSTEMS)
+    .filter(([code]) => codes.includes(code)).map(([code, label]) =>
     `<option value="${code}"${code === selected ? ' selected' : ''}>` +
     `${label} (${code})</option>`).join('');
 }
@@ -867,8 +921,9 @@ function renderMixedDownloads() {
 
 async function convertMixed() {
   syncSegmentsFromDom();
-  const mode = document.querySelector(
-    'input[name="mixed-mode"]:checked')?.value || 'B';
+  const mode = preferences.sixDotDisplay ? 'C'
+    : document.querySelector(
+      'input[name="mixed-mode"]:checked')?.value || 'B';
   documentSetup = documentSetupFromSegments(
     mixedSegments.filter((s) => s.text.trim()), mode, preferences);
   localStorage.setItem(DOCUMENT_SETUP_KEY,
@@ -902,7 +957,12 @@ function openMixed(segments, { focus = true, setup = null } = {}) {
   const base = segments.length ? segments
     : [{ system: chosenMixedCode(), kind: 'print', text: els.input.value }];
   mixedSegments = applySetupToSegments(base, documentSetup || preferences);
-  setMixedMode(documentSetup?.outputMode || preferences.outputMode);
+  if (preferences.sixDotDisplay)
+    mixedSegments = mixedSegments.map((seg) =>
+      seg.system === 'kan' ? { ...seg, system: 'ja' }
+        : seg.system === 'comp8' ? { ...seg, system: 'en' } : seg);
+  setMixedMode(preferences.sixDotDisplay ? 'C'
+    : documentSetup?.outputMode || preferences.outputMode);
   els.mixedSection.hidden = false;
   els.mixedSuggestion.hidden = true;
   renderSegments();

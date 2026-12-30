@@ -37,7 +37,10 @@
 First check your device settings for a <strong>6-dot braille
 option</strong> and turn it on, then reopen the file — on an 8-dot
 display this is the usual fix, and it makes BRF books read exactly
-as prepared. No such option, or dot 7 stays? The device is reading
+as prepared. Then turn on <strong>6-dot display</strong> in the
+settings below: HELIPAD hides the 8-dot options that do not work
+with it, so what remains is simple. <span data-eight-dot>No such
+option, or dot 7 stays? The device is reading
 the BRF as computer-braille text (uppercase Braille-ASCII bytes =
 capitals with dot 7): switch the device table to US/BRF mode, or
 turn on the dot-7 filter if offered, then reopen the file. Or download
@@ -49,16 +52,17 @@ device insists on .txt, rename a copy of the book to .txt. Still
 dot 7? Three small diagnostic pairs (baseline add-and-select, lowercase-bytes,
 literal-table) on the
 <a href="learn/courses/device-test.html">device-test page</a>
-isolate the cause.</p>
-<p>Have an 8-dot braille reader? <a href="learn/courses/device-test.html">Stress test your device</a> with the full 256-byte table kit and format candidates — the result decides how HELIPAD prepares 8-dot books for the road.</p>
+isolate the cause.</span></p>
+<p data-eight-dot>Have an 8-dot braille reader? <a href="learn/courses/device-test.html">Stress test your device</a> with the full 256-byte table kit and format candidates — the result decides how HELIPAD prepares 8-dot books for the road.</p>
   <p>Text in several languages or scripts? Paste it anyway: if the
   chosen system does not fit, HELIPAD suggests splitting it into
   sections, each in its own system, and you decide. That includes
   language-learning books — explanations in one language, examples,
   vocabulary lists and dialogues in the other — converted as one
-  mixed document to take on the road. Some outputs are two files —
-  an ANSI book (.txt file, as braille devices call it) and its
-  table (.asc): load the table on the device, then open the book.</p>
+  mixed document to take on the road.<span data-eight-dot> Some
+  outputs are two files — an ANSI book (.txt file, as braille
+  devices call it) and its table (.asc): load the table on the
+  device, then open the book.</span></p>
   <p>Learning a language in braille? The
   <a href="learn/courses/index.html">language courses</a> have
   downloadable course books (BRF and text) to take on the road, and
@@ -104,6 +108,13 @@ isolate the cause.</p>
   <fieldset>
     <legend>Settings</legend>
     <p>
+      <label><input type="checkbox" id="six-dot-display"
+        aria-describedby="six-dot-help">
+        <span>6-dot display</span></label>
+      <span id="six-dot-help">Hides 8-dot systems and ANSI/table
+      outputs; keeps BRF, Unicode and plain text. Remembered.</span>
+    </p>
+    <p>
       <label for="width">Cells per line</label>
       <input type="number" id="width" value="40" min="10" max="80">
       <label for="lines">Lines per page</label>
@@ -132,10 +143,10 @@ isolate the cause.</p>
     </p>
     <p>
       <button type="button" id="download-brf">Download .brf</button>
-      <button type="button" id="download-brf-asc">Download BRF.asc table</button>
+      <button type="button" id="download-brf-asc" data-eight-dot>Download BRF.asc table</button>
       <button type="button" id="download-unicode">Download Unicode braille .txt</button>
       <button type="button" id="download-sjis" hidden>Download legacy Shift_JIS .txt</button>
-      <a id="download-asc" href="downloads/helipad-tenji.asc" download hidden
+      <a id="download-asc" href="downloads/helipad-tenji.asc" download hidden data-eight-dot
 >Download device table (.asc)</a>
     </p>
   </div>
@@ -161,8 +172,8 @@ isolate the cause.</p>
   <p>
     <label for="pref-output-mode">Preferred mixed output mode</label>
     <select id="pref-output-mode">
-      <option value="A">A — computer-style (ANSI book + table)</option>
-      <option value="B">B — switch markers (ANSI book + table)</option>
+      <option value="A" data-eight-dot>A — computer-style (ANSI book + table)</option>
+      <option value="B" data-eight-dot>B — switch markers (ANSI book + table)</option>
       <option value="C">C — pure BRF, one file</option>
     </select>
   </p>
@@ -198,9 +209,9 @@ isolate the cause.</p>
   <div id="mixed-segments"></div>
   <fieldset>
     <legend>Output mode</legend>
-    <p><label><input type="radio" name="mixed-mode" value="A">
+    <p data-eight-dot><label><input type="radio" name="mixed-mode" value="A">
       <span>A — computer-style: exact 8-dot cells, systems mixed freely, no labels. For your device you get two files: an ANSI book (.txt file, as your device calls it) and its table (.asc) — load the table on the device, then open the book.</span></label></p>
-    <p><label><input type="radio" name="mixed-mode" value="B" checked>
+    <p data-eight-dot><label><input type="radio" name="mixed-mode" value="B" checked>
       <span>B — switch markers: exact 8-dot cells, each section labelled in a way you can feel. Unicode text with markers, plus the same as two device files: ANSI book (.txt file) and its table (.asc).</span></label></p>
     <p><label><input type="radio" name="mixed-mode" value="C">
       <span>C — pure BRF: one .brf file, 6-dot Braille ASCII only, any BRF device with a US table. Sections that cannot go in 6 dots need a transliteration approximation (labelled in the marker, e.g. =JA-R@EN=); they are never silently folded.</span></label></p>

@@ -28,6 +28,7 @@ const page = (title, body) => `<!DOCTYPE html>
 ${body}
 </main>
 <footer><p>Braille generated from the helipad tables, never hand-typed.</p></footer>
+<script src="../../assets/js/sixdot-page.js"></script>
 </body>
 </html>
 `;
@@ -264,7 +265,7 @@ cell — because an unfamiliar cell alone renders through your current
 table as a familiar wrong letter. Grade 1, so you read exactly how it is written.</p>
 <ul>${COURSES.map((c) => `<li><a href="${c.id}.html">${esc(c.titleEn)}</a> — ${esc(c.blurbEn)}</li>`).join('')}</ul>
 <p>Whole books for the road: <a href="books.html">course books in braille</a> — Japanese N2, Reality Czech, and Greek, Hungarian, Finnish, Icelandic and Hebrew starters from open sources.</p>
-<p>And at the far end of the Japanese course, entirely optional:
+<p data-eight-dot>And at the far end of the Japanese course, entirely optional:
 <a href="ja-kantenji.html">dare to try kantenji</a>, the 8-dot kanji braille.</p>`;
 fs.writeFileSync(path.join(here, 'index.html'), page('Language courses in braille', index));
 console.log('index.html');

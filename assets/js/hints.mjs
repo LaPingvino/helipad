@@ -48,6 +48,7 @@ export function defaultPreferences() {
       transliteration: code === 'ja' ? 'romaji' : 'native',
     })),
     outputMode: 'B',
+    sixDotDisplay: false,
   };
 }
 
@@ -78,8 +79,12 @@ export function normalizePreferences(input) {
     version: 1,
     kind: 'helipad-preferences',
     languages: languages.length ? languages : base.languages,
-    outputMode: ['A', 'B', 'C'].includes(input.outputMode)
-      ? input.outputMode : base.outputMode,
+    // 6-dot display mode hides 8-dot options; mixed output is
+    // then pure BRF (mode C) only.
+    sixDotDisplay: input.sixDotDisplay === true,
+    outputMode: input.sixDotDisplay === true ? 'C'
+      : ['A', 'B', 'C'].includes(input.outputMode)
+        ? input.outputMode : base.outputMode,
   };
 }
 

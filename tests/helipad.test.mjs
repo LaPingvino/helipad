@@ -564,3 +564,46 @@ test('hints UI present: preferences and this-file sections', () => {
   assert.ok(app.includes('hints: preferences'), 'heuristics receive hints');
   assert.ok(app.includes('PREFERENCES_KEY'), 'preferences persisted');
 });
+
+import { isEightDotSystem, visibleSystems, visibleCodes,
+  visibleOutputModes } from '../assets/js/sixdot.mjs';
+
+test('6-dot display: incompatible hidden, compatible remain', () => {
+  const langs = JSON.parse(fs.readFileSync(
+    new URL('../assets/js/languages.json', import.meta.url), 'utf8'));
+  const all = [langs.tenji, ...langs.tables];
+  const vis = visibleSystems(all, true);
+  assert.ok(vis.length < all.length, 'some systems hidden');
+  assert.ok(vis.every((s) => !isEightDotSystem(s)), 'no 8-dot left');
+  for (const keep of ['cs.tbl', 'en-ueb-g1.ctb', 'ja-tenji', 'eo.tbl'])
+    assert.ok(vis.some((s) => s.file === keep), keep + ' remains');
+  for (const gone of ['ja-kantenji.utb', 'de-de-comp8.ctb', 'nl-comp8.utb'])
+    assert.ok(!vis.some((s) => s.file === gone), gone + ' hidden');
+  assert.equal(visibleSystems(all, false).length, all.length,
+    'default off hides nothing');
+  assert.deepEqual(visibleCodes(['en', 'kan', 'comp8', 'cs'], true),
+    ['en', 'cs']);
+  assert.deepEqual(visibleOutputModes(true), ['C']);
+  assert.deepEqual(visibleOutputModes(false), ['A', 'B', 'C']);
+});
+
+test('6-dot display: preference remembered, default off, forces BRF mode', () => {
+  assert.equal(defaultPreferences().sixDotDisplay, false);
+  const on = parsePreferences(serializePreferences(
+    { ...defaultPreferences(), sixDotDisplay: true, outputMode: 'A' }));
+  assert.equal(on.sixDotDisplay, true);
+  assert.equal(on.outputMode, 'C', 'ANSI modes unavailable in 6-dot');
+  const html = fs.readFileSync(new URL('../index.html', import.meta.url), 'utf8');
+  for (const needle of ['id="six-dot-display"', '6-dot display',
+    'data-eight-dot', 'id="download-brf"', 'id="download-unicode"'])
+    assert.ok(html.includes(needle), needle);
+  const app = fs.readFileSync(
+    new URL('../assets/js/app.js', import.meta.url), 'utf8');
+  assert.ok(app.includes('applySixDotDisplay'), 'toggle wired');
+  assert.ok(app.includes("querySelectorAll('[data-eight-dot]')"),
+    'marked options hidden');
+  const dt = fs.readFileSync(new URL(
+    '../learn/courses/device-test.html', import.meta.url), 'utf8');
+  for (const card of ['4. Eurobraille', '5. NABCC', '3. Kantenji'])
+    assert.ok(dt.includes(`data-eight-dot>\n<h2>${card}`), card + ' marked');
+});
